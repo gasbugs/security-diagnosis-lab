@@ -21,6 +21,8 @@ for p in sorted((root/'logs').glob('*.status.json')):
     if not any(w in name for w in ['build','start','isolation','health','source','cleanup','image','version']): continue
     raw=text(str(p.relative_to(root)))
     x=json.loads(raw)
+    if 'args' not in x and 'argv' in x:
+        x={**x,'args':x['argv'],'name':x.get('name',name),'started_at':x.get('started_at',x.get('start')),'ended_at':x.get('ended_at',x.get('end'))}
     if 'args' not in x: continue
     record={k:x.get(k) for k in ['name','args','started_at','ended_at','exit_code']}
     record['stdout']=text('logs/'+name+'.stdout.txt')
