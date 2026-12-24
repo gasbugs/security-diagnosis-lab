@@ -14,7 +14,7 @@ for name in ['source/Dockerfile','source-before.sha256','source-after.sha256','l
     data[name]=text(name)
 images=text('images.json')
 if images is not None:
-    data['images']=[{k:x.get(k) for k in ['Id','RepoTags','RepoDigests']} for x in json.loads(images)]
+    data['images']=[{k:x.get(k) for k in ['Id','RepoTags']} for x in json.loads(images)]
 data['실행 연결 기록']=[]
 for p in sorted((root/'logs').glob('*.status.json')):
     name=p.name.removesuffix('.status.json')
