@@ -1,0 +1,66 @@
+{
+  "kind": "xss",
+  "http": [
+    {
+      "status": 200,
+      "body": "<h1>Hello student</h1>",
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "date": "Fri, 25 Dec 2026 06:48:00 GMT",
+        "content-length": "22",
+        "connection": "close"
+      }
+    },
+    {
+      "status": 200,
+      "body": "<h1>Hello <script>document.documentElement.setAttribute('data-sniper-marker','SNIPER_XSS_MARKER')</script></h1>",
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "date": "Fri, 25 Dec 2026 06:48:00 GMT",
+        "content-length": "111",
+        "connection": "close"
+      }
+    },
+    {
+      "status": 200,
+      "body": "<h1>Hello student</h1>",
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "date": "Fri, 25 Dec 2026 06:48:00 GMT",
+        "content-length": "22",
+        "connection": "close"
+      }
+    }
+  ],
+  "browser": [
+    {
+      "argv": [
+        "/ms-playwright/chromium_headless_shell-1260/chrome-headless-shell-linux64/chrome-headless-shell",
+        "--headless",
+        "--disable-gpu",
+        "--disable-dev-shm-usage",
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--no-default-browser-check",
+        "--user-data-dir=/tmp/profile-normal",
+        "--timeout=4500",
+        "--dump-dom",
+        "http://127.0.0.1:8080/lab/hello?name=student"
+      ],
+      "started_at": "2026-12-25T06:48:00.296Z",
+      "ended_at": "2026-12-25T06:48:00.813Z",
+      "exit_code": null,
+      "signal": "SIGTRAP",
+      "error": null,
+      "dom_marker": false
+    }
+  ],
+  "environment_error": "Browser launch failed; sandbox and container limits unchanged; remaining browser attempts skipped",
+  "http_request_counts": {
+    "xss": 4
+  },
+  "group_started_ms": {
+    "xss": 1798181280291
+  }
+}

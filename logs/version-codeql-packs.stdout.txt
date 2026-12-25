@@ -1,0 +1,361 @@
+{
+  "codeql/actions-all" : [
+    "/opt/codeql/qlpacks/codeql/actions-all/0.7.3",
+    "/opt/codeql/qlpacks/codeql/actions-queries/0.6.41/.codeql/libraries/codeql/actions-all/0.7.3"
+  ],
+  "codeql/actions-queries" : [
+    "/opt/codeql/qlpacks/codeql/actions-queries/0.6.41"
+  ],
+  "codeql/concepts" : [
+    "/opt/codeql/qlpacks/codeql/go-queries/1.6.16/.codeql/libraries/codeql/concepts/0.0.37",
+    "/opt/codeql/qlpacks/codeql/javascript-examples/0.0.0/.codeql/libraries/codeql/concepts/0.0.37",
+    "/opt/codeql/qlpacks/codeql/python-examples/0.0.0/.codeql/libraries/codeql/concepts/0.0.37",
+    "/opt/codeql/qlpacks/codeql/ruby-examples/0.0.0/.codeql/libraries/codeql/concepts/0.0.37",
+    "/opt/codeql/qlpacks/codeql/rust-queries/0.1.48/.codeql/libraries/codeql/concepts/0.0.37",
+    "/opt/codeql/qlpacks/codeql/concepts/0.0.37",
+    "/opt/codeql/qlpacks/codeql/go-examples/0.0.0/.codeql/libraries/codeql/concepts/0.0.37",
+    "/opt/codeql/qlpacks/codeql/ruby-queries/1.7.2/.codeql/libraries/codeql/concepts/0.0.37",
+    "/opt/codeql/qlpacks/codeql/actions-queries/0.6.41/.codeql/libraries/codeql/concepts/0.0.37",
+    "/opt/codeql/qlpacks/codeql/javascript-queries/2.5.2/.codeql/libraries/codeql/concepts/0.0.37",
+    "/opt/codeql/qlpacks/codeql/python-queries/1.9.2/.codeql/libraries/codeql/concepts/0.0.37",
+    "/opt/codeql/qlpacks/codeql/swift-queries/1.4.2/.codeql/libraries/codeql/concepts/0.0.37"
+  ],
+  "codeql/controlflow" : [
+    "/opt/codeql/qlpacks/codeql/java-examples/0.0.0/.codeql/libraries/codeql/controlflow/2.0.47",
+    "/opt/codeql/qlpacks/codeql/go-queries/1.6.16/.codeql/libraries/codeql/controlflow/2.0.47",
+    "/opt/codeql/qlpacks/codeql/javascript-examples/0.0.0/.codeql/libraries/codeql/controlflow/2.0.47",
+    "/opt/codeql/qlpacks/codeql/csharp-examples/0.0.0/.codeql/libraries/codeql/controlflow/2.0.47",
+    "/opt/codeql/qlpacks/codeql/python-examples/0.0.0/.codeql/libraries/codeql/controlflow/2.0.47",
+    "/opt/codeql/qlpacks/codeql/ruby-examples/0.0.0/.codeql/libraries/codeql/controlflow/2.0.47",
+    "/opt/codeql/qlpacks/codeql/rust-queries/0.1.48/.codeql/libraries/codeql/controlflow/2.0.47",
+    "/opt/codeql/qlpacks/codeql/go-examples/0.0.0/.codeql/libraries/codeql/controlflow/2.0.47",
+    "/opt/codeql/qlpacks/codeql/java-queries/1.12.2/.codeql/libraries/codeql/controlflow/2.0.47",
+    "/opt/codeql/qlpacks/codeql/ruby-queries/1.7.2/.codeql/libraries/codeql/controlflow/2.0.47",
+    "/opt/codeql/qlpacks/codeql/controlflow/2.0.47",
+    "/opt/codeql/qlpacks/codeql/actions-queries/0.6.41/.codeql/libraries/codeql/controlflow/2.0.47",
+    "/opt/codeql/qlpacks/codeql/cpp-examples/0.0.0/.codeql/libraries/codeql/controlflow/2.0.47",
+    "/opt/codeql/qlpacks/codeql/javascript-queries/2.5.2/.codeql/libraries/codeql/controlflow/2.0.47",
+    "/opt/codeql/qlpacks/codeql/python-queries/1.9.2/.codeql/libraries/codeql/controlflow/2.0.47",
+    "/opt/codeql/qlpacks/codeql/swift-queries/1.4.2/.codeql/libraries/codeql/controlflow/2.0.47",
+    "/opt/codeql/qlpacks/codeql/csharp-queries/1.11.2/.codeql/libraries/codeql/controlflow/2.0.47",
+    "/opt/codeql/qlpacks/codeql/cpp-queries/1.10.2/.codeql/libraries/codeql/controlflow/2.0.47"
+  ],
+  "codeql/cpp-all" : [
+    "/opt/codeql/qlpacks/codeql/cpp-all/12.4.2",
+    "/opt/codeql/qlpacks/codeql/cpp-examples/0.0.0/.codeql/libraries/codeql/cpp-all/12.4.2",
+    "/opt/codeql/qlpacks/codeql/cpp-queries/1.10.2/.codeql/libraries/codeql/cpp-all/12.4.2"
+  ],
+  "codeql/cpp-examples" : [
+    "/opt/codeql/qlpacks/codeql/cpp-examples/0.0.0"
+  ],
+  "codeql/cpp-queries" : [
+    "/opt/codeql/qlpacks/codeql/cpp-queries/1.10.2"
+  ],
+  "codeql/csharp-all" : [
+    "/opt/codeql/qlpacks/codeql/csharp-examples/0.0.0/.codeql/libraries/codeql/csharp-all/7.4.4",
+    "/opt/codeql/qlpacks/codeql/csharp-all/7.4.4",
+    "/opt/codeql/qlpacks/codeql/csharp-queries/1.11.2/.codeql/libraries/codeql/csharp-all/7.4.4"
+  ],
+  "codeql/csharp-examples" : [
+    "/opt/codeql/qlpacks/codeql/csharp-examples/0.0.0"
+  ],
+  "codeql/csharp-queries" : [
+    "/opt/codeql/qlpacks/codeql/csharp-queries/1.11.2"
+  ],
+  "codeql/dataflow" : [
+    "/opt/codeql/qlpacks/codeql/java-examples/0.0.0/.codeql/libraries/codeql/dataflow/2.1.19",
+    "/opt/codeql/qlpacks/codeql/go-queries/1.6.16/.codeql/libraries/codeql/dataflow/2.1.19",
+    "/opt/codeql/qlpacks/codeql/javascript-examples/0.0.0/.codeql/libraries/codeql/dataflow/2.1.19",
+    "/opt/codeql/qlpacks/codeql/csharp-examples/0.0.0/.codeql/libraries/codeql/dataflow/2.1.19",
+    "/opt/codeql/qlpacks/codeql/python-examples/0.0.0/.codeql/libraries/codeql/dataflow/2.1.19",
+    "/opt/codeql/qlpacks/codeql/ruby-examples/0.0.0/.codeql/libraries/codeql/dataflow/2.1.19",
+    "/opt/codeql/qlpacks/codeql/rust-queries/0.1.48/.codeql/libraries/codeql/dataflow/2.1.19",
+    "/opt/codeql/qlpacks/codeql/go-examples/0.0.0/.codeql/libraries/codeql/dataflow/2.1.19",
+    "/opt/codeql/qlpacks/codeql/java-queries/1.12.2/.codeql/libraries/codeql/dataflow/2.1.19",
+    "/opt/codeql/qlpacks/codeql/ruby-queries/1.7.2/.codeql/libraries/codeql/dataflow/2.1.19",
+    "/opt/codeql/qlpacks/codeql/dataflow/2.1.19",
+    "/opt/codeql/qlpacks/codeql/actions-queries/0.6.41/.codeql/libraries/codeql/dataflow/2.1.19",
+    "/opt/codeql/qlpacks/codeql/cpp-examples/0.0.0/.codeql/libraries/codeql/dataflow/2.1.19",
+    "/opt/codeql/qlpacks/codeql/javascript-queries/2.5.2/.codeql/libraries/codeql/dataflow/2.1.19",
+    "/opt/codeql/qlpacks/codeql/python-queries/1.9.2/.codeql/libraries/codeql/dataflow/2.1.19",
+    "/opt/codeql/qlpacks/codeql/swift-queries/1.4.2/.codeql/libraries/codeql/dataflow/2.1.19",
+    "/opt/codeql/qlpacks/codeql/csharp-queries/1.11.2/.codeql/libraries/codeql/dataflow/2.1.19",
+    "/opt/codeql/qlpacks/codeql/cpp-queries/1.10.2/.codeql/libraries/codeql/dataflow/2.1.19"
+  ],
+  "codeql/go-all" : [
+    "/opt/codeql/qlpacks/codeql/go-queries/1.6.16/.codeql/libraries/codeql/go-all/9.0.1",
+    "/opt/codeql/qlpacks/codeql/go-examples/0.0.0/.codeql/libraries/codeql/go-all/9.0.1",
+    "/opt/codeql/qlpacks/codeql/go-all/9.0.1"
+  ],
+  "codeql/go-examples" : [
+    "/opt/codeql/qlpacks/codeql/go-examples/0.0.0"
+  ],
+  "codeql/go-queries" : [
+    "/opt/codeql/qlpacks/codeql/go-queries/1.6.16"
+  ],
+  "codeql/java-all" : [
+    "/opt/codeql/qlpacks/codeql/java-examples/0.0.0/.codeql/libraries/codeql/java-all/9.3.6",
+    "/opt/codeql/qlpacks/codeql/java-queries/1.12.2/.codeql/libraries/codeql/java-all/9.3.6",
+    "/opt/codeql/qlpacks/codeql/java-all/9.3.6"
+  ],
+  "codeql/java-examples" : [
+    "/opt/codeql/qlpacks/codeql/java-examples/0.0.0"
+  ],
+  "codeql/java-queries" : [
+    "/opt/codeql/qlpacks/codeql/java-queries/1.12.2"
+  ],
+  "codeql/javascript-all" : [
+    "/opt/codeql/qlpacks/codeql/javascript-examples/0.0.0/.codeql/libraries/codeql/javascript-all/3.0.2",
+    "/opt/codeql/qlpacks/codeql/actions-queries/0.6.41/.codeql/libraries/codeql/javascript-all/3.0.2",
+    "/opt/codeql/qlpacks/codeql/javascript-all/3.0.2",
+    "/opt/codeql/qlpacks/codeql/javascript-queries/2.5.2/.codeql/libraries/codeql/javascript-all/3.0.2"
+  ],
+  "codeql/javascript-examples" : [
+    "/opt/codeql/qlpacks/codeql/javascript-examples/0.0.0"
+  ],
+  "codeql/javascript-queries" : [
+    "/opt/codeql/qlpacks/codeql/javascript-queries/2.5.2"
+  ],
+  "codeql/mad" : [
+    "/opt/codeql/qlpacks/codeql/java-examples/0.0.0/.codeql/libraries/codeql/mad/1.0.63",
+    "/opt/codeql/qlpacks/codeql/go-queries/1.6.16/.codeql/libraries/codeql/mad/1.0.63",
+    "/opt/codeql/qlpacks/codeql/javascript-examples/0.0.0/.codeql/libraries/codeql/mad/1.0.63",
+    "/opt/codeql/qlpacks/codeql/csharp-examples/0.0.0/.codeql/libraries/codeql/mad/1.0.63",
+    "/opt/codeql/qlpacks/codeql/python-examples/0.0.0/.codeql/libraries/codeql/mad/1.0.63",
+    "/opt/codeql/qlpacks/codeql/ruby-examples/0.0.0/.codeql/libraries/codeql/mad/1.0.63",
+    "/opt/codeql/qlpacks/codeql/rust-queries/0.1.48/.codeql/libraries/codeql/mad/1.0.63",
+    "/opt/codeql/qlpacks/codeql/go-examples/0.0.0/.codeql/libraries/codeql/mad/1.0.63",
+    "/opt/codeql/qlpacks/codeql/java-queries/1.12.2/.codeql/libraries/codeql/mad/1.0.63",
+    "/opt/codeql/qlpacks/codeql/ruby-queries/1.7.2/.codeql/libraries/codeql/mad/1.0.63",
+    "/opt/codeql/qlpacks/codeql/actions-queries/0.6.41/.codeql/libraries/codeql/mad/1.0.63",
+    "/opt/codeql/qlpacks/codeql/mad/1.0.63",
+    "/opt/codeql/qlpacks/codeql/cpp-examples/0.0.0/.codeql/libraries/codeql/mad/1.0.63",
+    "/opt/codeql/qlpacks/codeql/javascript-queries/2.5.2/.codeql/libraries/codeql/mad/1.0.63",
+    "/opt/codeql/qlpacks/codeql/python-queries/1.9.2/.codeql/libraries/codeql/mad/1.0.63",
+    "/opt/codeql/qlpacks/codeql/swift-queries/1.4.2/.codeql/libraries/codeql/mad/1.0.63",
+    "/opt/codeql/qlpacks/codeql/csharp-queries/1.11.2/.codeql/libraries/codeql/mad/1.0.63",
+    "/opt/codeql/qlpacks/codeql/cpp-queries/1.10.2/.codeql/libraries/codeql/mad/1.0.63"
+  ],
+  "codeql/namebinding" : [
+    "/opt/codeql/qlpacks/codeql/namebinding/0.0.12",
+    "/opt/codeql/qlpacks/codeql/ruby-examples/0.0.0/.codeql/libraries/codeql/namebinding/0.0.12",
+    "/opt/codeql/qlpacks/codeql/rust-queries/0.1.48/.codeql/libraries/codeql/namebinding/0.0.12",
+    "/opt/codeql/qlpacks/codeql/ruby-queries/1.7.2/.codeql/libraries/codeql/namebinding/0.0.12"
+  ],
+  "codeql/python-all" : [
+    "/opt/codeql/qlpacks/codeql/python-examples/0.0.0/.codeql/libraries/codeql/python-all/7.2.11",
+    "/opt/codeql/qlpacks/codeql/python-all/7.2.11",
+    "/opt/codeql/qlpacks/codeql/python-queries/1.9.2/.codeql/libraries/codeql/python-all/7.2.11"
+  ],
+  "codeql/python-examples" : [
+    "/opt/codeql/qlpacks/codeql/python-examples/0.0.0"
+  ],
+  "codeql/python-queries" : [
+    "/opt/codeql/qlpacks/codeql/python-queries/1.9.2"
+  ],
+  "codeql/quantum" : [
+    "/opt/codeql/qlpacks/codeql/java-examples/0.0.0/.codeql/libraries/codeql/quantum/0.0.41",
+    "/opt/codeql/qlpacks/codeql/quantum/0.0.41",
+    "/opt/codeql/qlpacks/codeql/java-queries/1.12.2/.codeql/libraries/codeql/quantum/0.0.41",
+    "/opt/codeql/qlpacks/codeql/cpp-examples/0.0.0/.codeql/libraries/codeql/quantum/0.0.41",
+    "/opt/codeql/qlpacks/codeql/cpp-queries/1.10.2/.codeql/libraries/codeql/quantum/0.0.41"
+  ],
+  "codeql/rangeanalysis" : [
+    "/opt/codeql/qlpacks/codeql/java-examples/0.0.0/.codeql/libraries/codeql/rangeanalysis/1.0.63",
+    "/opt/codeql/qlpacks/codeql/csharp-examples/0.0.0/.codeql/libraries/codeql/rangeanalysis/1.0.63",
+    "/opt/codeql/qlpacks/codeql/java-queries/1.12.2/.codeql/libraries/codeql/rangeanalysis/1.0.63",
+    "/opt/codeql/qlpacks/codeql/cpp-examples/0.0.0/.codeql/libraries/codeql/rangeanalysis/1.0.63",
+    "/opt/codeql/qlpacks/codeql/csharp-queries/1.11.2/.codeql/libraries/codeql/rangeanalysis/1.0.63",
+    "/opt/codeql/qlpacks/codeql/cpp-queries/1.10.2/.codeql/libraries/codeql/rangeanalysis/1.0.63",
+    "/opt/codeql/qlpacks/codeql/rangeanalysis/1.0.63"
+  ],
+  "codeql/regex" : [
+    "/opt/codeql/qlpacks/codeql/java-examples/0.0.0/.codeql/libraries/codeql/regex/1.0.63",
+    "/opt/codeql/qlpacks/codeql/javascript-examples/0.0.0/.codeql/libraries/codeql/regex/1.0.63",
+    "/opt/codeql/qlpacks/codeql/regex/1.0.63",
+    "/opt/codeql/qlpacks/codeql/python-examples/0.0.0/.codeql/libraries/codeql/regex/1.0.63",
+    "/opt/codeql/qlpacks/codeql/ruby-examples/0.0.0/.codeql/libraries/codeql/regex/1.0.63",
+    "/opt/codeql/qlpacks/codeql/rust-queries/0.1.48/.codeql/libraries/codeql/regex/1.0.63",
+    "/opt/codeql/qlpacks/codeql/java-queries/1.12.2/.codeql/libraries/codeql/regex/1.0.63",
+    "/opt/codeql/qlpacks/codeql/ruby-queries/1.7.2/.codeql/libraries/codeql/regex/1.0.63",
+    "/opt/codeql/qlpacks/codeql/actions-queries/0.6.41/.codeql/libraries/codeql/regex/1.0.63",
+    "/opt/codeql/qlpacks/codeql/cpp-examples/0.0.0/.codeql/libraries/codeql/regex/1.0.63",
+    "/opt/codeql/qlpacks/codeql/javascript-queries/2.5.2/.codeql/libraries/codeql/regex/1.0.63",
+    "/opt/codeql/qlpacks/codeql/python-queries/1.9.2/.codeql/libraries/codeql/regex/1.0.63",
+    "/opt/codeql/qlpacks/codeql/swift-queries/1.4.2/.codeql/libraries/codeql/regex/1.0.63",
+    "/opt/codeql/qlpacks/codeql/cpp-queries/1.10.2/.codeql/libraries/codeql/regex/1.0.63"
+  ],
+  "codeql/ruby-all" : [
+    "/opt/codeql/qlpacks/codeql/ruby-examples/0.0.0/.codeql/libraries/codeql/ruby-all/7.1.3",
+    "/opt/codeql/qlpacks/codeql/ruby-queries/1.7.2/.codeql/libraries/codeql/ruby-all/7.1.3",
+    "/opt/codeql/qlpacks/codeql/ruby-all/7.1.3"
+  ],
+  "codeql/ruby-examples" : [
+    "/opt/codeql/qlpacks/codeql/ruby-examples/0.0.0"
+  ],
+  "codeql/ruby-queries" : [
+    "/opt/codeql/qlpacks/codeql/ruby-queries/1.7.2"
+  ],
+  "codeql/rust-all" : [
+    "/opt/codeql/qlpacks/codeql/rust-queries/0.1.48/.codeql/libraries/codeql/rust-all/0.2.27",
+    "/opt/codeql/qlpacks/codeql/rust-all/0.2.27"
+  ],
+  "codeql/rust-queries" : [
+    "/opt/codeql/qlpacks/codeql/rust-queries/0.1.48"
+  ],
+  "codeql/ssa" : [
+    "/opt/codeql/qlpacks/codeql/java-examples/0.0.0/.codeql/libraries/codeql/ssa/2.0.39",
+    "/opt/codeql/qlpacks/codeql/ssa/2.0.39",
+    "/opt/codeql/qlpacks/codeql/go-queries/1.6.16/.codeql/libraries/codeql/ssa/2.0.39",
+    "/opt/codeql/qlpacks/codeql/javascript-examples/0.0.0/.codeql/libraries/codeql/ssa/2.0.39",
+    "/opt/codeql/qlpacks/codeql/csharp-examples/0.0.0/.codeql/libraries/codeql/ssa/2.0.39",
+    "/opt/codeql/qlpacks/codeql/python-examples/0.0.0/.codeql/libraries/codeql/ssa/2.0.39",
+    "/opt/codeql/qlpacks/codeql/ruby-examples/0.0.0/.codeql/libraries/codeql/ssa/2.0.39",
+    "/opt/codeql/qlpacks/codeql/rust-queries/0.1.48/.codeql/libraries/codeql/ssa/2.0.39",
+    "/opt/codeql/qlpacks/codeql/go-examples/0.0.0/.codeql/libraries/codeql/ssa/2.0.39",
+    "/opt/codeql/qlpacks/codeql/java-queries/1.12.2/.codeql/libraries/codeql/ssa/2.0.39",
+    "/opt/codeql/qlpacks/codeql/ruby-queries/1.7.2/.codeql/libraries/codeql/ssa/2.0.39",
+    "/opt/codeql/qlpacks/codeql/actions-queries/0.6.41/.codeql/libraries/codeql/ssa/2.0.39",
+    "/opt/codeql/qlpacks/codeql/cpp-examples/0.0.0/.codeql/libraries/codeql/ssa/2.0.39",
+    "/opt/codeql/qlpacks/codeql/javascript-queries/2.5.2/.codeql/libraries/codeql/ssa/2.0.39",
+    "/opt/codeql/qlpacks/codeql/python-queries/1.9.2/.codeql/libraries/codeql/ssa/2.0.39",
+    "/opt/codeql/qlpacks/codeql/swift-queries/1.4.2/.codeql/libraries/codeql/ssa/2.0.39",
+    "/opt/codeql/qlpacks/codeql/csharp-queries/1.11.2/.codeql/libraries/codeql/ssa/2.0.39",
+    "/opt/codeql/qlpacks/codeql/cpp-queries/1.10.2/.codeql/libraries/codeql/ssa/2.0.39"
+  ],
+  "codeql/suite-helpers" : [
+    "/opt/codeql/qlpacks/codeql/go-queries/1.6.16/.codeql/libraries/codeql/suite-helpers/1.0.63",
+    "/opt/codeql/qlpacks/codeql/rust-queries/0.1.48/.codeql/libraries/codeql/suite-helpers/1.0.63",
+    "/opt/codeql/qlpacks/codeql/java-queries/1.12.2/.codeql/libraries/codeql/suite-helpers/1.0.63",
+    "/opt/codeql/qlpacks/codeql/ruby-queries/1.7.2/.codeql/libraries/codeql/suite-helpers/1.0.63",
+    "/opt/codeql/qlpacks/codeql/actions-queries/0.6.41/.codeql/libraries/codeql/suite-helpers/1.0.63",
+    "/opt/codeql/qlpacks/codeql/suite-helpers/1.0.63",
+    "/opt/codeql/qlpacks/codeql/javascript-queries/2.5.2/.codeql/libraries/codeql/suite-helpers/1.0.63",
+    "/opt/codeql/qlpacks/codeql/python-queries/1.9.2/.codeql/libraries/codeql/suite-helpers/1.0.63",
+    "/opt/codeql/qlpacks/codeql/swift-queries/1.4.2/.codeql/libraries/codeql/suite-helpers/1.0.63",
+    "/opt/codeql/qlpacks/codeql/csharp-queries/1.11.2/.codeql/libraries/codeql/suite-helpers/1.0.63",
+    "/opt/codeql/qlpacks/codeql/cpp-queries/1.10.2/.codeql/libraries/codeql/suite-helpers/1.0.63"
+  ],
+  "codeql/swift-all" : [
+    "/opt/codeql/qlpacks/codeql/swift-all/6.8.9",
+    "/opt/codeql/qlpacks/codeql/swift-queries/1.4.2/.codeql/libraries/codeql/swift-all/6.8.9"
+  ],
+  "codeql/swift-queries" : [
+    "/opt/codeql/qlpacks/codeql/swift-queries/1.4.2"
+  ],
+  "codeql/threat-models" : [
+    "/opt/codeql/qlpacks/codeql/java-examples/0.0.0/.codeql/libraries/codeql/threat-models/1.1.3",
+    "/opt/codeql/qlpacks/codeql/go-queries/1.6.16/.codeql/libraries/codeql/threat-models/1.1.3",
+    "/opt/codeql/qlpacks/codeql/javascript-examples/0.0.0/.codeql/libraries/codeql/threat-models/1.1.3",
+    "/opt/codeql/qlpacks/codeql/threat-models/1.1.3",
+    "/opt/codeql/qlpacks/codeql/csharp-examples/0.0.0/.codeql/libraries/codeql/threat-models/1.1.3",
+    "/opt/codeql/qlpacks/codeql/python-examples/0.0.0/.codeql/libraries/codeql/threat-models/1.1.3",
+    "/opt/codeql/qlpacks/codeql/rust-queries/0.1.48/.codeql/libraries/codeql/threat-models/1.1.3",
+    "/opt/codeql/qlpacks/codeql/go-examples/0.0.0/.codeql/libraries/codeql/threat-models/1.1.3",
+    "/opt/codeql/qlpacks/codeql/java-queries/1.12.2/.codeql/libraries/codeql/threat-models/1.1.3",
+    "/opt/codeql/qlpacks/codeql/actions-queries/0.6.41/.codeql/libraries/codeql/threat-models/1.1.3",
+    "/opt/codeql/qlpacks/codeql/javascript-queries/2.5.2/.codeql/libraries/codeql/threat-models/1.1.3",
+    "/opt/codeql/qlpacks/codeql/python-queries/1.9.2/.codeql/libraries/codeql/threat-models/1.1.3",
+    "/opt/codeql/qlpacks/codeql/csharp-queries/1.11.2/.codeql/libraries/codeql/threat-models/1.1.3"
+  ],
+  "codeql/tutorial" : [
+    "/opt/codeql/qlpacks/codeql/java-examples/0.0.0/.codeql/libraries/codeql/tutorial/1.0.63",
+    "/opt/codeql/qlpacks/codeql/tutorial/1.0.63",
+    "/opt/codeql/qlpacks/codeql/go-queries/1.6.16/.codeql/libraries/codeql/tutorial/1.0.63",
+    "/opt/codeql/qlpacks/codeql/javascript-examples/0.0.0/.codeql/libraries/codeql/tutorial/1.0.63",
+    "/opt/codeql/qlpacks/codeql/csharp-examples/0.0.0/.codeql/libraries/codeql/tutorial/1.0.63",
+    "/opt/codeql/qlpacks/codeql/python-examples/0.0.0/.codeql/libraries/codeql/tutorial/1.0.63",
+    "/opt/codeql/qlpacks/codeql/ruby-examples/0.0.0/.codeql/libraries/codeql/tutorial/1.0.63",
+    "/opt/codeql/qlpacks/codeql/rust-queries/0.1.48/.codeql/libraries/codeql/tutorial/1.0.63",
+    "/opt/codeql/qlpacks/codeql/go-examples/0.0.0/.codeql/libraries/codeql/tutorial/1.0.63",
+    "/opt/codeql/qlpacks/codeql/java-queries/1.12.2/.codeql/libraries/codeql/tutorial/1.0.63",
+    "/opt/codeql/qlpacks/codeql/ruby-queries/1.7.2/.codeql/libraries/codeql/tutorial/1.0.63",
+    "/opt/codeql/qlpacks/codeql/actions-queries/0.6.41/.codeql/libraries/codeql/tutorial/1.0.63",
+    "/opt/codeql/qlpacks/codeql/cpp-examples/0.0.0/.codeql/libraries/codeql/tutorial/1.0.63",
+    "/opt/codeql/qlpacks/codeql/javascript-queries/2.5.2/.codeql/libraries/codeql/tutorial/1.0.63",
+    "/opt/codeql/qlpacks/codeql/python-queries/1.9.2/.codeql/libraries/codeql/tutorial/1.0.63",
+    "/opt/codeql/qlpacks/codeql/swift-queries/1.4.2/.codeql/libraries/codeql/tutorial/1.0.63",
+    "/opt/codeql/qlpacks/codeql/csharp-queries/1.11.2/.codeql/libraries/codeql/tutorial/1.0.63",
+    "/opt/codeql/qlpacks/codeql/cpp-queries/1.10.2/.codeql/libraries/codeql/tutorial/1.0.63"
+  ],
+  "codeql/typeflow" : [
+    "/opt/codeql/qlpacks/codeql/java-examples/0.0.0/.codeql/libraries/codeql/typeflow/1.0.63",
+    "/opt/codeql/qlpacks/codeql/typeflow/1.0.63",
+    "/opt/codeql/qlpacks/codeql/java-queries/1.12.2/.codeql/libraries/codeql/typeflow/1.0.63",
+    "/opt/codeql/qlpacks/codeql/cpp-examples/0.0.0/.codeql/libraries/codeql/typeflow/1.0.63",
+    "/opt/codeql/qlpacks/codeql/cpp-queries/1.10.2/.codeql/libraries/codeql/typeflow/1.0.63"
+  ],
+  "codeql/typeinference" : [
+    "/opt/codeql/qlpacks/codeql/typeinference/0.0.44",
+    "/opt/codeql/qlpacks/codeql/rust-queries/0.1.48/.codeql/libraries/codeql/typeinference/0.0.44"
+  ],
+  "codeql/typetracking" : [
+    "/opt/codeql/qlpacks/codeql/java-examples/0.0.0/.codeql/libraries/codeql/typetracking/2.0.47",
+    "/opt/codeql/qlpacks/codeql/typetracking/2.0.47",
+    "/opt/codeql/qlpacks/codeql/go-queries/1.6.16/.codeql/libraries/codeql/typetracking/2.0.47",
+    "/opt/codeql/qlpacks/codeql/javascript-examples/0.0.0/.codeql/libraries/codeql/typetracking/2.0.47",
+    "/opt/codeql/qlpacks/codeql/csharp-examples/0.0.0/.codeql/libraries/codeql/typetracking/2.0.47",
+    "/opt/codeql/qlpacks/codeql/python-examples/0.0.0/.codeql/libraries/codeql/typetracking/2.0.47",
+    "/opt/codeql/qlpacks/codeql/ruby-examples/0.0.0/.codeql/libraries/codeql/typetracking/2.0.47",
+    "/opt/codeql/qlpacks/codeql/rust-queries/0.1.48/.codeql/libraries/codeql/typetracking/2.0.47",
+    "/opt/codeql/qlpacks/codeql/go-examples/0.0.0/.codeql/libraries/codeql/typetracking/2.0.47",
+    "/opt/codeql/qlpacks/codeql/java-queries/1.12.2/.codeql/libraries/codeql/typetracking/2.0.47",
+    "/opt/codeql/qlpacks/codeql/ruby-queries/1.7.2/.codeql/libraries/codeql/typetracking/2.0.47",
+    "/opt/codeql/qlpacks/codeql/actions-queries/0.6.41/.codeql/libraries/codeql/typetracking/2.0.47",
+    "/opt/codeql/qlpacks/codeql/cpp-examples/0.0.0/.codeql/libraries/codeql/typetracking/2.0.47",
+    "/opt/codeql/qlpacks/codeql/javascript-queries/2.5.2/.codeql/libraries/codeql/typetracking/2.0.47",
+    "/opt/codeql/qlpacks/codeql/python-queries/1.9.2/.codeql/libraries/codeql/typetracking/2.0.47",
+    "/opt/codeql/qlpacks/codeql/swift-queries/1.4.2/.codeql/libraries/codeql/typetracking/2.0.47",
+    "/opt/codeql/qlpacks/codeql/csharp-queries/1.11.2/.codeql/libraries/codeql/typetracking/2.0.47",
+    "/opt/codeql/qlpacks/codeql/cpp-queries/1.10.2/.codeql/libraries/codeql/typetracking/2.0.47"
+  ],
+  "codeql/typos" : [
+    "/opt/codeql/qlpacks/codeql/typos/1.0.63",
+    "/opt/codeql/qlpacks/codeql/javascript-queries/2.5.2/.codeql/libraries/codeql/typos/1.0.63"
+  ],
+  "codeql/util" : [
+    "/opt/codeql/qlpacks/codeql/java-examples/0.0.0/.codeql/libraries/codeql/util/2.0.50",
+    "/opt/codeql/qlpacks/codeql/util/2.0.50",
+    "/opt/codeql/qlpacks/codeql/go-queries/1.6.16/.codeql/libraries/codeql/util/2.0.50",
+    "/opt/codeql/qlpacks/codeql/javascript-examples/0.0.0/.codeql/libraries/codeql/util/2.0.50",
+    "/opt/codeql/qlpacks/codeql/csharp-examples/0.0.0/.codeql/libraries/codeql/util/2.0.50",
+    "/opt/codeql/qlpacks/codeql/python-examples/0.0.0/.codeql/libraries/codeql/util/2.0.50",
+    "/opt/codeql/qlpacks/codeql/ruby-examples/0.0.0/.codeql/libraries/codeql/util/2.0.50",
+    "/opt/codeql/qlpacks/codeql/rust-queries/0.1.48/.codeql/libraries/codeql/util/2.0.50",
+    "/opt/codeql/qlpacks/codeql/go-examples/0.0.0/.codeql/libraries/codeql/util/2.0.50",
+    "/opt/codeql/qlpacks/codeql/java-queries/1.12.2/.codeql/libraries/codeql/util/2.0.50",
+    "/opt/codeql/qlpacks/codeql/ruby-queries/1.7.2/.codeql/libraries/codeql/util/2.0.50",
+    "/opt/codeql/qlpacks/codeql/actions-queries/0.6.41/.codeql/libraries/codeql/util/2.0.50",
+    "/opt/codeql/qlpacks/codeql/cpp-examples/0.0.0/.codeql/libraries/codeql/util/2.0.50",
+    "/opt/codeql/qlpacks/codeql/javascript-queries/2.5.2/.codeql/libraries/codeql/util/2.0.50",
+    "/opt/codeql/qlpacks/codeql/python-queries/1.9.2/.codeql/libraries/codeql/util/2.0.50",
+    "/opt/codeql/qlpacks/codeql/swift-queries/1.4.2/.codeql/libraries/codeql/util/2.0.50",
+    "/opt/codeql/qlpacks/codeql/csharp-queries/1.11.2/.codeql/libraries/codeql/util/2.0.50",
+    "/opt/codeql/qlpacks/codeql/cpp-queries/1.10.2/.codeql/libraries/codeql/util/2.0.50"
+  ],
+  "codeql/xml" : [
+    "/opt/codeql/qlpacks/codeql/java-examples/0.0.0/.codeql/libraries/codeql/xml/1.0.63",
+    "/opt/codeql/qlpacks/codeql/javascript-examples/0.0.0/.codeql/libraries/codeql/xml/1.0.63",
+    "/opt/codeql/qlpacks/codeql/csharp-examples/0.0.0/.codeql/libraries/codeql/xml/1.0.63",
+    "/opt/codeql/qlpacks/codeql/python-examples/0.0.0/.codeql/libraries/codeql/xml/1.0.63",
+    "/opt/codeql/qlpacks/codeql/xml/1.0.63",
+    "/opt/codeql/qlpacks/codeql/java-queries/1.12.2/.codeql/libraries/codeql/xml/1.0.63",
+    "/opt/codeql/qlpacks/codeql/actions-queries/0.6.41/.codeql/libraries/codeql/xml/1.0.63",
+    "/opt/codeql/qlpacks/codeql/cpp-examples/0.0.0/.codeql/libraries/codeql/xml/1.0.63",
+    "/opt/codeql/qlpacks/codeql/javascript-queries/2.5.2/.codeql/libraries/codeql/xml/1.0.63",
+    "/opt/codeql/qlpacks/codeql/python-queries/1.9.2/.codeql/libraries/codeql/xml/1.0.63",
+    "/opt/codeql/qlpacks/codeql/csharp-queries/1.11.2/.codeql/libraries/codeql/xml/1.0.63",
+    "/opt/codeql/qlpacks/codeql/cpp-queries/1.10.2/.codeql/libraries/codeql/xml/1.0.63"
+  ],
+  "codeql/yaml" : [
+    "/opt/codeql/qlpacks/codeql/javascript-examples/0.0.0/.codeql/libraries/codeql/yaml/1.0.63",
+    "/opt/codeql/qlpacks/codeql/yaml/1.0.63",
+    "/opt/codeql/qlpacks/codeql/python-examples/0.0.0/.codeql/libraries/codeql/yaml/1.0.63",
+    "/opt/codeql/qlpacks/codeql/actions-queries/0.6.41/.codeql/libraries/codeql/yaml/1.0.63",
+    "/opt/codeql/qlpacks/codeql/javascript-queries/2.5.2/.codeql/libraries/codeql/yaml/1.0.63",
+    "/opt/codeql/qlpacks/codeql/python-queries/1.9.2/.codeql/libraries/codeql/yaml/1.0.63"
+  ],
+  "legacy-upgrades" : [
+    "/opt/codeql/legacy-upgrades"
+  ]
+}

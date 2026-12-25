@@ -1,0 +1,2 @@
+/home/gasbugs/security-diagnosis-lab/source/main.go: OK
+/home/gasbugs/security-diagnosis-lab/source/Dockerfile: OK

@@ -1,0 +1,18 @@
+{
+  "argv": [
+    "docker",
+    "image",
+    "inspect",
+    "aquasec/trivy:0.77.0",
+    "semgrep/semgrep:latest",
+    "projectdiscovery/nuclei:latest",
+    "ghcr.io/zaproxy/zaproxy:stable",
+    "golang:1.25-bookworm",
+    "http-go-codeql:local",
+    "security-spotter:local",
+    "http-go-spotter:20261225T145244"
+  ],
+  "started_at": "2026-12-25T05:53:05.822099+00:00",
+  "ended_at": "2026-12-25T05:53:06.007365+00:00",
+  "exit_code": 0
+}

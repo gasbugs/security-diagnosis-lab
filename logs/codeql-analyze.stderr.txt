@@ -1,0 +1,160 @@
+Running queries.
+Resolving data extensions.
+Finished resolving data extensions.
+Merging data extensions.
+Finished merging data extensions.
+WARNING: Not caching stages during query-loading, since max heap size is only 1808 MB.
+[1/37] Loaded /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-327/InsecureTLS.qlx.
+[2/37] Loaded /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-347/MissingJwtSignatureCheck.qlx.
+[3/37] Loaded /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-327/BrokenCryptoAlgorithm.qlx.
+[4/37] Loaded /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-327/WeakSensitiveDataHashing.qlx.
+[5/37] Loaded /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-089/StringBreak.qlx.
+[6/37] Loaded /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-089/SqlInjection.qlx.
+[7/37] Loaded /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-918/RequestForgery.qlx.
+[8/37] Loaded /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-643/XPathInjection.qlx.
+[9/37] Loaded /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-209/StackTraceExposure.qlx.
+[10/37] Loaded /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-022/TaintedPath.qlx.
+[11/37] Loaded /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-022/ZipSlip.qlx.
+[12/37] Loaded /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-022/UnsafeUnzipSymlink.qlx.
+[13/37] Loaded /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-312/CleartextLogging.qlx.
+[14/37] Loaded /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-338/InsecureRandomness.qlx.
+[15/37] Loaded /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-079/ReflectedXss.qlx.
+[16/37] Loaded /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-079/HtmlTemplateEscapingBypassXss.qlx.
+[17/37] Loaded /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-020/MissingRegexpAnchor.qlx.
+[18/37] Loaded /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-020/IncompleteHostnameRegexp.qlx.
+[19/37] Loaded /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-020/IncompleteUrlSchemeCheck.qlx.
+[20/37] Loaded /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-020/SuspiciousCharacterInRegexp.qlx.
+[21/37] Loaded /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-1004/CookieWithoutHttpOnly.qlx.
+[22/37] Loaded /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-770/UncontrolledAllocationSize.qlx.
+[23/37] Loaded /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-640/EmailInjection.qlx.
+[24/37] Loaded /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-190/AllocationSizeOverflow.qlx.
+[25/37] Loaded /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-352/ConstantOauth2State.qlx.
+[26/37] Loaded /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-614/CookieWithoutSecure.qlx.
+[27/37] Loaded /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-295/DisabledCertificateCheck.qlx.
+[28/37] Loaded /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-326/InsufficientKeySize.qlx.
+[29/37] Loaded /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-681/IncorrectIntegerConversionQuery.qlx.
+[30/37] Loaded /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-078/CommandInjection.qlx.
+[31/37] Loaded /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-322/InsecureHostKeyCallback.qlx.
+[32/37] Loaded /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-601/OpenUrlRedirect.qlx.
+[33/37] Loaded /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-601/BadRedirectCheck.qlx.
+[34/37] Loaded /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Diagnostics/SuccessfullyExtractedFiles.qlx.
+[35/37] Loaded /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Diagnostics/ExtractionErrors.qlx.
+[36/37] Loaded /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Summary/LinesOfCode.qlx.
+[37/37] Loaded /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-117/LogInjection.qlx.
+Starting evaluation of codeql/go-queries/Diagnostics/ExtractionErrors.ql.
+Starting evaluation of codeql/go-queries/Diagnostics/SuccessfullyExtractedFiles.ql.
+Starting evaluation of codeql/go-queries/Security/CWE-020/IncompleteHostnameRegexp.ql.
+[1/37 eval 194ms] Evaluation done; writing results to codeql/go-queries/Diagnostics/ExtractionErrors.bqrs.
+[2/37 eval 388ms] Evaluation done; writing results to codeql/go-queries/Diagnostics/SuccessfullyExtractedFiles.bqrs.
+Starting evaluation of codeql/go-queries/Security/CWE-020/IncompleteUrlSchemeCheck.ql.
+Starting evaluation of codeql/go-queries/Security/CWE-020/MissingRegexpAnchor.ql.
+[3/37 eval 148ms] Evaluation done; writing results to codeql/go-queries/Security/CWE-020/IncompleteUrlSchemeCheck.bqrs.
+Starting evaluation of codeql/go-queries/Security/CWE-020/SuspiciousCharacterInRegexp.ql.
+[4/37 eval 1.4s] Evaluation done; writing results to codeql/go-queries/Security/CWE-020/IncompleteHostnameRegexp.bqrs.
+Starting evaluation of codeql/go-queries/Security/CWE-022/TaintedPath.ql.
+Starting evaluation of codeql/go-queries/Security/CWE-022/UnsafeUnzipSymlink.ql.
+[5/37 eval 49ms] Evaluation done; writing results to codeql/go-queries/Security/CWE-020/MissingRegexpAnchor.bqrs.
+Starting evaluation of codeql/go-queries/Security/CWE-022/ZipSlip.ql.
+[6/37 eval 35ms] Evaluation done; writing results to codeql/go-queries/Security/CWE-020/SuspiciousCharacterInRegexp.bqrs.
+[7/37 eval 88ms] Evaluation done; writing results to codeql/go-queries/Security/CWE-022/UnsafeUnzipSymlink.bqrs.
+Starting evaluation of codeql/go-queries/Security/CWE-078/CommandInjection.ql.
+[8/37 eval 145ms] Evaluation done; writing results to codeql/go-queries/Security/CWE-022/ZipSlip.bqrs.
+[9/37 eval 486ms] Evaluation done; writing results to codeql/go-queries/Security/CWE-022/TaintedPath.bqrs.
+Starting evaluation of codeql/go-queries/Security/CWE-079/HtmlTemplateEscapingBypassXss.ql.
+[10/37 eval 390ms] Evaluation done; writing results to codeql/go-queries/Security/CWE-078/CommandInjection.bqrs.
+Starting evaluation of codeql/go-queries/Security/CWE-079/ReflectedXss.ql.
+[11/37 eval 48ms] Evaluation done; writing results to codeql/go-queries/Security/CWE-079/HtmlTemplateEscapingBypassXss.bqrs.
+Starting evaluation of codeql/go-queries/Security/CWE-089/SqlInjection.ql.
+[12/37 eval 20ms] Evaluation done; writing results to codeql/go-queries/Security/CWE-089/SqlInjection.bqrs.
+Starting evaluation of codeql/go-queries/Security/CWE-089/StringBreak.ql.
+[13/37 eval 35ms] Evaluation done; writing results to codeql/go-queries/Security/CWE-089/StringBreak.bqrs.
+Starting evaluation of codeql/go-queries/Security/CWE-1004/CookieWithoutHttpOnly.ql.
+Starting evaluation of codeql/go-queries/Security/CWE-117/LogInjection.ql.
+[14/37 eval 22ms] Evaluation done; writing results to codeql/go-queries/Security/CWE-1004/CookieWithoutHttpOnly.bqrs.
+Starting evaluation of codeql/go-queries/Security/CWE-190/AllocationSizeOverflow.ql.
+[15/37 eval 24ms] Evaluation done; writing results to codeql/go-queries/Security/CWE-117/LogInjection.bqrs.
+Starting evaluation of codeql/go-queries/Security/CWE-209/StackTraceExposure.ql.
+[16/37 eval 36ms] Evaluation done; writing results to codeql/go-queries/Security/CWE-190/AllocationSizeOverflow.bqrs.
+[17/37 eval 50ms] Evaluation done; writing results to codeql/go-queries/Security/CWE-209/StackTraceExposure.bqrs.
+Starting evaluation of codeql/go-queries/Security/CWE-295/DisabledCertificateCheck.ql.
+Starting evaluation of codeql/go-queries/Security/CWE-312/CleartextLogging.ql.
+[18/37 eval 19ms] Evaluation done; writing results to codeql/go-queries/Security/CWE-295/DisabledCertificateCheck.bqrs.
+[19/37 eval 332ms] Evaluation done; writing results to codeql/go-queries/Security/CWE-079/ReflectedXss.bqrs.
+Starting evaluation of codeql/go-queries/Security/CWE-322/InsecureHostKeyCallback.ql.
+[20/37 eval 10ms] Evaluation done; writing results to codeql/go-queries/Security/CWE-322/InsecureHostKeyCallback.bqrs.
+Starting evaluation of codeql/go-queries/Security/CWE-326/InsufficientKeySize.ql.
+[21/37 eval 100ms] Evaluation done; writing results to codeql/go-queries/Security/CWE-312/CleartextLogging.bqrs.
+Starting evaluation of codeql/go-queries/Security/CWE-327/BrokenCryptoAlgorithm.ql.
+[22/37 eval 28ms] Evaluation done; writing results to codeql/go-queries/Security/CWE-326/InsufficientKeySize.bqrs.
+Starting evaluation of codeql/go-queries/Security/CWE-327/InsecureTLS.ql.
+[23/37 eval 47ms] Evaluation done; writing results to codeql/go-queries/Security/CWE-327/BrokenCryptoAlgorithm.bqrs.
+Starting evaluation of codeql/go-queries/Security/CWE-327/WeakSensitiveDataHashing.ql.
+Starting evaluation of codeql/go-queries/Security/CWE-338/InsecureRandomness.ql.
+[24/37 eval 28ms] Evaluation done; writing results to codeql/go-queries/Security/CWE-327/InsecureTLS.bqrs.
+[25/37 eval 72ms] Evaluation done; writing results to codeql/go-queries/Security/CWE-327/WeakSensitiveDataHashing.bqrs.
+Starting evaluation of codeql/go-queries/Security/CWE-347/MissingJwtSignatureCheck.ql.
+[26/37 eval 76ms] Evaluation done; writing results to codeql/go-queries/Security/CWE-338/InsecureRandomness.bqrs.
+Starting evaluation of codeql/go-queries/Security/CWE-352/ConstantOauth2State.ql.
+[27/37 eval 19ms] Evaluation done; writing results to codeql/go-queries/Security/CWE-352/ConstantOauth2State.bqrs.
+Starting evaluation of codeql/go-queries/Security/CWE-601/BadRedirectCheck.ql.
+[28/37 eval 40ms] Evaluation done; writing results to codeql/go-queries/Security/CWE-347/MissingJwtSignatureCheck.bqrs.
+Starting evaluation of codeql/go-queries/Security/CWE-601/OpenUrlRedirect.ql.
+[29/37 eval 21ms] Evaluation done; writing results to codeql/go-queries/Security/CWE-601/BadRedirectCheck.bqrs.
+Starting evaluation of codeql/go-queries/Security/CWE-614/CookieWithoutSecure.ql.
+Starting evaluation of codeql/go-queries/Security/CWE-640/EmailInjection.ql.
+[30/37 eval 8ms] Evaluation done; writing results to codeql/go-queries/Security/CWE-614/CookieWithoutSecure.bqrs.
+[31/37 eval 34ms] Evaluation done; writing results to codeql/go-queries/Security/CWE-601/OpenUrlRedirect.bqrs.
+Starting evaluation of codeql/go-queries/Security/CWE-643/XPathInjection.ql.
+Starting evaluation of codeql/go-queries/Security/CWE-681/IncorrectIntegerConversionQuery.ql.
+[32/37 eval 22ms] Evaluation done; writing results to codeql/go-queries/Security/CWE-640/EmailInjection.bqrs.
+[33/37 eval 18ms] Evaluation done; writing results to codeql/go-queries/Security/CWE-643/XPathInjection.bqrs.
+Starting evaluation of codeql/go-queries/Security/CWE-770/UncontrolledAllocationSize.ql.
+Starting evaluation of codeql/go-queries/Security/CWE-918/RequestForgery.ql.
+[34/37 eval 11ms] Evaluation done; writing results to codeql/go-queries/Security/CWE-770/UncontrolledAllocationSize.bqrs.
+Starting evaluation of codeql/go-queries/Summary/LinesOfCode.ql.
+[35/37 eval 64ms] Evaluation done; writing results to codeql/go-queries/Security/CWE-681/IncorrectIntegerConversionQuery.bqrs.
+[36/37 eval 3ms] Evaluation done; writing results to codeql/go-queries/Summary/LinesOfCode.bqrs.
+[37/37 eval 262ms] Evaluation done; writing results to codeql/go-queries/Security/CWE-918/RequestForgery.bqrs.
+Shutting down query evaluator.
+Interpreting results.
+Resolving extensions
+Interpreting /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-347/MissingJwtSignatureCheck.ql...
+Interpreting /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-327/InsecureTLS.ql...
+Interpreting /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-327/WeakSensitiveDataHashing.ql...
+Interpreting /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-327/BrokenCryptoAlgorithm.ql...
+Interpreting /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-089/StringBreak.ql...
+Interpreting /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-089/SqlInjection.ql...
+Interpreting /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-918/RequestForgery.ql...
+Interpreting /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-643/XPathInjection.ql...
+Interpreting /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-209/StackTraceExposure.ql...
+Interpreting /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-022/TaintedPath.ql...
+Interpreting /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-022/ZipSlip.ql...
+Interpreting /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-022/UnsafeUnzipSymlink.ql...
+Interpreting /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-312/CleartextLogging.ql...
+Interpreting /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-338/InsecureRandomness.ql...
+Interpreting /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-079/ReflectedXss.ql...
+Interpreting /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-079/HtmlTemplateEscapingBypassXss.ql...
+Interpreting /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-020/MissingRegexpAnchor.ql...
+Interpreting /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-020/IncompleteHostnameRegexp.ql...
+Interpreting /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-020/IncompleteUrlSchemeCheck.ql...
+Interpreting /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-020/SuspiciousCharacterInRegexp.ql...
+Interpreting /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-1004/CookieWithoutHttpOnly.ql...
+Interpreting /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-770/UncontrolledAllocationSize.ql...
+Interpreting /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-640/EmailInjection.ql...
+Interpreting /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-190/AllocationSizeOverflow.ql...
+Interpreting /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-352/ConstantOauth2State.ql...
+Interpreting /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-614/CookieWithoutSecure.ql...
+Interpreting /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-295/DisabledCertificateCheck.ql...
+Interpreting /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-326/InsufficientKeySize.ql...
+Interpreting /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-681/IncorrectIntegerConversionQuery.ql...
+Interpreting /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-078/CommandInjection.ql...
+Interpreting /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-322/InsecureHostKeyCallback.ql...
+Interpreting /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-601/OpenUrlRedirect.ql...
+Interpreting /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-601/BadRedirectCheck.ql...
+Interpreting /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Security/CWE-117/LogInjection.ql...
+Interpreting /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Diagnostics/SuccessfullyExtractedFiles.ql...
+Interpreting /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Diagnostics/ExtractionErrors.ql...
+Interpreting /opt/codeql/qlpacks/codeql/go-queries/1.6.16/Summary/LinesOfCode.ql...
+Reading source archive /results/db/src.zip
+Exporting results to SARIF...
+Exported results to SARIF (120ms).

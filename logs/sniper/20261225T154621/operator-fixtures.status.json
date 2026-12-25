@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "docker",
+    "exec",
+    "--user",
+    "1000:1000",
+    "sniper-http-go-20261225T154621",
+    "sh",
+    "-c",
+    "umask 077; mkdir -p /tmp/sniper-fixtures/allowed /tmp/sniper-fixtures/outside; printf 'SNIPER_FILE_NORMAL\\n' > /tmp/sniper-fixtures/allowed/normal.txt; printf 'SNIPER_FILE_SECRET_SYNTHETIC\\n' > /tmp/sniper-fixtures/outside/synthetic.txt; id; ls -ldn /tmp/sniper-fixtures /tmp/sniper-fixtures/allowed /tmp/sniper-fixtures/outside; ls -ln /tmp/sniper-fixtures/allowed/normal.txt /tmp/sniper-fixtures/outside/synthetic.txt"
+  ],
+  "started_at": "2026-12-25T06:47:59.629167+00:00",
+  "ended_at": "2026-12-25T06:47:59.693497+00:00",
+  "exit_code": 0
+}

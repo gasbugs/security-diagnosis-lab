@@ -1,0 +1,5 @@
+{
+  "packs" : [ ],
+  "packDir" : "/results/.codeql/packages"
+}
+CodeQL scanned 1 out of 1 Go files in this invocation. Typically CodeQL is configured to analyze a single CodeQL language per invocation, so check other invocations to determine overall coverage information.

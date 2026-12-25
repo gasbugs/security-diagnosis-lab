@@ -1,0 +1,16 @@
+# Local credentials and agent state
+/.aws/
+/.codex/
+/.agents/
+auth.json
+.env
+.env.*
+!.env.example
+
+# Downloaded databases, tool binaries, and build caches
+/cache/
+/reports/codeql/go-cache/
+/reports/codeql/db/
+/reports/codeql/.config/
+/reports/codeql/http-go
+/source/.git/

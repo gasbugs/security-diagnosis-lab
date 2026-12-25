@@ -1,0 +1,10 @@
+{
+  "argv": [
+    "chmod",
+    "+x",
+    "/home/gasbugs/security-diagnosis-lab/cache/docker-buildx"
+  ],
+  "started_at": "2026-12-25T05:52:48.070623+00:00",
+  "ended_at": "2026-12-25T05:52:48.073604+00:00",
+  "exit_code": 0
+}

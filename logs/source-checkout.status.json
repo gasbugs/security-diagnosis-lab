@@ -1,0 +1,13 @@
+{
+  "argv": [
+    "git",
+    "-C",
+    "/home/gasbugs/security-diagnosis-lab/source",
+    "checkout",
+    "--detach",
+    "63c4e90f432c04e79b5927ae4afc1ffc35fed197"
+  ],
+  "started_at": "2026-12-25T05:52:45.476614+00:00",
+  "ended_at": "2026-12-25T05:52:45.480028+00:00",
+  "exit_code": 0
+}

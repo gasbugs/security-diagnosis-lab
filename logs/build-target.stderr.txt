@@ -1,0 +1,75 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 982B done
+#1 DONE 0.1s
+
+#2 resolve image config for docker-image://docker.io/docker/dockerfile:1
+#2 ...
+
+#3 [auth] docker/dockerfile:pull token for registry-1.docker.io
+#3 DONE 0.0s
+
+#2 resolve image config for docker-image://docker.io/docker/dockerfile:1
+#2 DONE 1.3s
+
+#4 docker-image://docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
+#4 resolve docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183 0.0s done
+#4 CACHED
+
+#5 [internal] load metadata for docker.io/library/ubuntu:22.04
+#5 ...
+
+#6 [auth] library/golang:pull token for registry-1.docker.io
+#6 DONE 0.0s
+
+#7 [auth] library/ubuntu:pull token for registry-1.docker.io
+#7 DONE 0.0s
+
+#8 [internal] load metadata for docker.io/library/golang:1.21
+#8 DONE 1.2s
+
+#5 [internal] load metadata for docker.io/library/ubuntu:22.04
+#5 DONE 1.2s
+
+#9 [internal] load .dockerignore
+#9 transferring context: 2B done
+#9 DONE 0.1s
+
+#10 [builder 1/4] FROM docker.io/library/golang:1.21@sha256:4746d26432a9117a5f58e95cb9f954ddf0de128e9d5816886514199316e4a2fb
+#10 resolve docker.io/library/golang:1.21@sha256:4746d26432a9117a5f58e95cb9f954ddf0de128e9d5816886514199316e4a2fb 0.1s done
+#10 DONE 0.1s
+
+#11 [stage-1 1/3] FROM docker.io/library/ubuntu:22.04@sha256:f8094bc50f643efc04935a4bc01e4050c7e117cfaefc6653c8215aa876f7762f
+#11 resolve docker.io/library/ubuntu:22.04@sha256:f8094bc50f643efc04935a4bc01e4050c7e117cfaefc6653c8215aa876f7762f 0.1s done
+#11 DONE 0.1s
+
+#12 [internal] load build context
+#12 transferring context: 3.54MB 0.0s done
+#12 DONE 0.1s
+
+#13 [builder 2/4] WORKDIR /go/src/http-go
+#13 CACHED
+
+#14 [builder 3/4] COPY . .
+#14 DONE 0.1s
+
+#15 [builder 4/4] RUN CGO_ENABLED=0 GOOS=linux GOARCH=amd64 GO111MODULE=off go build -ldflags="-X main.version=spotter-lab" -o /usr/local/bin/http-go ./main.go
+#15 DONE 5.6s
+
+#16 [stage-1 2/3] WORKDIR /usr/src/app
+#16 CACHED
+
+#17 [stage-1 3/3] COPY --from=builder /usr/local/bin/http-go /usr/src/app/main
+#17 CACHED
+
+#18 exporting to image
+#18 exporting layers done
+#18 exporting manifest sha256:e2deb9c78a48dc41ea1baad9f91dc8a53cf70bfeb0a44d75b6f126e64de29f34 done
+#18 exporting config sha256:309195aefb2447291ea6fc6ae35a294d85edc0c4a3c67fce76f946e31d5070d6 done
+#18 exporting attestation manifest sha256:de42594def623eb51b96dfd39b6cf3edc9bea468fc62420547d7342521c1dc82 0.1s done
+#18 exporting manifest list sha256:917081b3a2bd11e519418765c080551826d75daba77944ad9ba968bff05b8b87
+#18 exporting manifest list sha256:917081b3a2bd11e519418765c080551826d75daba77944ad9ba968bff05b8b87 0.0s done
+#18 naming to docker.io/library/http-go-spotter:20261225T145244 done
+#18 unpacking to docker.io/library/http-go-spotter:20261225T145244 done
+#18 DONE 0.2s

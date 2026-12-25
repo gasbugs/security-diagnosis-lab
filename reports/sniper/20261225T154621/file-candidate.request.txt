@@ -1,0 +1,4 @@
+GET /lab/file?path=%2Ftmp%2Fsniper-fixtures%2Foutside%2Fsynthetic.txt HTTP/1.1
+Host: 127.0.0.1:8080
+Connection: close
+

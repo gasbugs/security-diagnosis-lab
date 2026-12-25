@@ -1,0 +1,10 @@
+{
+  "argv": [
+    "docker",
+    "pull",
+    "ghcr.io/zaproxy/zaproxy:stable"
+  ],
+  "started_at": "2026-12-25T05:53:02.840752+00:00",
+  "ended_at": "2026-12-25T05:53:03.810702+00:00",
+  "exit_code": 0
+}

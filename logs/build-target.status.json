@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "/home/gasbugs/security-diagnosis-lab/cache/docker-buildx",
+    "build",
+    "--load",
+    "--build-arg",
+    "APP_VERSION=spotter-lab",
+    "-t",
+    "http-go-spotter:20261225T145244",
+    "/home/gasbugs/security-diagnosis-lab/source"
+  ],
+  "started_at": "2026-12-25T05:52:48.091567+00:00",
+  "ended_at": "2026-12-25T05:52:57.461472+00:00",
+  "exit_code": 0
+}

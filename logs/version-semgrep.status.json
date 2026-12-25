@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "docker",
+    "run",
+    "--rm",
+    "--network",
+    "none",
+    "semgrep/semgrep:latest",
+    "semgrep",
+    "--version"
+  ],
+  "started_at": "2026-12-25T05:53:06.773244+00:00",
+  "ended_at": "2026-12-25T05:55:05.740547+00:00",
+  "exit_code": 0
+}

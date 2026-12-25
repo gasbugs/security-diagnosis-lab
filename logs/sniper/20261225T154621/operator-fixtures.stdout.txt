@@ -1,0 +1,6 @@
+uid=1000 gid=1000 groups=1000
+drwx------ 4 1000 1000 80 Dec 25 06:47 /tmp/sniper-fixtures
+drwx------ 2 1000 1000 60 Dec 25 06:47 /tmp/sniper-fixtures/allowed
+drwx------ 2 1000 1000 60 Dec 25 06:47 /tmp/sniper-fixtures/outside
+-rw------- 1 1000 1000 19 Dec 25 06:47 /tmp/sniper-fixtures/allowed/normal.txt
+-rw------- 1 1000 1000 29 Dec 25 06:47 /tmp/sniper-fixtures/outside/synthetic.txt

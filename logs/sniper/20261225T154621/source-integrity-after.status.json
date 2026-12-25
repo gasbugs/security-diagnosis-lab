@@ -1,0 +1,10 @@
+{
+  "argv": [
+    "sha256sum",
+    "-c",
+    "/home/gasbugs/security-diagnosis-lab/source-before.sha256"
+  ],
+  "started_at": "2026-12-25T06:48:01.455430+00:00",
+  "ended_at": "2026-12-25T06:48:01.463390+00:00",
+  "exit_code": 0
+}

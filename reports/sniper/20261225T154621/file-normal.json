@@ -1,0 +1,14 @@
+{
+  "group": "file",
+  "path": "/lab/file?path=%2Ftmp%2Fsniper-fixtures%2Fallowed%2Fnormal.txt",
+  "started_at": "2026-12-25T06:48:00.065Z",
+  "ended_at": "2026-12-25T06:48:00.070Z",
+  "status": 200,
+  "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "date": "Fri, 25 Dec 2026 06:48:00 GMT",
+    "content-length": "19",
+    "connection": "close"
+  },
+  "body": "SNIPER_FILE_NORMAL\n"
+}

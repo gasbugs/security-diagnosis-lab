@@ -1,0 +1,19 @@
+{
+  "argv": [
+    "docker",
+    "run",
+    "--rm",
+    "--network",
+    "none",
+    "--mount",
+    "type=bind,source=/home/gasbugs/security-diagnosis-lab/templates,target=/rules,readonly",
+    "projectdiscovery/nuclei:latest",
+    "-validate",
+    "-t",
+    "/rules/http-go-html-reflection.yaml",
+    "-duc"
+  ],
+  "started_at": "2026-12-25T05:56:09.238735+00:00",
+  "ended_at": "2026-12-25T05:56:09.756524+00:00",
+  "exit_code": 0
+}

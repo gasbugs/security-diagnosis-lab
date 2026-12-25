@@ -1,0 +1,6 @@
+/usr/local/bin/node
+/ms-playwright/chromium_headless_shell-1260/chrome-headless-shell-linux64/headless_lib_strings.pak
+/ms-playwright/chromium_headless_shell-1260/chrome-headless-shell-linux64/chrome-headless-shell
+/ms-playwright/chromium_headless_shell-1260/chrome-headless-shell-linux64/LICENSE.headless_shell
+/ms-playwright/chromium_headless_shell-1260/chrome-headless-shell-linux64/headless_lib_data.pak
+/ms-playwright/chromium_headless_shell-1260/chrome-headless-shell-linux64/headless_command_resources.pak

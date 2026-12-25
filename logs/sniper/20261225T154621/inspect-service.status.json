@@ -1,0 +1,12 @@
+{
+  "argv": [
+    "docker",
+    "inspect",
+    "sniper-http-go-20261225T154621",
+    "--format",
+    "{{json .}}"
+  ],
+  "started_at": "2026-12-25T06:47:58.816151+00:00",
+  "ended_at": "2026-12-25T06:47:58.832208+00:00",
+  "exit_code": 0
+}

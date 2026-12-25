@@ -1,0 +1,13 @@
+{
+  "argv": [
+    "docker",
+    "exec",
+    "sniper-check-20261225T154621",
+    "node",
+    "/results/probe.js",
+    "health"
+  ],
+  "started_at": "2026-12-25T06:47:59.264007+00:00",
+  "ended_at": "2026-12-25T06:47:59.629058+00:00",
+  "exit_code": 0
+}

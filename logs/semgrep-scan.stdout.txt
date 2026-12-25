@@ -1,0 +1,18 @@
+                  
+                  
+┌────────────────┐
+│ 1 Code Finding │
+└────────────────┘
+           
+    main.go
+    ❯❱ go.lang.security.injection.raw-html-format.raw-html-format
+          ❰❰ Blocking ❱❱
+          Detected user input flowing into a manually constructed HTML string. You may be accidentally       
+          bypassing secure methods of rendering HTML by manually constructing HTML and this could create a   
+          cross-site scripting vulnerability, which could let attackers steal sensitive user data. Use the   
+          `html/template` package which will safely render HTML instead, or inspect that the HTML is rendered
+          safely.                                                                                            
+          Details: https://sg.run/3r1G                                                                       
+                                                                                                             
+           57┆ fmt.Fprintf(w, "<h1>Hello %s</h1>", r.URL.Query().Get("name"))
+

@@ -1,0 +1,14 @@
+{
+  "group": "actuator",
+  "path": "/",
+  "started_at": "2026-12-25T06:48:00.910Z",
+  "ended_at": "2026-12-25T06:48:00.911Z",
+  "status": 200,
+  "headers": {
+    "content-type": "application/json",
+    "date": "Fri, 25 Dec 2026 06:48:00 GMT",
+    "content-length": "57",
+    "connection": "close"
+  },
+  "body": "{\"data\":\"Welcome! 47822bea4b9f\",\"version\":\"spotter-lab\"}\n"
+}
