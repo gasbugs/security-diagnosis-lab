@@ -29,11 +29,11 @@
 
 | 작성 역할 | 결과 파일 예시 | 다음 역할에서 명시할 입력 |
 | --- | --- | --- |
-| 관측수 | `role-results/spotter-handoff-v1.md` | 저격수 요청에 이 전달본의 경로 지정 |
-| 저격수 | `role-results/sniper-review-v1.md` | 검증관 요청에 저격수 결과와 관측수 전달본 경로 지정 |
-| 검증관 | `role-results/verifier-review-v1.md` | 수정 담당 역할에 검토 결과와 수정할 문서 경로 지정 |
-| 관측수 수정본 | `role-results/spotter-handoff-v2.md` | 재검토 요청에 수정본·기존 지적·유효한 저격수 결과 지정 |
-| 검증관 재검토 | `role-results/verifier-review-v2.md` | 후속 요청에 승인된 대상 판본과 함께 지정 |
+| 관측수 | `role-results/report-spotter-handoff-v1.md` | 저격수 요청에 이 전달본의 경로 지정 |
+| 저격수 | `role-results/report-sniper-review-v1.md` | 검증관 요청에 저격수 결과와 관측수 전달본 경로 지정 |
+| 검증관 | `role-results/report-verifier-review-v1.md` | 수정 담당 역할에 검토 결과와 수정할 문서 경로 지정 |
+| 관측수 수정본 | `role-results/report-spotter-handoff-v2.md` | 재검토 요청에 수정본·기존 지적·유효한 저격수 결과 지정 |
+| 검증관 재검토 | `role-results/report-verifier-review-v2.md` | 후속 요청에 승인된 대상 판본과 함께 지정 |
 
 같은 대화에서 역할만 바꾼 결과는 독립 검토가 아닙니다. 수정은 해당 문서의 작성 역할이 하고 재검토는 검증관이 합니다. 관측수 수정이 저격수 판단의 근거를 바꾸면 저격수 결과부터 갱신합니다.
 
