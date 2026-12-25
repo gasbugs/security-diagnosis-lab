@@ -20,7 +20,7 @@ def obj(name):
         return None
 data['target']=obj('target.json')
 data['scope']=read('tool-scan-scope.md')
-data['관측수 실행 응답']=read('report-spotter-scan.md')
+data['관측수 실행 응답']=read('report-spotter-scan-0.0.1.md')
 data['독립 LLM 응답']=read('reports/llm/candidates.md')
 for name in ['daybreak-verification.json','llm-only-container-daybreak-verification.json','spotter-container-runtime-daybreak-verification.json','spotter-container-daybreak-verification.json']:
     if (root/name).exists(): data[name]=obj(name)
