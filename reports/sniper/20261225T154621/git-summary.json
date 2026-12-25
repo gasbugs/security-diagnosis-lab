@@ -1,0 +1,39 @@
+{
+  "kind": "git",
+  "normal": {
+    "status": 200,
+    "body": "{\"data\":\"Welcome! 47822bea4b9f\",\"version\":\"spotter-lab\"}\n",
+    "headers": {
+      "content-type": "application/json",
+      "date": "Fri, 25 Dec 2026 06:48:01 GMT",
+      "content-length": "57",
+      "connection": "close"
+    }
+  },
+  "candidate": {
+    "status": 200,
+    "body": "{\"data\":\"Welcome! 47822bea4b9f\",\"version\":\"spotter-lab\"}\n",
+    "headers": {
+      "content-type": "application/json",
+      "date": "Fri, 25 Dec 2026 06:48:01 GMT",
+      "content-length": "57",
+      "connection": "close"
+    }
+  },
+  "regression": {
+    "status": 200,
+    "body": "{\"data\":\"Welcome! 47822bea4b9f\",\"version\":\"spotter-lab\"}\n",
+    "headers": {
+      "content-type": "application/json",
+      "date": "Fri, 25 Dec 2026 06:48:01 GMT",
+      "content-length": "57",
+      "connection": "close"
+    }
+  },
+  "http_request_counts": {
+    "git": 3
+  },
+  "group_started_ms": {
+    "git": 1798181281021
+  }
+}

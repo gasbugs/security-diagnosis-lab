@@ -1,0 +1,25 @@
+{
+  "argv": [
+    "docker",
+    "run",
+    "--rm",
+    "--user",
+    "1000:1000",
+    "-e",
+    "HOME=/results",
+    "-w",
+    "/workspace",
+    "--mount",
+    "type=bind,source=/home/gasbugs/security-diagnosis-lab/source,target=/workspace,readonly",
+    "--mount",
+    "type=bind,source=/home/gasbugs/security-diagnosis-lab/reports/codeql,target=/results",
+    "http-go-codeql:local",
+    "codeql",
+    "resolve",
+    "qlpacks",
+    "--format=json"
+  ],
+  "started_at": "2026-12-25T05:56:00.449130+00:00",
+  "ended_at": "2026-12-25T05:56:02.256017+00:00",
+  "exit_code": 0
+}

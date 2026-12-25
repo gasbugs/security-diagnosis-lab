@@ -1,0 +1,12 @@
+{
+  "argv": [
+    "git",
+    "-C",
+    "/home/gasbugs/security-diagnosis-lab/source",
+    "ls-files",
+    "*.go"
+  ],
+  "started_at": "2026-12-25T05:52:45.481797+00:00",
+  "ended_at": "2026-12-25T05:52:45.483408+00:00",
+  "exit_code": 0
+}

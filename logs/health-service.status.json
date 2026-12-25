@@ -1,0 +1,21 @@
+{
+  "argv": [
+    "docker",
+    "run",
+    "--rm",
+    "--network",
+    "container:http-go-spotter-20261225T145244",
+    "--entrypoint",
+    "/usr/local/go/bin/go",
+    "-e",
+    "GOCACHE=/tmp/go-cache",
+    "--mount",
+    "type=bind,source=/home/gasbugs/security-diagnosis-lab/healthcheck.go,target=/healthcheck.go,readonly",
+    "golang:1.25-bookworm",
+    "run",
+    "/healthcheck.go"
+  ],
+  "started_at": "2026-12-25T05:56:03.047279+00:00",
+  "ended_at": "2026-12-25T05:56:09.238604+00:00",
+  "exit_code": 0
+}

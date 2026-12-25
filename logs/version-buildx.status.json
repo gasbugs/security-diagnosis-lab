@@ -1,0 +1,9 @@
+{
+  "argv": [
+    "/home/gasbugs/security-diagnosis-lab/cache/docker-buildx",
+    "version"
+  ],
+  "started_at": "2026-12-25T05:52:48.073694+00:00",
+  "ended_at": "2026-12-25T05:52:48.091420+00:00",
+  "exit_code": 0
+}

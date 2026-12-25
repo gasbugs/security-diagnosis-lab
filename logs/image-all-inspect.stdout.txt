@@ -1,0 +1,442 @@
+[
+    {
+        "Id": "sha256:6c905f47039ccead7e05e9c452b9a880e02d5a410d7eb6b70fa71fd9f7f54a36",
+        "RepoTags": [
+            "aquasec/trivy:0.77.0"
+        ],
+        "RepoDigests": [
+            "aquasec/trivy@sha256:6c905f47039ccead7e05e9c452b9a880e02d5a410d7eb6b70fa71fd9f7f54a36"
+        ],
+        "Comment": "buildkit.dockerfile.v0",
+        "Created": "2026-12-01T10:52:30.1951831Z",
+        "Config": {
+            "Env": [
+                "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+            ],
+            "Entrypoint": [
+                "trivy"
+            ],
+            "WorkingDir": "/",
+            "Labels": {
+                "org.opencontainers.image.created": "2026-12-01T10:23:05Z",
+                "org.opencontainers.image.description": "A Fast Vulnerability Scanner for Containers",
+                "org.opencontainers.image.documentation": "https://trivy.dev/v0.77.0/",
+                "org.opencontainers.image.revision": "4443afacf0ed5869ea54462418ba06d9aaecdc0d",
+                "org.opencontainers.image.source": "https://github.com/aquasecurity/trivy",
+                "org.opencontainers.image.title": "trivy",
+                "org.opencontainers.image.url": "https://www.aquasec.com/products/trivy/",
+                "org.opencontainers.image.vendor": "Aqua Security",
+                "org.opencontainers.image.version": "0.77.0"
+            }
+        },
+        "Architecture": "amd64",
+        "Os": "linux",
+        "Size": 67035998,
+        "RootFS": {
+            "Type": "layers",
+            "Layers": [
+                "sha256:75c137aedfb2760f88629236cb7b797630aed0c3d91d626d1d1bb694878fc2ba",
+                "sha256:eb1a1297502e601076557655a34274f503c73f7cb01720002de509c968923b87",
+                "sha256:26a026fb63cf60ca4299075209a62e98ce378dd5f3eff9dacd965d0331be2e25",
+                "sha256:9640b12a56e9cd3180d72db5c3b98c3db2116f6f76b584c6f2917843bad5204e"
+            ]
+        },
+        "Metadata": {
+            "LastTagTime": "2026-12-25T05:52:59.49652073Z"
+        },
+        "Descriptor": {
+            "mediaType": "application/vnd.oci.image.index.v1+json",
+            "digest": "sha256:6c905f47039ccead7e05e9c452b9a880e02d5a410d7eb6b70fa71fd9f7f54a36",
+            "size": 3772
+        }
+    },
+    {
+        "Id": "sha256:2408c330d17e5454690bb878ecbe48161ca20dca131c763128f0dc4b01e27d40",
+        "RepoTags": [
+            "semgrep/semgrep:latest"
+        ],
+        "RepoDigests": [
+            "semgrep/semgrep@sha256:2408c330d17e5454690bb878ecbe48161ca20dca131c763128f0dc4b01e27d40"
+        ],
+        "Comment": "buildkit.dockerfile.v0",
+        "Created": "2026-12-09T20:47:55.489138596Z",
+        "Config": {
+            "Env": [
+                "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "SEMGREP_IN_DOCKER=1",
+                "SEMGREP_USER_AGENT_APPEND=Docker",
+                "PYTHONIOENCODING=utf8",
+                "PYTHONUNBUFFERED=1",
+                "DOCKER_OTEL_RESOURCE_ATTRIBUTES=vcs.ref.head.name=release-1.189.0,vcs.ref.head.revision=781b8d3cc171af29a6b434ae6038f1beff379681,vcs.repository.url.full=github.com/semgrep/semgrep-proprietary,docker.base_image=alpine:3.23",
+                "DD_SERVICE=semgrep-core",
+                "TSAN_OPTIONS=exitcode=0 report_signal_unsafe=0"
+            ],
+            "Cmd": [
+                "semgrep",
+                "--help"
+            ],
+            "WorkingDir": "/src",
+            "Labels": {
+                "maintainer": "support@semgrep.com",
+                "org.opencontainers.image.revision": "781b8d3cc171af29a6b434ae6038f1beff379681",
+                "org.opencontainers.image.source": "https://github.com/semgrep/semgrep-proprietary"
+            },
+            "ArgsEscaped": true
+        },
+        "Architecture": "amd64",
+        "Os": "linux",
+        "Size": 448934219,
+        "RootFS": {
+            "Type": "layers",
+            "Layers": [
+                "sha256:7900194cf2429d4e860306cd85f7b1d04154ef522ab603ff058bd8221b0cee62",
+                "sha256:c15d23eae15e39283aa58bd59e3a855a734bb00fe1fe47b8e16f7409941c9a95",
+                "sha256:622f6cd44aae628dd75abda206feaf5104cfd17a60684aa8191de55b645c7ab9",
+                "sha256:96100cecb29b13792096ea0e685c00a9fcf017308714229a3e756c8556caf576",
+                "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
+                "sha256:9ad16cf937a26ce856d02055f24aa51b2bddeecc4e5fc9d397be63a8d0183a29",
+                "sha256:93b086d3691b0eae65e6a06392e5a8e3f7a84730b6030eba3d809f381362e956",
+                "sha256:688f47bb27de14396b28b4e9db5d60beb5f0549bc5bcdac815fe5330441c27f8",
+                "sha256:21d11a23d1ef5c37828f207e2e3289b4bb24094704e6f7a4b3ad8afa3c0d16c4",
+                "sha256:2b9530f4f1d97a3d38a5618e6ded398f3e0ab50dcef0d18d0d7876d998948b95",
+                "sha256:64cec18226b4dc223575e8d83bbbe79d2baed52faed6e2596b3852282c427c77",
+                "sha256:9794b74725b1276437261b34be1907e27643507c85ae5eab069e3a7341db5193",
+                "sha256:c0700ffcd11a45eae2852bca3bd6048a9bb4e68bd3e61c82f7cf320f8c4a2bbf",
+                "sha256:b8261a07456df2d614f2bb8222e5aba242e0ede6d77b9a243416f24f0f5e9b36",
+                "sha256:1d604af11e9551dde2054334c23535b2969be080854f62a2d07c40ea2b20c105"
+            ]
+        },
+        "Metadata": {
+            "LastTagTime": "2026-12-25T05:53:01.561005679Z"
+        },
+        "Descriptor": {
+            "mediaType": "application/vnd.oci.image.index.v1+json",
+            "digest": "sha256:2408c330d17e5454690bb878ecbe48161ca20dca131c763128f0dc4b01e27d40",
+            "size": 1609
+        }
+    },
+    {
+        "Id": "sha256:582d5546902e67052097cb2d07296c642d50a1afc5e44623cb038845df9a32eb",
+        "RepoTags": [
+            "projectdiscovery/nuclei:latest"
+        ],
+        "RepoDigests": [
+            "projectdiscovery/nuclei@sha256:582d5546902e67052097cb2d07296c642d50a1afc5e44623cb038845df9a32eb"
+        ],
+        "Comment": "buildkit.dockerfile.v0",
+        "Created": "2026-08-08T12:49:33.626271407Z",
+        "Config": {
+            "Env": [
+                "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+            ],
+            "Entrypoint": [
+                "nuclei"
+            ],
+            "WorkingDir": "/",
+            "Labels": {
+                "org.opencontainers.image.authors": "ProjectDiscovery",
+                "org.opencontainers.image.created": "2026-08-08T12:44:19Z",
+                "org.opencontainers.image.description": "Nuclei is a fast, customizable vulnerability scanner powered by the global security community and built on a simple YAML-based DSL, enabling collaboration to tackle trending vulnerabilities on the internet. It helps you find vulnerabilities in your applications, APIs, networks, DNS, and cloud configurations.",
+                "org.opencontainers.image.licenses": "MIT",
+                "org.opencontainers.image.ref.name": "v3.11.1",
+                "org.opencontainers.image.revision": "a8c88feb4a1c8e961b7902534ce3af97e9d524a4",
+                "org.opencontainers.image.title": "nuclei",
+                "org.opencontainers.image.url": "https://github.com/projectdiscovery/nuclei",
+                "org.opencontainers.image.version": "3.11.1"
+            }
+        },
+        "Architecture": "amd64",
+        "Os": "linux",
+        "Size": 365100344,
+        "RootFS": {
+            "Type": "layers",
+            "Layers": [
+                "sha256:34884abbe92863fce933ed7c39c0e045631af0ed86d5cc0dfbdf9fdca426ce3c",
+                "sha256:8fd234bcedb5856cbbfd26da82e68f71221206116bcae54908d811f2fd4b2777",
+                "sha256:1041e2272a06e6bd03a86b68f2d47b92b1eac8692d04a588613a6e54dd84c814"
+            ]
+        },
+        "Metadata": {
+            "LastTagTime": "2026-12-25T05:53:02.825375868Z"
+        },
+        "Descriptor": {
+            "mediaType": "application/vnd.docker.distribution.manifest.list.v2+json",
+            "digest": "sha256:582d5546902e67052097cb2d07296c642d50a1afc5e44623cb038845df9a32eb",
+            "size": 741
+        }
+    },
+    {
+        "Id": "sha256:d0fa70b1d435b883ed66ab97f8b50a5406dc75e9fbaeef80a8884293c8f9437c",
+        "RepoTags": [
+            "ghcr.io/zaproxy/zaproxy:stable"
+        ],
+        "RepoDigests": [
+            "ghcr.io/zaproxy/zaproxy@sha256:d0fa70b1d435b883ed66ab97f8b50a5406dc75e9fbaeef80a8884293c8f9437c"
+        ],
+        "Comment": "buildkit.dockerfile.v0",
+        "Created": "2026-11-29T16:25:32.838029769Z",
+        "Config": {
+            "User": "zap",
+            "Env": [
+                "PATH=/usr/lib/jvm/java-17-openjdk-amd64/bin:/zap/:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "JAVA_HOME=/usr/lib/jvm/java-17-openjdk-amd64",
+                "ZAP_PATH=/zap/zap.sh",
+                "ZAP_PORT=8080",
+                "IS_CONTAINERIZED=true",
+                "HOME=/home/zap/",
+                "LC_ALL=C.UTF-8",
+                "LANG=C.UTF-8"
+            ],
+            "Cmd": [
+                "bash"
+            ],
+            "WorkingDir": "/zap",
+            "Labels": {
+                "maintainer": "psiinon@gmail.com",
+                "run.crashoverride.author": "thc202 <thc202@gmail.com>",
+                "run.crashoverride.branch": "main",
+                "run.crashoverride.commit-id": "57cff6151cfbb84718dee66139fd7c6bccfa1ba6",
+                "run.crashoverride.committer": "GitHub <noreply@github.com>",
+                "run.crashoverride.date-authored": "2026-11-27T15:23:51.000+00:00",
+                "run.crashoverride.date-committed": "2026-11-27T15:23:51.000+00:00",
+                "run.crashoverride.origin-uri": "https://github.com/zaproxy/zaproxy"
+            },
+            "Healthcheck": {
+                "Test": [
+                    "CMD-SHELL",
+                    "curl --silent --output /dev/null --fail http://localhost:$ZAP_PORT/ || exit 1"
+                ]
+            }
+        },
+        "Architecture": "amd64",
+        "Os": "linux",
+        "Size": 1082959885,
+        "RootFS": {
+            "Type": "layers",
+            "Layers": [
+                "sha256:606229031e76a82c486df00d2565c45a89bb848a4df0fb315d9c4c47b3682530",
+                "sha256:ffcdf81c1176d1a7385972974314b73f6967c27c106e60239540b1873095a1c3",
+                "sha256:6236286c5b71f004fb5a8513af00749bb9b4b64afaec8a45afe03db3ac94190b",
+                "sha256:00fd0d441a4962a2c14022cf462a75625a14137b79e61cb6ca1920b9ed7838df",
+                "sha256:e7967f82d7c996679fca4717a956a62033b81d1b1f9a3469ebfff6fdb76ec4ce",
+                "sha256:442c8cec948d62aefbce50f4057d196f32a1e8d4e1a7d25c95df77e670da9a63",
+                "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
+                "sha256:4d29c4d1e3508bc690b6d1990fba2ee2999498f6041bcd62c8fd73bb0270b20e",
+                "sha256:2548f0f7cbc983331962bce7f013d942b2949f5fca2c0fad83b9ada31445f0d1",
+                "sha256:73feaa5007ea3bb65f30e0622507f89183327b3eb9c46cc2be5d89db9d5e4448",
+                "sha256:155a0d03efc1ef4d90b9dc38548bb6713815eb5802066291f3a814b8dce8b415",
+                "sha256:b2f13d167b12d327d195b79b6141e26985fe872cf8b6cac15daf1a6d57188986",
+                "sha256:9455b23ede72ebf763ec8467a2bf547b5f6180aea3786af924a44e4ae4289748",
+                "sha256:1ee8bbd283240f54516a44abbfa8ee02a8f16fce0f3f81de85b6618206dc6d51",
+                "sha256:b6e09ee65fd74125c4c9085b0acf10bae1fc75803fadd7e807df7573ddb8f372",
+                "sha256:8c12f05989a63fc8899df7205e6c0c753fb0ca42e9dfbbacd58268b3107446ea",
+                "sha256:c698ba5dcea390c348dd6ead0e892627d5a447918e4788386059cc2a74414f60",
+                "sha256:fc1f8dbb52f4d95cc2412ce9869a5732177bd969014f5f8c2e8377a3d8df546b",
+                "sha256:f9d58c0bb121f8b5e524e116cfbe333a060fc84dfc02606f95d752a76d0dbbdc",
+                "sha256:4257e4e3ee460b8e6b0e44423a5c2844920e41536bb586881d9507ddf0c5971e"
+            ]
+        },
+        "Metadata": {
+            "LastTagTime": "2026-12-25T05:53:03.789334521Z"
+        },
+        "Descriptor": {
+            "mediaType": "application/vnd.oci.image.index.v1+json",
+            "digest": "sha256:d0fa70b1d435b883ed66ab97f8b50a5406dc75e9fbaeef80a8884293c8f9437c",
+            "size": 925
+        }
+    },
+    {
+        "Id": "sha256:3b4a11519ad929d1e1d261a12cff056f0c85b735253d7d861346b9c6f8b36437",
+        "RepoTags": [
+            "golang:1.25-bookworm"
+        ],
+        "RepoDigests": [
+            "golang@sha256:3b4a11519ad929d1e1d261a12cff056f0c85b735253d7d861346b9c6f8b36437"
+        ],
+        "Comment": "buildkit.dockerfile.v0",
+        "Created": "2026-08-19T17:49:54.454369397Z",
+        "Config": {
+            "Env": [
+                "PATH=/go/bin:/usr/local/go/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "GOLANG_VERSION=1.25.14",
+                "GOTOOLCHAIN=local",
+                "GOPATH=/go"
+            ],
+            "Cmd": [
+                "bash"
+            ],
+            "WorkingDir": "/go"
+        },
+        "Architecture": "amd64",
+        "Os": "linux",
+        "Size": 289799996,
+        "RootFS": {
+            "Type": "layers",
+            "Layers": [
+                "sha256:63ecca237e30aca8ae79232ae01dddab7d8b42302f654f343f7cc7ddae60d57c",
+                "sha256:e62aadfda549a23e76f5bb43a9a5c652f9e7312aba9edf5c1411f7d0aed54eed",
+                "sha256:3acdb7d9b7ebcd7f62d99a996099a57b8367821f4d9a3f4b52239934425a7b98",
+                "sha256:6278c1f4144901e76b467bbd4cdbd2bce7e026411d615ae510ae8832c56278a2",
+                "sha256:b2fa6852ca3126152f0b8e37ec1c9318fd684702c72caa36bcbb66b83ff4af4f",
+                "sha256:2fad1eb2f9d90c59cab28cda133057efaaff2592ef762f9d7615a87b20ef202e",
+                "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+            ]
+        },
+        "Metadata": {
+            "LastTagTime": "2026-12-25T05:53:05.802017207Z"
+        },
+        "Descriptor": {
+            "mediaType": "application/vnd.oci.image.index.v1+json",
+            "digest": "sha256:3b4a11519ad929d1e1d261a12cff056f0c85b735253d7d861346b9c6f8b36437",
+            "size": 6531
+        }
+    },
+    {
+        "Architecture": "amd64",
+        "Config": {
+            "Cmd": [
+                "bash"
+            ],
+            "Env": [
+                "PATH=/opt/codeql:/usr/local/go/bin:/go/bin:/usr/local/go/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "GOLANG_VERSION=1.25.14",
+                "GOTOOLCHAIN=local",
+                "GOPATH=/go"
+            ],
+            "WorkingDir": "/workspace"
+        },
+        "Created": "2026-12-22T18:48:06.727842815+09:00",
+        "Descriptor": {
+            "digest": "sha256:acf1b88f820d92a49163189fca4031ab50f7a9bbb7ee12d7cc3df97ee12bae23",
+            "mediaType": "application/vnd.oci.image.manifest.v1+json",
+            "size": 2705
+        },
+        "Id": "sha256:acf1b88f820d92a49163189fca4031ab50f7a9bbb7ee12d7cc3df97ee12bae23",
+        "Metadata": {
+            "LastTagTime": "2026-12-22T09:48:06.895915649Z"
+        },
+        "Os": "linux",
+        "Parent": "sha256:5bcf5e46cafadfd84357672d3f374c8bd486d4ca6ec1bd5bbfbc1fa562b4fa18",
+        "RepoDigests": [
+            "http-go-codeql@sha256:acf1b88f820d92a49163189fca4031ab50f7a9bbb7ee12d7cc3df97ee12bae23"
+        ],
+        "RepoTags": [
+            "http-go-codeql:local"
+        ],
+        "RootFS": {
+            "Layers": [
+                "sha256:63ecca237e30aca8ae79232ae01dddab7d8b42302f654f343f7cc7ddae60d57c",
+                "sha256:e62aadfda549a23e76f5bb43a9a5c652f9e7312aba9edf5c1411f7d0aed54eed",
+                "sha256:3acdb7d9b7ebcd7f62d99a996099a57b8367821f4d9a3f4b52239934425a7b98",
+                "sha256:6278c1f4144901e76b467bbd4cdbd2bce7e026411d615ae510ae8832c56278a2",
+                "sha256:b2fa6852ca3126152f0b8e37ec1c9318fd684702c72caa36bcbb66b83ff4af4f",
+                "sha256:2fad1eb2f9d90c59cab28cda133057efaaff2592ef762f9d7615a87b20ef202e",
+                "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
+                "sha256:b6e3b3ea52844da9f869e98dc50acbb1dd5486263ae9945fa13ef23c573a8a8f",
+                "sha256:cf9b1d75274ae9a29d51b7dd93cee131af6cb05c9d70b6fa52ec0ecc4d4dfb2f",
+                "sha256:c552eecb156985d23245e73221482bbb58fb26014fd68794e1275d23a43be97a",
+                "sha256:e27aac9cb1133c5aac5f121e13f8a7aee466518afad659ccd41b3ead67c1f42a"
+            ],
+            "Type": "layers"
+        },
+        "Size": 1010183213
+    },
+    {
+        "Architecture": "amd64",
+        "Config": {
+            "Cmd": [
+                "bash"
+            ],
+            "Env": [
+                "PATH=/opt/codeql:/usr/local/go/bin:/go/bin:/usr/local/go/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "GOLANG_VERSION=1.25.14",
+                "GOTOOLCHAIN=local",
+                "GOPATH=/go"
+            ],
+            "WorkingDir": "/workspace"
+        },
+        "Created": "2026-12-25T00:27:53.457024055+09:00",
+        "Descriptor": {
+            "digest": "sha256:29072579bd7e07903478af11e3dfe2b939dccb54a7244558fd66524a05eb3b2d",
+            "mediaType": "application/vnd.oci.image.manifest.v1+json",
+            "size": 2922
+        },
+        "Id": "sha256:29072579bd7e07903478af11e3dfe2b939dccb54a7244558fd66524a05eb3b2d",
+        "Metadata": {
+            "LastTagTime": "2026-12-24T15:27:53.706823832Z"
+        },
+        "Os": "linux",
+        "Parent": "sha256:acf1b88f820d92a49163189fca4031ab50f7a9bbb7ee12d7cc3df97ee12bae23",
+        "RepoDigests": [
+            "security-spotter@sha256:29072579bd7e07903478af11e3dfe2b939dccb54a7244558fd66524a05eb3b2d"
+        ],
+        "RepoTags": [
+            "security-spotter:local"
+        ],
+        "RootFS": {
+            "Layers": [
+                "sha256:63ecca237e30aca8ae79232ae01dddab7d8b42302f654f343f7cc7ddae60d57c",
+                "sha256:e62aadfda549a23e76f5bb43a9a5c652f9e7312aba9edf5c1411f7d0aed54eed",
+                "sha256:3acdb7d9b7ebcd7f62d99a996099a57b8367821f4d9a3f4b52239934425a7b98",
+                "sha256:6278c1f4144901e76b467bbd4cdbd2bce7e026411d615ae510ae8832c56278a2",
+                "sha256:b2fa6852ca3126152f0b8e37ec1c9318fd684702c72caa36bcbb66b83ff4af4f",
+                "sha256:2fad1eb2f9d90c59cab28cda133057efaaff2592ef762f9d7615a87b20ef202e",
+                "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
+                "sha256:b6e3b3ea52844da9f869e98dc50acbb1dd5486263ae9945fa13ef23c573a8a8f",
+                "sha256:cf9b1d75274ae9a29d51b7dd93cee131af6cb05c9d70b6fa52ec0ecc4d4dfb2f",
+                "sha256:c552eecb156985d23245e73221482bbb58fb26014fd68794e1275d23a43be97a",
+                "sha256:e27aac9cb1133c5aac5f121e13f8a7aee466518afad659ccd41b3ead67c1f42a",
+                "sha256:6353945598e17c3e86925fdf37358098f06ab10cb0f0de95447224029643a1d8"
+            ],
+            "Type": "layers"
+        },
+        "Size": 1010867936
+    },
+    {
+        "Id": "sha256:917081b3a2bd11e519418765c080551826d75daba77944ad9ba968bff05b8b87",
+        "RepoTags": [
+            "http-go-spotter:20261225T145244"
+        ],
+        "RepoDigests": [
+            "http-go-spotter@sha256:917081b3a2bd11e519418765c080551826d75daba77944ad9ba968bff05b8b87"
+        ],
+        "Comment": "buildkit.dockerfile.v0",
+        "Created": "2026-12-24T14:28:39.653116843+09:00",
+        "Config": {
+            "User": "1000",
+            "ExposedPorts": {
+                "8080/tcp": {}
+            },
+            "Env": [
+                "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+            ],
+            "Cmd": [
+                "/usr/src/app/main"
+            ],
+            "WorkingDir": "/usr/src/app",
+            "Labels": {
+                "org.opencontainers.image.version": "22.04"
+            },
+            "ArgsEscaped": true
+        },
+        "Architecture": "amd64",
+        "Os": "linux",
+        "Size": 34036564,
+        "RootFS": {
+            "Type": "layers",
+            "Layers": [
+                "sha256:ca472aeda8330d3fdfe3dbe0fa070f826118b2973f0c4b5c0ff5330adc5dcca1",
+                "sha256:6ed8c1418506479eeb25bb2a3ab4db3d574b57148ce7f116d32c020021134a4c",
+                "sha256:2e0909e2e2b12d9252ef5dab279be0c831858e5cf14b5da18ffa216f4340cc07"
+            ]
+        },
+        "Metadata": {
+            "LastTagTime": "2026-12-25T05:52:57.276606741Z"
+        },
+        "Descriptor": {
+            "mediaType": "application/vnd.oci.image.index.v1+json",
+            "digest": "sha256:917081b3a2bd11e519418765c080551826d75daba77944ad9ba968bff05b8b87",
+            "size": 855
+        }
+    }
+]

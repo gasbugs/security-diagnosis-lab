@@ -1,0 +1,1 @@
+cat: /tmp/sniper-fixtures/allowed/normal.txt: Permission denied

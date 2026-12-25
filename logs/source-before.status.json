@@ -1,0 +1,10 @@
+{
+  "argv": [
+    "sha256sum",
+    "/home/gasbugs/security-diagnosis-lab/source/main.go",
+    "/home/gasbugs/security-diagnosis-lab/source/Dockerfile"
+  ],
+  "started_at": "2026-12-25T05:52:45.483570+00:00",
+  "ended_at": "2026-12-25T05:52:45.486184+00:00",
+  "exit_code": 0
+}

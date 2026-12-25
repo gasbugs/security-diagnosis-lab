@@ -1,0 +1,31 @@
+{
+  "argv": [
+    "docker",
+    "run",
+    "--rm",
+    "--user",
+    "1000:1000",
+    "--group-add",
+    "106",
+    "--mount",
+    "type=bind,source=/home/gasbugs/security-diagnosis-lab,target=/home/gasbugs/security-diagnosis-lab",
+    "--mount",
+    "type=bind,source=/home/gasbugs/security-diagnosis-lab/source,target=/home/gasbugs/security-diagnosis-lab/source,readonly",
+    "--mount",
+    "type=bind,source=/var/run/docker.sock,target=/var/run/docker.sock",
+    "aquasec/trivy:0.77.0",
+    "--cache-dir",
+    "/home/gasbugs/security-diagnosis-lab/cache/trivy",
+    "image",
+    "--scanners",
+    "vuln",
+    "--format",
+    "json",
+    "--output",
+    "/home/gasbugs/security-diagnosis-lab/reports/trivy/vulnerabilities.json",
+    "http-go-spotter:20261225T145244"
+  ],
+  "started_at": "2026-12-25T05:55:20.919542+00:00",
+  "ended_at": "2026-12-25T05:55:35.314561+00:00",
+  "exit_code": 0
+}

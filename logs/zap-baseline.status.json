@@ -1,0 +1,32 @@
+{
+  "argv": [
+    "docker",
+    "run",
+    "--rm",
+    "--network",
+    "container:http-go-spotter-20261225T145244",
+    "--user",
+    "1000:1000",
+    "-e",
+    "HOME=/tmp",
+    "--mount",
+    "type=bind,source=/home/gasbugs/security-diagnosis-lab/reports/zap,target=/zap/wrk",
+    "ghcr.io/zaproxy/zaproxy:stable",
+    "zap-baseline.py",
+    "-t",
+    "http://127.0.0.1:8080/lab/hello?name=student",
+    "-m",
+    "1",
+    "-T",
+    "5",
+    "-r",
+    "baseline.html",
+    "-J",
+    "baseline.json",
+    "-w",
+    "baseline.md"
+  ],
+  "started_at": "2026-12-25T05:56:10.187707+00:00",
+  "ended_at": "2026-12-25T05:56:37.239582+00:00",
+  "exit_code": 2
+}

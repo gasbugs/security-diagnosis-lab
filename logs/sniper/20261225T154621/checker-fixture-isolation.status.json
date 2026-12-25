@@ -1,0 +1,13 @@
+{
+  "argv": [
+    "docker",
+    "exec",
+    "sniper-check-20261225T154621",
+    "node",
+    "-e",
+    "const fs=require('fs');try{fs.readFileSync('/tmp/sniper-fixtures/outside/synthetic.txt');process.exit(1)}catch(e){console.log(e.code);process.exit(e.code==='ENOENT'?0:1)}"
+  ],
+  "started_at": "2026-12-25T06:47:59.886687+00:00",
+  "ended_at": "2026-12-25T06:48:00.001242+00:00",
+  "exit_code": 0
+}

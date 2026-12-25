@@ -1,0 +1,32 @@
+{
+  "argv": [
+    "docker",
+    "run",
+    "--rm",
+    "--name",
+    "sniper-discovery-20261225T154621",
+    "--network",
+    "none",
+    "--read-only",
+    "--cap-drop",
+    "ALL",
+    "--security-opt",
+    "no-new-privileges",
+    "--cpus",
+    "1",
+    "--memory",
+    "512m",
+    "--pids-limit",
+    "128",
+    "--tmpfs",
+    "/tmp:rw,nosuid,nodev,size=256m",
+    "--entrypoint",
+    "sh",
+    "sha256:6e51ecafc37cbc4a35e851b5610767561f89e7f0de7d2e91032b74a24f854199",
+    "-c",
+    "command -v node; command -v python3; find /ms-playwright -type f -name \"*headless*\" -print"
+  ],
+  "started_at": "2026-12-25T06:46:21.663182+00:00",
+  "ended_at": "2026-12-25T06:46:22.090621+00:00",
+  "exit_code": 0
+}

@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "docker",
+    "run",
+    "-d",
+    "--name",
+    "http-go-spotter-20261225T145244",
+    "--network",
+    "none",
+    "http-go-spotter:20261225T145244"
+  ],
+  "started_at": "2026-12-25T05:56:02.256503+00:00",
+  "ended_at": "2026-12-25T05:56:03.034584+00:00",
+  "exit_code": 0
+}

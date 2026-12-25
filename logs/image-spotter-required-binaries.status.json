@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "docker",
+    "run",
+    "--rm",
+    "--network",
+    "none",
+    "--entrypoint",
+    "sh",
+    "security-spotter:local",
+    "-c",
+    "command -v bwrap >/dev/null && command -v jq >/dev/null"
+  ],
+  "started_at": "2026-12-25T05:51:22.793864+00:00",
+  "ended_at": "2026-12-25T05:51:23.165348+00:00",
+  "exit_code": 0
+}

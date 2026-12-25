@@ -1,0 +1,2611 @@
+[T 05:55:40 72] CodeQL CLI version 2.27.7
+[T 05:55:40 72] Initializing tracer.
+[T 05:55:40 72] Initializing tags.
+[T 05:55:40 72] ID set to 0000000000000048_0000000000000001 (parent root)
+[T 05:55:40 72] Initializing tracer.
+[T 05:55:40 72] Initializing tags.
+[T 05:55:40 72] ID set to 0000000000000048_0000000000000002 (parent root)
+[T 05:55:40 72] WARNING: Exec called with barename 'go'; we may have missed a compiler call.
+
+[T 05:55:40 72] ==== Candidate to intercept: go (canonical: go) ====
+[T 05:55:40 72] Lua: === Intercepted call to go ===
+[T 05:55:40 72] Executing the following tracer actions:
+[T 05:55:40 72] Tracer actions:
+[T 05:55:40 72] pre_invocations(1)
+[T 05:55:40 72] invocation: /opt/codeql/go/tools/linux64/go-extractor, args: [--mimic, go, build, -a, -o, /results/http-go, main.go]
+[T 05:55:40 72] post_invocations(0)
+[T 05:55:40 72] trace_languages(1): [go]
+[T 05:55:40 75] Attempting to switch stdout/stderr to 4...
+2026/12/25 05:55:40 Compiler: go
+2026/12/25 05:55:40 Intercepting build for build command
+2026/12/25 05:55:40 Build flags: '-a'; patterns: 'main.go'
+2026/12/25 05:55:40 Go module mode disabled.
+2026/12/25 05:55:40 Running packages.Load.
+[T 05:55:40 139] Initializing tracer.
+[T 05:55:40 139] Initializing tags.
+[T 05:55:40 139] ID set to 000000000000008B_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:40 146] Initializing tracer.
+[T 05:55:40 146] Initializing tags.
+[T 05:55:40 146] ID set to 0000000000000092_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:40 147] Initializing tracer.
+[T 05:55:40 147] Initializing tags.
+[T 05:55:40 147] ID set to 0000000000000093_0000000000000001 (parent 0000000000000092_0000000000000001)
+[T 05:55:40 147] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:40 147] Executing the following tracer actions:
+[T 05:55:40 147] Tracer actions:
+[T 05:55:40 147] pre_invocations(0)
+[T 05:55:40 147] post_invocations(0)
+[T 05:55:40 147] trace_languages(1): [go]
+[T 05:55:40 147] Initializing tracer.
+[T 05:55:40 147] Initializing tags.
+[T 05:55:40 147] ID set to 0000000000000093_0000000000000002 (parent 0000000000000093_0000000000000001)
+[T 05:55:41 149] Initializing tracer.
+[T 05:55:41 149] Initializing tags.
+[T 05:55:41 149] ID set to 0000000000000095_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:41 150] Initializing tracer.
+[T 05:55:41 150] Initializing tags.
+[T 05:55:41 150] ID set to 0000000000000096_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:41 151] Initializing tracer.
+[T 05:55:41 151] Initializing tags.
+[T 05:55:41 151] ID set to 0000000000000097_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:41 152] Initializing tracer.
+[T 05:55:41 152] Initializing tags.
+[T 05:55:41 152] ID set to 0000000000000098_0000000000000001 (parent 0000000000000097_0000000000000001)
+[T 05:55:41 152] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:41 152] Executing the following tracer actions:
+[T 05:55:41 152] Tracer actions:
+[T 05:55:41 152] pre_invocations(0)
+[T 05:55:41 152] post_invocations(0)
+[T 05:55:41 152] trace_languages(1): [go]
+[T 05:55:41 152] Initializing tracer.
+[T 05:55:41 152] Initializing tags.
+[T 05:55:41 152] ID set to 0000000000000098_0000000000000002 (parent 0000000000000098_0000000000000001)
+[T 05:55:41 153] Initializing tracer.
+[T 05:55:41 153] Initializing tags.
+[T 05:55:41 153] ID set to 0000000000000099_0000000000000001 (parent 0000000000000097_0000000000000001)
+[T 05:55:41 153] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:41 153] Executing the following tracer actions:
+[T 05:55:41 153] Tracer actions:
+[T 05:55:41 153] pre_invocations(0)
+[T 05:55:41 153] post_invocations(0)
+[T 05:55:41 153] trace_languages(1): [go]
+[T 05:55:41 153] Initializing tracer.
+[T 05:55:41 153] Initializing tags.
+[T 05:55:41 153] ID set to 0000000000000099_0000000000000002 (parent 0000000000000099_0000000000000001)
+[T 05:55:41 154] Initializing tracer.
+[T 05:55:41 154] Initializing tags.
+[T 05:55:41 154] ID set to 000000000000009A_0000000000000001 (parent 0000000000000097_0000000000000001)
+[T 05:55:41 154] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/collect2 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/collect2) ====
+[T 05:55:41 154] Executing the following tracer actions:
+[T 05:55:41 154] Tracer actions:
+[T 05:55:41 154] pre_invocations(0)
+[T 05:55:41 154] post_invocations(0)
+[T 05:55:41 154] trace_languages(1): [go]
+[T 05:55:41 154] Initializing tracer.
+[T 05:55:41 154] Initializing tags.
+[T 05:55:41 154] ID set to 000000000000009A_0000000000000002 (parent 000000000000009A_0000000000000001)
+[T 05:55:41 155] Initializing tracer.
+[T 05:55:41 155] Initializing tags.
+[T 05:55:41 155] ID set to 000000000000009B_0000000000000001 (parent 000000000000009A_0000000000000002)
+[T 05:55:41 155] ==== Candidate to intercept: /usr/bin/ld (canonical: /usr/bin/x86_64-linux-gnu-ld.bfd) ====
+[T 05:55:41 155] Executing the following tracer actions:
+[T 05:55:41 155] Tracer actions:
+[T 05:55:41 155] pre_invocations(0)
+[T 05:55:41 155] post_invocations(0)
+[T 05:55:41 155] trace_languages(1): [go]
+[T 05:55:41 155] Initializing tracer.
+[T 05:55:41 155] Initializing tags.
+[T 05:55:41 155] ID set to 000000000000009B_0000000000000002 (parent 000000000000009B_0000000000000001)
+[T 05:55:41 156] Initializing tracer.
+[T 05:55:41 156] Initializing tags.
+[T 05:55:41 156] ID set to 000000000000009C_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:41 157] Initializing tracer.
+[T 05:55:41 157] Initializing tags.
+[T 05:55:41 157] ID set to 000000000000009D_0000000000000001 (parent 000000000000009C_0000000000000001)
+[T 05:55:41 157] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:41 157] Executing the following tracer actions:
+[T 05:55:41 157] Tracer actions:
+[T 05:55:41 157] pre_invocations(0)
+[T 05:55:41 157] post_invocations(0)
+[T 05:55:41 157] trace_languages(1): [go]
+[T 05:55:41 157] Initializing tracer.
+[T 05:55:41 157] Initializing tags.
+[T 05:55:41 157] ID set to 000000000000009D_0000000000000002 (parent 000000000000009D_0000000000000001)
+[T 05:55:41 158] Initializing tracer.
+[T 05:55:41 158] Initializing tags.
+[T 05:55:41 158] ID set to 000000000000009E_0000000000000001 (parent 000000000000009C_0000000000000001)
+[T 05:55:41 158] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:41 158] Executing the following tracer actions:
+[T 05:55:41 158] Tracer actions:
+[T 05:55:41 158] pre_invocations(0)
+[T 05:55:41 158] post_invocations(0)
+[T 05:55:41 158] trace_languages(1): [go]
+[T 05:55:41 158] Initializing tracer.
+[T 05:55:41 158] Initializing tags.
+[T 05:55:41 158] ID set to 000000000000009E_0000000000000002 (parent 000000000000009E_0000000000000001)
+[T 05:55:41 159] Initializing tracer.
+[T 05:55:41 159] Initializing tags.
+[T 05:55:41 159] ID set to 000000000000009F_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:41 160] Initializing tracer.
+[T 05:55:41 160] Initializing tags.
+[T 05:55:41 160] ID set to 00000000000000A0_0000000000000001 (parent 000000000000009F_0000000000000001)
+[T 05:55:41 160] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:41 160] Executing the following tracer actions:
+[T 05:55:41 160] Tracer actions:
+[T 05:55:41 160] pre_invocations(0)
+[T 05:55:41 160] post_invocations(0)
+[T 05:55:41 160] trace_languages(1): [go]
+[T 05:55:41 160] Initializing tracer.
+[T 05:55:41 160] Initializing tags.
+[T 05:55:41 160] ID set to 00000000000000A0_0000000000000002 (parent 00000000000000A0_0000000000000001)
+[T 05:55:41 161] Initializing tracer.
+[T 05:55:41 161] Initializing tags.
+[T 05:55:41 161] ID set to 00000000000000A1_0000000000000001 (parent 000000000000009F_0000000000000001)
+[T 05:55:41 161] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:41 161] Executing the following tracer actions:
+[T 05:55:41 161] Tracer actions:
+[T 05:55:41 161] pre_invocations(0)
+[T 05:55:41 161] post_invocations(0)
+[T 05:55:41 161] trace_languages(1): [go]
+[T 05:55:41 161] Initializing tracer.
+[T 05:55:41 161] Initializing tags.
+[T 05:55:41 161] ID set to 00000000000000A1_0000000000000002 (parent 00000000000000A1_0000000000000001)
+[T 05:55:41 162] Initializing tracer.
+[T 05:55:41 162] Initializing tags.
+[T 05:55:41 162] ID set to 00000000000000A2_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:41 163] Initializing tracer.
+[T 05:55:41 163] Initializing tags.
+[T 05:55:41 163] ID set to 00000000000000A3_0000000000000001 (parent 00000000000000A2_0000000000000001)
+[T 05:55:41 163] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:41 163] Executing the following tracer actions:
+[T 05:55:41 163] Tracer actions:
+[T 05:55:41 163] pre_invocations(0)
+[T 05:55:41 163] post_invocations(0)
+[T 05:55:41 163] trace_languages(1): [go]
+[T 05:55:41 163] Initializing tracer.
+[T 05:55:41 163] Initializing tags.
+[T 05:55:41 163] ID set to 00000000000000A3_0000000000000002 (parent 00000000000000A3_0000000000000001)
+[T 05:55:41 164] Initializing tracer.
+[T 05:55:41 164] Initializing tags.
+[T 05:55:41 164] ID set to 00000000000000A4_0000000000000001 (parent 00000000000000A2_0000000000000001)
+[T 05:55:41 164] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:41 164] Executing the following tracer actions:
+[T 05:55:41 164] Tracer actions:
+[T 05:55:41 164] pre_invocations(0)
+[T 05:55:41 164] post_invocations(0)
+[T 05:55:41 164] trace_languages(1): [go]
+[T 05:55:41 164] Initializing tracer.
+[T 05:55:41 164] Initializing tags.
+[T 05:55:41 164] ID set to 00000000000000A4_0000000000000002 (parent 00000000000000A4_0000000000000001)
+[T 05:55:41 165] Initializing tracer.
+[T 05:55:41 165] Initializing tags.
+[T 05:55:41 165] ID set to 00000000000000A5_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:41 166] Initializing tracer.
+[T 05:55:41 166] Initializing tags.
+[T 05:55:41 166] ID set to 00000000000000A6_0000000000000001 (parent 00000000000000A5_0000000000000001)
+[T 05:55:41 166] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:41 166] Executing the following tracer actions:
+[T 05:55:41 166] Tracer actions:
+[T 05:55:41 166] pre_invocations(0)
+[T 05:55:41 166] post_invocations(0)
+[T 05:55:41 166] trace_languages(1): [go]
+[T 05:55:41 166] Initializing tracer.
+[T 05:55:41 166] Initializing tags.
+[T 05:55:41 166] ID set to 00000000000000A6_0000000000000002 (parent 00000000000000A6_0000000000000001)
+[T 05:55:41 167] Initializing tracer.
+[T 05:55:41 167] Initializing tags.
+[T 05:55:41 167] ID set to 00000000000000A7_0000000000000001 (parent 00000000000000A5_0000000000000001)
+[T 05:55:41 167] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:41 167] Executing the following tracer actions:
+[T 05:55:41 167] Tracer actions:
+[T 05:55:41 167] pre_invocations(0)
+[T 05:55:41 167] post_invocations(0)
+[T 05:55:41 167] trace_languages(1): [go]
+[T 05:55:41 167] Initializing tracer.
+[T 05:55:41 167] Initializing tags.
+[T 05:55:41 167] ID set to 00000000000000A7_0000000000000002 (parent 00000000000000A7_0000000000000001)
+[T 05:55:41 168] Initializing tracer.
+[T 05:55:41 168] Initializing tags.
+[T 05:55:41 168] ID set to 00000000000000A8_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:41 169] Initializing tracer.
+[T 05:55:41 169] Initializing tags.
+[T 05:55:41 169] ID set to 00000000000000A9_0000000000000001 (parent 00000000000000A8_0000000000000001)
+[T 05:55:41 169] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:41 169] Executing the following tracer actions:
+[T 05:55:41 169] Tracer actions:
+[T 05:55:41 169] pre_invocations(0)
+[T 05:55:41 169] post_invocations(0)
+[T 05:55:41 169] trace_languages(1): [go]
+[T 05:55:41 169] Initializing tracer.
+[T 05:55:41 169] Initializing tags.
+[T 05:55:41 169] ID set to 00000000000000A9_0000000000000002 (parent 00000000000000A9_0000000000000001)
+[T 05:55:41 170] Initializing tracer.
+[T 05:55:41 170] Initializing tags.
+[T 05:55:41 170] ID set to 00000000000000AA_0000000000000001 (parent 00000000000000A8_0000000000000001)
+[T 05:55:41 170] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:41 170] Executing the following tracer actions:
+[T 05:55:41 170] Tracer actions:
+[T 05:55:41 170] pre_invocations(0)
+[T 05:55:41 170] post_invocations(0)
+[T 05:55:41 170] trace_languages(1): [go]
+[T 05:55:41 170] Initializing tracer.
+[T 05:55:41 170] Initializing tags.
+[T 05:55:41 170] ID set to 00000000000000AA_0000000000000002 (parent 00000000000000AA_0000000000000001)
+[T 05:55:41 171] Initializing tracer.
+[T 05:55:41 171] Initializing tags.
+[T 05:55:41 171] ID set to 00000000000000AB_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:41 172] Initializing tracer.
+[T 05:55:41 172] Initializing tags.
+[T 05:55:41 172] ID set to 00000000000000AC_0000000000000001 (parent 00000000000000AB_0000000000000001)
+[T 05:55:41 172] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:41 172] Executing the following tracer actions:
+[T 05:55:41 172] Tracer actions:
+[T 05:55:41 172] pre_invocations(0)
+[T 05:55:41 172] post_invocations(0)
+[T 05:55:41 172] trace_languages(1): [go]
+[T 05:55:41 172] Initializing tracer.
+[T 05:55:41 172] Initializing tags.
+[T 05:55:41 172] ID set to 00000000000000AC_0000000000000002 (parent 00000000000000AC_0000000000000001)
+[T 05:55:41 173] Initializing tracer.
+[T 05:55:41 173] Initializing tags.
+[T 05:55:41 173] ID set to 00000000000000AD_0000000000000001 (parent 00000000000000AB_0000000000000001)
+[T 05:55:41 173] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:41 173] Executing the following tracer actions:
+[T 05:55:41 173] Tracer actions:
+[T 05:55:41 173] pre_invocations(0)
+[T 05:55:41 173] post_invocations(0)
+[T 05:55:41 173] trace_languages(1): [go]
+[T 05:55:41 173] Initializing tracer.
+[T 05:55:41 173] Initializing tags.
+[T 05:55:41 173] ID set to 00000000000000AD_0000000000000002 (parent 00000000000000AD_0000000000000001)
+[T 05:55:41 174] Initializing tracer.
+[T 05:55:41 174] Initializing tags.
+[T 05:55:41 174] ID set to 00000000000000AE_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:41 175] Initializing tracer.
+[T 05:55:41 175] Initializing tags.
+[T 05:55:41 175] ID set to 00000000000000AF_0000000000000001 (parent 00000000000000AE_0000000000000001)
+[T 05:55:41 175] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:41 175] Executing the following tracer actions:
+[T 05:55:41 175] Tracer actions:
+[T 05:55:41 175] pre_invocations(0)
+[T 05:55:41 175] post_invocations(0)
+[T 05:55:41 175] trace_languages(1): [go]
+[T 05:55:41 175] Initializing tracer.
+[T 05:55:41 175] Initializing tags.
+[T 05:55:41 175] ID set to 00000000000000AF_0000000000000002 (parent 00000000000000AF_0000000000000001)
+[T 05:55:41 176] Initializing tracer.
+[T 05:55:41 176] Initializing tags.
+[T 05:55:41 176] ID set to 00000000000000B0_0000000000000001 (parent 00000000000000AE_0000000000000001)
+[T 05:55:41 176] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:41 176] Executing the following tracer actions:
+[T 05:55:41 176] Tracer actions:
+[T 05:55:41 176] pre_invocations(0)
+[T 05:55:41 176] post_invocations(0)
+[T 05:55:41 176] trace_languages(1): [go]
+[T 05:55:41 176] Initializing tracer.
+[T 05:55:41 176] Initializing tags.
+[T 05:55:41 176] ID set to 00000000000000B0_0000000000000002 (parent 00000000000000B0_0000000000000001)
+[T 05:55:41 177] Initializing tracer.
+[T 05:55:41 177] Initializing tags.
+[T 05:55:41 177] ID set to 00000000000000B1_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:41 178] Initializing tracer.
+[T 05:55:41 178] Initializing tags.
+[T 05:55:41 178] ID set to 00000000000000B2_0000000000000001 (parent 00000000000000B1_0000000000000001)
+[T 05:55:41 178] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:41 178] Executing the following tracer actions:
+[T 05:55:41 178] Tracer actions:
+[T 05:55:41 178] pre_invocations(0)
+[T 05:55:41 178] post_invocations(0)
+[T 05:55:41 178] trace_languages(1): [go]
+[T 05:55:41 178] Initializing tracer.
+[T 05:55:41 178] Initializing tags.
+[T 05:55:41 178] ID set to 00000000000000B2_0000000000000002 (parent 00000000000000B2_0000000000000001)
+[T 05:55:41 179] Initializing tracer.
+[T 05:55:41 179] Initializing tags.
+[T 05:55:41 179] ID set to 00000000000000B3_0000000000000001 (parent 00000000000000B1_0000000000000001)
+[T 05:55:41 179] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:41 179] Executing the following tracer actions:
+[T 05:55:41 179] Tracer actions:
+[T 05:55:41 179] pre_invocations(0)
+[T 05:55:41 179] post_invocations(0)
+[T 05:55:41 179] trace_languages(1): [go]
+[T 05:55:41 179] Initializing tracer.
+[T 05:55:41 179] Initializing tags.
+[T 05:55:41 179] ID set to 00000000000000B3_0000000000000002 (parent 00000000000000B3_0000000000000001)
+[T 05:55:41 180] Initializing tracer.
+[T 05:55:41 180] Initializing tags.
+[T 05:55:41 180] ID set to 00000000000000B4_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:41 181] Initializing tracer.
+[T 05:55:41 181] Initializing tags.
+[T 05:55:41 181] ID set to 00000000000000B5_0000000000000001 (parent 00000000000000B4_0000000000000001)
+[T 05:55:41 181] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:41 181] Executing the following tracer actions:
+[T 05:55:41 181] Tracer actions:
+[T 05:55:41 181] pre_invocations(0)
+[T 05:55:41 181] post_invocations(0)
+[T 05:55:41 181] trace_languages(1): [go]
+[T 05:55:41 181] Initializing tracer.
+[T 05:55:41 181] Initializing tags.
+[T 05:55:41 181] ID set to 00000000000000B5_0000000000000002 (parent 00000000000000B5_0000000000000001)
+[T 05:55:41 182] Initializing tracer.
+[T 05:55:41 182] Initializing tags.
+[T 05:55:41 182] ID set to 00000000000000B6_0000000000000001 (parent 00000000000000B4_0000000000000001)
+[T 05:55:41 182] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:41 182] Executing the following tracer actions:
+[T 05:55:41 182] Tracer actions:
+[T 05:55:41 182] pre_invocations(0)
+[T 05:55:41 182] post_invocations(0)
+[T 05:55:41 182] trace_languages(1): [go]
+[T 05:55:41 182] Initializing tracer.
+[T 05:55:41 182] Initializing tags.
+[T 05:55:41 182] ID set to 00000000000000B6_0000000000000002 (parent 00000000000000B6_0000000000000001)
+[T 05:55:41 183] Initializing tracer.
+[T 05:55:41 183] Initializing tags.
+[T 05:55:41 183] ID set to 00000000000000B7_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:41 184] Initializing tracer.
+[T 05:55:41 184] Initializing tags.
+[T 05:55:41 184] ID set to 00000000000000B8_0000000000000001 (parent 00000000000000B7_0000000000000001)
+[T 05:55:41 184] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:41 184] Executing the following tracer actions:
+[T 05:55:41 184] Tracer actions:
+[T 05:55:41 184] pre_invocations(0)
+[T 05:55:41 184] post_invocations(0)
+[T 05:55:41 184] trace_languages(1): [go]
+[T 05:55:41 184] Initializing tracer.
+[T 05:55:41 184] Initializing tags.
+[T 05:55:41 184] ID set to 00000000000000B8_0000000000000002 (parent 00000000000000B8_0000000000000001)
+[T 05:55:41 185] Initializing tracer.
+[T 05:55:41 185] Initializing tags.
+[T 05:55:41 185] ID set to 00000000000000B9_0000000000000001 (parent 00000000000000B7_0000000000000001)
+[T 05:55:41 185] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:41 185] Executing the following tracer actions:
+[T 05:55:41 185] Tracer actions:
+[T 05:55:41 185] pre_invocations(0)
+[T 05:55:41 185] post_invocations(0)
+[T 05:55:41 185] trace_languages(1): [go]
+[T 05:55:41 185] Initializing tracer.
+[T 05:55:41 185] Initializing tags.
+[T 05:55:41 185] ID set to 00000000000000B9_0000000000000002 (parent 00000000000000B9_0000000000000001)
+[T 05:55:41 186] Initializing tracer.
+[T 05:55:41 186] Initializing tags.
+[T 05:55:41 186] ID set to 00000000000000BA_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:41 187] Initializing tracer.
+[T 05:55:41 187] Initializing tags.
+[T 05:55:41 187] ID set to 00000000000000BB_0000000000000001 (parent 00000000000000BA_0000000000000001)
+[T 05:55:41 187] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:41 187] Executing the following tracer actions:
+[T 05:55:41 187] Tracer actions:
+[T 05:55:41 187] pre_invocations(0)
+[T 05:55:41 187] post_invocations(0)
+[T 05:55:41 187] trace_languages(1): [go]
+[T 05:55:41 187] Initializing tracer.
+[T 05:55:41 187] Initializing tags.
+[T 05:55:41 187] ID set to 00000000000000BB_0000000000000002 (parent 00000000000000BB_0000000000000001)
+[T 05:55:41 188] Initializing tracer.
+[T 05:55:41 188] Initializing tags.
+[T 05:55:41 188] ID set to 00000000000000BC_0000000000000001 (parent 00000000000000BA_0000000000000001)
+[T 05:55:41 188] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:41 188] Executing the following tracer actions:
+[T 05:55:41 188] Tracer actions:
+[T 05:55:41 188] pre_invocations(0)
+[T 05:55:41 188] post_invocations(0)
+[T 05:55:41 188] trace_languages(1): [go]
+[T 05:55:41 188] Initializing tracer.
+[T 05:55:41 188] Initializing tags.
+[T 05:55:41 188] ID set to 00000000000000BC_0000000000000002 (parent 00000000000000BC_0000000000000001)
+[T 05:55:41 189] Initializing tracer.
+[T 05:55:41 189] Initializing tags.
+[T 05:55:41 189] ID set to 00000000000000BD_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:41 190] Initializing tracer.
+[T 05:55:41 190] Initializing tags.
+[T 05:55:41 190] ID set to 00000000000000BE_0000000000000001 (parent 00000000000000BD_0000000000000001)
+[T 05:55:41 190] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:41 190] Executing the following tracer actions:
+[T 05:55:41 190] Tracer actions:
+[T 05:55:41 190] pre_invocations(0)
+[T 05:55:41 190] post_invocations(0)
+[T 05:55:41 190] trace_languages(1): [go]
+[T 05:55:41 190] Initializing tracer.
+[T 05:55:41 190] Initializing tags.
+[T 05:55:41 190] ID set to 00000000000000BE_0000000000000002 (parent 00000000000000BE_0000000000000001)
+[T 05:55:41 191] Initializing tracer.
+[T 05:55:41 191] Initializing tags.
+[T 05:55:41 191] ID set to 00000000000000BF_0000000000000001 (parent 00000000000000BD_0000000000000001)
+[T 05:55:41 191] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:41 191] Executing the following tracer actions:
+[T 05:55:41 191] Tracer actions:
+[T 05:55:41 191] pre_invocations(0)
+[T 05:55:41 191] post_invocations(0)
+[T 05:55:41 191] trace_languages(1): [go]
+[T 05:55:41 191] Initializing tracer.
+[T 05:55:41 191] Initializing tags.
+[T 05:55:41 191] ID set to 00000000000000BF_0000000000000002 (parent 00000000000000BF_0000000000000001)
+[T 05:55:41 192] Initializing tracer.
+[T 05:55:41 192] Initializing tags.
+[T 05:55:41 192] ID set to 00000000000000C0_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:41 193] Initializing tracer.
+[T 05:55:41 193] Initializing tags.
+[T 05:55:41 193] ID set to 00000000000000C1_0000000000000001 (parent 00000000000000C0_0000000000000001)
+[T 05:55:41 193] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:41 193] Executing the following tracer actions:
+[T 05:55:41 193] Tracer actions:
+[T 05:55:41 193] pre_invocations(0)
+[T 05:55:41 193] post_invocations(0)
+[T 05:55:41 193] trace_languages(1): [go]
+[T 05:55:41 193] Initializing tracer.
+[T 05:55:41 193] Initializing tags.
+[T 05:55:41 193] ID set to 00000000000000C1_0000000000000002 (parent 00000000000000C1_0000000000000001)
+[T 05:55:41 194] Initializing tracer.
+[T 05:55:41 194] Initializing tags.
+[T 05:55:41 194] ID set to 00000000000000C2_0000000000000001 (parent 00000000000000C0_0000000000000001)
+[T 05:55:41 194] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:41 194] Executing the following tracer actions:
+[T 05:55:41 194] Tracer actions:
+[T 05:55:41 194] pre_invocations(0)
+[T 05:55:41 194] post_invocations(0)
+[T 05:55:41 194] trace_languages(1): [go]
+[T 05:55:41 194] Initializing tracer.
+[T 05:55:41 194] Initializing tags.
+[T 05:55:41 194] ID set to 00000000000000C2_0000000000000002 (parent 00000000000000C2_0000000000000001)
+[T 05:55:41 195] Initializing tracer.
+[T 05:55:41 195] Initializing tags.
+[T 05:55:41 195] ID set to 00000000000000C3_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:41 196] Initializing tracer.
+[T 05:55:41 196] Initializing tags.
+[T 05:55:41 196] ID set to 00000000000000C4_0000000000000001 (parent 00000000000000C3_0000000000000001)
+[T 05:55:41 196] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:41 196] Executing the following tracer actions:
+[T 05:55:41 196] Tracer actions:
+[T 05:55:41 196] pre_invocations(0)
+[T 05:55:41 196] post_invocations(0)
+[T 05:55:41 196] trace_languages(1): [go]
+[T 05:55:41 196] Initializing tracer.
+[T 05:55:41 196] Initializing tags.
+[T 05:55:41 196] ID set to 00000000000000C4_0000000000000002 (parent 00000000000000C4_0000000000000001)
+[T 05:55:41 197] Initializing tracer.
+[T 05:55:41 197] Initializing tags.
+[T 05:55:41 197] ID set to 00000000000000C5_0000000000000001 (parent 00000000000000C3_0000000000000001)
+[T 05:55:41 197] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:41 197] Executing the following tracer actions:
+[T 05:55:41 197] Tracer actions:
+[T 05:55:41 197] pre_invocations(0)
+[T 05:55:41 197] post_invocations(0)
+[T 05:55:41 197] trace_languages(1): [go]
+[T 05:55:41 197] Initializing tracer.
+[T 05:55:41 197] Initializing tags.
+[T 05:55:41 197] ID set to 00000000000000C5_0000000000000002 (parent 00000000000000C5_0000000000000001)
+[T 05:55:41 198] Initializing tracer.
+[T 05:55:41 198] Initializing tags.
+[T 05:55:41 198] ID set to 00000000000000C6_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:41 199] Initializing tracer.
+[T 05:55:41 199] Initializing tags.
+[T 05:55:41 199] ID set to 00000000000000C7_0000000000000001 (parent 00000000000000C6_0000000000000001)
+[T 05:55:41 199] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:41 199] Executing the following tracer actions:
+[T 05:55:41 199] Tracer actions:
+[T 05:55:41 199] pre_invocations(0)
+[T 05:55:41 199] post_invocations(0)
+[T 05:55:41 199] trace_languages(1): [go]
+[T 05:55:41 199] Initializing tracer.
+[T 05:55:41 199] Initializing tags.
+[T 05:55:41 199] ID set to 00000000000000C7_0000000000000002 (parent 00000000000000C7_0000000000000001)
+[T 05:55:41 200] Initializing tracer.
+[T 05:55:41 200] Initializing tags.
+[T 05:55:41 200] ID set to 00000000000000C8_0000000000000001 (parent 00000000000000C6_0000000000000001)
+[T 05:55:41 200] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:41 200] Executing the following tracer actions:
+[T 05:55:41 200] Tracer actions:
+[T 05:55:41 200] pre_invocations(0)
+[T 05:55:41 200] post_invocations(0)
+[T 05:55:41 200] trace_languages(1): [go]
+[T 05:55:41 200] Initializing tracer.
+[T 05:55:41 200] Initializing tags.
+[T 05:55:41 200] ID set to 00000000000000C8_0000000000000002 (parent 00000000000000C8_0000000000000001)
+[T 05:55:41 201] Initializing tracer.
+[T 05:55:41 201] Initializing tags.
+[T 05:55:41 201] ID set to 00000000000000C9_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:41 202] Initializing tracer.
+[T 05:55:41 202] Initializing tags.
+[T 05:55:41 202] ID set to 00000000000000CA_0000000000000001 (parent 00000000000000C9_0000000000000001)
+[T 05:55:41 202] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:41 202] Executing the following tracer actions:
+[T 05:55:41 202] Tracer actions:
+[T 05:55:41 202] pre_invocations(0)
+[T 05:55:41 202] post_invocations(0)
+[T 05:55:41 202] trace_languages(1): [go]
+[T 05:55:41 202] Initializing tracer.
+[T 05:55:41 202] Initializing tags.
+[T 05:55:41 202] ID set to 00000000000000CA_0000000000000002 (parent 00000000000000CA_0000000000000001)
+[T 05:55:41 203] Initializing tracer.
+[T 05:55:41 203] Initializing tags.
+[T 05:55:41 203] ID set to 00000000000000CB_0000000000000001 (parent 00000000000000C9_0000000000000001)
+[T 05:55:41 203] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:41 203] Executing the following tracer actions:
+[T 05:55:41 203] Tracer actions:
+[T 05:55:41 203] pre_invocations(0)
+[T 05:55:41 203] post_invocations(0)
+[T 05:55:41 203] trace_languages(1): [go]
+[T 05:55:41 203] Initializing tracer.
+[T 05:55:41 203] Initializing tags.
+[T 05:55:41 203] ID set to 00000000000000CB_0000000000000002 (parent 00000000000000CB_0000000000000001)
+[T 05:55:41 204] Initializing tracer.
+[T 05:55:41 204] Initializing tags.
+[T 05:55:41 204] ID set to 00000000000000CC_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:41 205] Initializing tracer.
+[T 05:55:41 205] Initializing tags.
+[T 05:55:41 205] ID set to 00000000000000CD_0000000000000001 (parent 00000000000000CC_0000000000000001)
+[T 05:55:41 205] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:41 205] Executing the following tracer actions:
+[T 05:55:41 205] Tracer actions:
+[T 05:55:41 205] pre_invocations(0)
+[T 05:55:41 205] post_invocations(0)
+[T 05:55:41 205] trace_languages(1): [go]
+[T 05:55:41 205] Initializing tracer.
+[T 05:55:41 205] Initializing tags.
+[T 05:55:41 205] ID set to 00000000000000CD_0000000000000002 (parent 00000000000000CD_0000000000000001)
+[T 05:55:41 206] Initializing tracer.
+[T 05:55:41 206] Initializing tags.
+[T 05:55:41 206] ID set to 00000000000000CE_0000000000000001 (parent 00000000000000CC_0000000000000001)
+[T 05:55:41 206] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:41 206] Executing the following tracer actions:
+[T 05:55:41 206] Tracer actions:
+[T 05:55:41 206] pre_invocations(0)
+[T 05:55:41 206] post_invocations(0)
+[T 05:55:41 206] trace_languages(1): [go]
+[T 05:55:41 206] Initializing tracer.
+[T 05:55:41 206] Initializing tags.
+[T 05:55:41 206] ID set to 00000000000000CE_0000000000000002 (parent 00000000000000CE_0000000000000001)
+[T 05:55:41 207] Initializing tracer.
+[T 05:55:41 207] Initializing tags.
+[T 05:55:41 207] ID set to 00000000000000CF_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:41 208] Initializing tracer.
+[T 05:55:41 208] Initializing tags.
+[T 05:55:41 208] ID set to 00000000000000D0_0000000000000001 (parent 00000000000000CF_0000000000000001)
+[T 05:55:41 208] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:41 208] Executing the following tracer actions:
+[T 05:55:41 208] Tracer actions:
+[T 05:55:41 208] pre_invocations(0)
+[T 05:55:41 208] post_invocations(0)
+[T 05:55:41 208] trace_languages(1): [go]
+[T 05:55:41 208] Initializing tracer.
+[T 05:55:41 208] Initializing tags.
+[T 05:55:41 208] ID set to 00000000000000D0_0000000000000002 (parent 00000000000000D0_0000000000000001)
+[T 05:55:41 209] Initializing tracer.
+[T 05:55:41 209] Initializing tags.
+[T 05:55:41 209] ID set to 00000000000000D1_0000000000000001 (parent 00000000000000CF_0000000000000001)
+[T 05:55:41 209] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:41 209] Executing the following tracer actions:
+[T 05:55:41 209] Tracer actions:
+[T 05:55:41 209] pre_invocations(0)
+[T 05:55:41 209] post_invocations(0)
+[T 05:55:41 209] trace_languages(1): [go]
+[T 05:55:41 209] Initializing tracer.
+[T 05:55:41 209] Initializing tags.
+[T 05:55:41 209] ID set to 00000000000000D1_0000000000000002 (parent 00000000000000D1_0000000000000001)
+[T 05:55:41 210] Initializing tracer.
+[T 05:55:41 210] Initializing tags.
+[T 05:55:41 210] ID set to 00000000000000D2_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:41 211] Initializing tracer.
+[T 05:55:41 211] Initializing tags.
+[T 05:55:41 211] ID set to 00000000000000D3_0000000000000001 (parent 00000000000000D2_0000000000000001)
+[T 05:55:41 211] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:41 211] Executing the following tracer actions:
+[T 05:55:41 211] Tracer actions:
+[T 05:55:41 211] pre_invocations(0)
+[T 05:55:41 211] post_invocations(0)
+[T 05:55:41 211] trace_languages(1): [go]
+[T 05:55:41 211] Initializing tracer.
+[T 05:55:41 211] Initializing tags.
+[T 05:55:41 211] ID set to 00000000000000D3_0000000000000002 (parent 00000000000000D3_0000000000000001)
+[T 05:55:41 212] Initializing tracer.
+[T 05:55:41 212] Initializing tags.
+[T 05:55:41 212] ID set to 00000000000000D4_0000000000000001 (parent 00000000000000D2_0000000000000001)
+[T 05:55:41 212] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:41 212] Executing the following tracer actions:
+[T 05:55:41 212] Tracer actions:
+[T 05:55:41 212] pre_invocations(0)
+[T 05:55:41 212] post_invocations(0)
+[T 05:55:41 212] trace_languages(1): [go]
+[T 05:55:41 212] Initializing tracer.
+[T 05:55:41 212] Initializing tags.
+[T 05:55:41 212] ID set to 00000000000000D4_0000000000000002 (parent 00000000000000D4_0000000000000001)
+[T 05:55:41 213] Initializing tracer.
+[T 05:55:41 213] Initializing tags.
+[T 05:55:41 213] ID set to 00000000000000D5_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:41 214] Initializing tracer.
+[T 05:55:41 214] Initializing tags.
+[T 05:55:41 214] ID set to 00000000000000D6_0000000000000001 (parent 00000000000000D5_0000000000000001)
+[T 05:55:41 214] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/collect2 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/collect2) ====
+[T 05:55:41 214] Executing the following tracer actions:
+[T 05:55:41 214] Tracer actions:
+[T 05:55:41 214] pre_invocations(0)
+[T 05:55:41 214] post_invocations(0)
+[T 05:55:41 214] trace_languages(1): [go]
+[T 05:55:41 214] Initializing tracer.
+[T 05:55:41 214] Initializing tags.
+[T 05:55:41 214] ID set to 00000000000000D6_0000000000000002 (parent 00000000000000D6_0000000000000001)
+[T 05:55:41 215] Initializing tracer.
+[T 05:55:41 215] Initializing tags.
+[T 05:55:41 215] ID set to 00000000000000D7_0000000000000001 (parent 00000000000000D6_0000000000000002)
+[T 05:55:41 215] ==== Candidate to intercept: /usr/bin/ld (canonical: /usr/bin/x86_64-linux-gnu-ld.bfd) ====
+[T 05:55:41 215] Executing the following tracer actions:
+[T 05:55:41 215] Tracer actions:
+[T 05:55:41 215] pre_invocations(0)
+[T 05:55:41 215] post_invocations(0)
+[T 05:55:41 215] trace_languages(1): [go]
+[T 05:55:41 215] Initializing tracer.
+[T 05:55:41 215] Initializing tags.
+[T 05:55:41 215] ID set to 00000000000000D7_0000000000000002 (parent 00000000000000D7_0000000000000001)
+[T 05:55:41 232] Initializing tracer.
+[T 05:55:41 229] Initializing tracer.
+[T 05:55:41 232] Initializing tags.
+[T 05:55:41 230] Initializing tracer.
+[T 05:55:41 231] Initializing tracer.
+[T 05:55:41 229] Initializing tags.
+[T 05:55:41 230] Initializing tags.
+[T 05:55:41 231] Initializing tags.
+[T 05:55:41 233] Initializing tracer.
+[T 05:55:41 233] Initializing tags.
+[T 05:55:41 232] ID set to 00000000000000E8_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:41 233] ID set to 00000000000000E9_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:41 229] ID set to 00000000000000E5_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:41 230] ID set to 00000000000000E6_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:41 231] ID set to 00000000000000E7_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:41 237] Initializing tracer.
+[T 05:55:41 237] Initializing tags.
+[T 05:55:41 238] Initializing tracer.
+[T 05:55:41 238] Initializing tags.
+[T 05:55:41 237] ID set to 00000000000000ED_0000000000000001 (parent 00000000000000E8_0000000000000001)
+[T 05:55:41 240] Initializing tracer.
+[T 05:55:41 240] Initializing tags.
+[T 05:55:41 237] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:41 239] Initializing tracer.
+[T 05:55:41 239] Initializing tags.
+[T 05:55:41 238] ID set to 00000000000000EE_0000000000000001 (parent 00000000000000E9_0000000000000001)
+[T 05:55:41 238] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:41 241] Initializing tracer.
+[T 05:55:41 241] Initializing tags.
+[T 05:55:41 240] ID set to 00000000000000F0_0000000000000001 (parent 00000000000000E6_0000000000000001)
+[T 05:55:41 240] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:41 239] ID set to 00000000000000EF_0000000000000001 (parent 00000000000000E5_0000000000000001)
+[T 05:55:41 239] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:41 237] Executing the following tracer actions:
+[T 05:55:41 237] Tracer actions:
+[T 05:55:41 237] pre_invocations(0)
+[T 05:55:41 237] post_invocations(0)
+[T 05:55:41 237] trace_languages(1): [go]
+[T 05:55:41 240] Executing the following tracer actions:
+[T 05:55:41 240] Tracer actions:
+[T 05:55:41 240] pre_invocations(0)
+[T 05:55:41 240] post_invocations(0)
+[T 05:55:41 240] trace_languages(1): [go]
+[T 05:55:41 238] Executing the following tracer actions:
+[T 05:55:41 238] Tracer actions:
+[T 05:55:41 238] pre_invocations(0)
+[T 05:55:41 238] post_invocations(0)
+[T 05:55:41 238] trace_languages(1): [go]
+[T 05:55:41 241] ID set to 00000000000000F1_0000000000000001 (parent 00000000000000E7_0000000000000001)
+[T 05:55:41 241] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:41 239] Executing the following tracer actions:
+[T 05:55:41 239] Tracer actions:
+[T 05:55:41 239] pre_invocations(0)
+[T 05:55:41 239] post_invocations(0)
+[T 05:55:41 239] trace_languages(1): [go]
+[T 05:55:41 241] Executing the following tracer actions:
+[T 05:55:41 241] Tracer actions:
+[T 05:55:41 241] pre_invocations(0)
+[T 05:55:41 241] post_invocations(0)
+[T 05:55:41 241] trace_languages(1): [go]
+[T 05:55:41 240] Initializing tracer.
+[T 05:55:41 238] Initializing tracer.
+[T 05:55:41 240] Initializing tags.
+[T 05:55:41 238] Initializing tags.
+[T 05:55:41 237] Initializing tracer.
+[T 05:55:41 237] Initializing tags.
+[T 05:55:41 239] Initializing tracer.
+[T 05:55:41 239] Initializing tags.
+[T 05:55:41 240] ID set to 00000000000000F0_0000000000000002 (parent 00000000000000F0_0000000000000001)
+[T 05:55:41 239] ID set to 00000000000000EF_0000000000000002 (parent 00000000000000EF_0000000000000001)
+[T 05:55:41 238] ID set to 00000000000000EE_0000000000000002 (parent 00000000000000EE_0000000000000001)
+[T 05:55:41 241] Initializing tracer.
+[T 05:55:41 241] Initializing tags.
+[T 05:55:41 237] ID set to 00000000000000ED_0000000000000002 (parent 00000000000000ED_0000000000000001)
+[T 05:55:41 241] ID set to 00000000000000F1_0000000000000002 (parent 00000000000000F1_0000000000000001)
+[T 05:55:41 243] Initializing tracer.
+[T 05:55:41 243] Initializing tags.
+[T 05:55:41 243] ID set to 00000000000000F3_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:41 244] Initializing tracer.
+[T 05:55:41 244] Initializing tags.
+[T 05:55:41 244] ID set to 00000000000000F4_0000000000000001 (parent 00000000000000F3_0000000000000001)
+[T 05:55:41 244] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:41 244] Executing the following tracer actions:
+[T 05:55:41 244] Tracer actions:
+[T 05:55:41 244] pre_invocations(0)
+[T 05:55:41 244] post_invocations(0)
+[T 05:55:41 244] trace_languages(1): [go]
+[T 05:55:41 244] Initializing tracer.
+[T 05:55:41 244] Initializing tags.
+[T 05:55:41 244] ID set to 00000000000000F4_0000000000000002 (parent 00000000000000F4_0000000000000001)
+[T 05:55:41 245] Initializing tracer.
+[T 05:55:41 245] Initializing tags.
+[T 05:55:41 245] ID set to 00000000000000F5_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:41 246] Initializing tracer.
+[T 05:55:41 246] Initializing tags.
+[T 05:55:41 246] ID set to 00000000000000F6_0000000000000001 (parent 00000000000000F5_0000000000000001)
+[T 05:55:41 246] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:41 246] Executing the following tracer actions:
+[T 05:55:41 246] Tracer actions:
+[T 05:55:41 246] pre_invocations(0)
+[T 05:55:41 246] post_invocations(0)
+[T 05:55:41 246] trace_languages(1): [go]
+[T 05:55:41 246] Initializing tracer.
+[T 05:55:41 246] Initializing tags.
+[T 05:55:41 246] ID set to 00000000000000F6_0000000000000002 (parent 00000000000000F6_0000000000000001)
+[T 05:55:41 247] Initializing tracer.
+[T 05:55:41 247] Initializing tags.
+[T 05:55:41 247] ID set to 00000000000000F7_0000000000000001 (parent 00000000000000F5_0000000000000001)
+[T 05:55:41 247] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:41 247] Executing the following tracer actions:
+[T 05:55:41 247] Tracer actions:
+[T 05:55:41 247] pre_invocations(0)
+[T 05:55:41 247] post_invocations(0)
+[T 05:55:41 247] trace_languages(1): [go]
+[T 05:55:41 247] Initializing tracer.
+[T 05:55:41 247] Initializing tags.
+[T 05:55:41 247] ID set to 00000000000000F7_0000000000000002 (parent 00000000000000F7_0000000000000001)
+[T 05:55:41 248] Initializing tracer.
+[T 05:55:41 248] Initializing tags.
+[T 05:55:41 248] ID set to 00000000000000F8_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:41 249] Initializing tracer.
+[T 05:55:41 249] Initializing tags.
+[T 05:55:41 249] ID set to 00000000000000F9_0000000000000001 (parent 00000000000000F8_0000000000000001)
+[T 05:55:41 249] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:41 249] Executing the following tracer actions:
+[T 05:55:41 249] Tracer actions:
+[T 05:55:41 249] pre_invocations(0)
+[T 05:55:41 249] post_invocations(0)
+[T 05:55:41 249] trace_languages(1): [go]
+[T 05:55:41 249] Initializing tracer.
+[T 05:55:41 249] Initializing tags.
+[T 05:55:41 249] ID set to 00000000000000F9_0000000000000002 (parent 00000000000000F9_0000000000000001)
+[T 05:55:41 250] Initializing tracer.
+[T 05:55:41 250] Initializing tags.
+[T 05:55:41 250] ID set to 00000000000000FA_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:41 251] Initializing tracer.
+[T 05:55:41 251] Initializing tags.
+[T 05:55:41 251] ID set to 00000000000000FB_0000000000000001 (parent 00000000000000FA_0000000000000001)
+[T 05:55:41 251] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:41 251] Executing the following tracer actions:
+[T 05:55:41 251] Tracer actions:
+[T 05:55:41 251] pre_invocations(0)
+[T 05:55:41 251] post_invocations(0)
+[T 05:55:41 251] trace_languages(1): [go]
+[T 05:55:41 251] Initializing tracer.
+[T 05:55:41 251] Initializing tags.
+[T 05:55:41 251] ID set to 00000000000000FB_0000000000000002 (parent 00000000000000FB_0000000000000001)
+[T 05:55:41 252] Initializing tracer.
+[T 05:55:41 252] Initializing tags.
+[T 05:55:41 252] ID set to 00000000000000FC_0000000000000001 (parent 00000000000000FA_0000000000000001)
+[T 05:55:41 252] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:41 252] Executing the following tracer actions:
+[T 05:55:41 252] Tracer actions:
+[T 05:55:41 252] pre_invocations(0)
+[T 05:55:41 252] post_invocations(0)
+[T 05:55:41 252] trace_languages(1): [go]
+[T 05:55:41 252] Initializing tracer.
+[T 05:55:41 252] Initializing tags.
+[T 05:55:41 252] ID set to 00000000000000FC_0000000000000002 (parent 00000000000000FC_0000000000000001)
+[T 05:55:41 253] Initializing tracer.
+[T 05:55:41 253] Initializing tags.
+[T 05:55:41 253] ID set to 00000000000000FD_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:41 254] Initializing tracer.
+[T 05:55:41 254] Initializing tags.
+[T 05:55:41 254] ID set to 00000000000000FE_0000000000000001 (parent 00000000000000FD_0000000000000001)
+[T 05:55:41 254] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:41 254] Executing the following tracer actions:
+[T 05:55:41 254] Tracer actions:
+[T 05:55:41 254] pre_invocations(0)
+[T 05:55:41 254] post_invocations(0)
+[T 05:55:41 254] trace_languages(1): [go]
+[T 05:55:41 254] Initializing tracer.
+[T 05:55:41 254] Initializing tags.
+[T 05:55:41 254] ID set to 00000000000000FE_0000000000000002 (parent 00000000000000FE_0000000000000001)
+[T 05:55:41 255] Initializing tracer.
+[T 05:55:41 255] Initializing tags.
+[T 05:55:41 255] ID set to 00000000000000FF_0000000000000001 (parent 00000000000000FD_0000000000000001)
+[T 05:55:41 255] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:41 255] Executing the following tracer actions:
+[T 05:55:41 255] Tracer actions:
+[T 05:55:41 255] pre_invocations(0)
+[T 05:55:41 255] post_invocations(0)
+[T 05:55:41 255] trace_languages(1): [go]
+[T 05:55:41 255] Initializing tracer.
+[T 05:55:41 255] Initializing tags.
+[T 05:55:41 255] ID set to 00000000000000FF_0000000000000002 (parent 00000000000000FF_0000000000000001)
+[T 05:55:41 256] Initializing tracer.
+[T 05:55:41 256] Initializing tags.
+[T 05:55:41 256] ID set to 0000000000000100_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:41 257] Initializing tracer.
+[T 05:55:41 257] Initializing tags.
+[T 05:55:41 257] ID set to 0000000000000101_0000000000000001 (parent 0000000000000100_0000000000000001)
+[T 05:55:41 257] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:41 257] Executing the following tracer actions:
+[T 05:55:41 257] Tracer actions:
+[T 05:55:41 257] pre_invocations(0)
+[T 05:55:41 257] post_invocations(0)
+[T 05:55:41 257] trace_languages(1): [go]
+[T 05:55:41 257] Initializing tracer.
+[T 05:55:41 257] Initializing tags.
+[T 05:55:41 257] ID set to 0000000000000101_0000000000000002 (parent 0000000000000101_0000000000000001)
+[T 05:55:41 258] Initializing tracer.
+[T 05:55:41 258] Initializing tags.
+[T 05:55:41 258] ID set to 0000000000000102_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:41 259] Initializing tracer.
+[T 05:55:41 259] Initializing tags.
+[T 05:55:41 259] ID set to 0000000000000103_0000000000000001 (parent 0000000000000102_0000000000000001)
+[T 05:55:41 259] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:41 259] Executing the following tracer actions:
+[T 05:55:41 259] Tracer actions:
+[T 05:55:41 259] pre_invocations(0)
+[T 05:55:41 259] post_invocations(0)
+[T 05:55:41 259] trace_languages(1): [go]
+[T 05:55:41 259] Initializing tracer.
+[T 05:55:41 259] Initializing tags.
+[T 05:55:41 259] ID set to 0000000000000103_0000000000000002 (parent 0000000000000103_0000000000000001)
+[T 05:55:41 260] Initializing tracer.
+[T 05:55:41 260] Initializing tags.
+[T 05:55:41 260] ID set to 0000000000000104_0000000000000001 (parent 0000000000000102_0000000000000001)
+[T 05:55:41 260] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:41 260] Executing the following tracer actions:
+[T 05:55:41 260] Tracer actions:
+[T 05:55:41 260] pre_invocations(0)
+[T 05:55:41 260] post_invocations(0)
+[T 05:55:41 260] trace_languages(1): [go]
+[T 05:55:41 260] Initializing tracer.
+[T 05:55:41 260] Initializing tags.
+[T 05:55:41 260] ID set to 0000000000000104_0000000000000002 (parent 0000000000000104_0000000000000001)
+[T 05:55:41 261] Initializing tracer.
+[T 05:55:41 261] Initializing tags.
+[T 05:55:41 261] ID set to 0000000000000105_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:41 262] Initializing tracer.
+[T 05:55:41 262] Initializing tags.
+[T 05:55:41 262] ID set to 0000000000000106_0000000000000001 (parent 0000000000000105_0000000000000001)
+[T 05:55:41 262] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:41 262] Executing the following tracer actions:
+[T 05:55:41 262] Tracer actions:
+[T 05:55:41 262] pre_invocations(0)
+[T 05:55:41 262] post_invocations(0)
+[T 05:55:41 262] trace_languages(1): [go]
+[T 05:55:41 262] Initializing tracer.
+[T 05:55:41 262] Initializing tags.
+[T 05:55:41 262] ID set to 0000000000000106_0000000000000002 (parent 0000000000000106_0000000000000001)
+[T 05:55:41 263] Initializing tracer.
+[T 05:55:41 263] Initializing tags.
+[T 05:55:41 263] ID set to 0000000000000107_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:41 264] Initializing tracer.
+[T 05:55:41 264] Initializing tags.
+[T 05:55:41 264] ID set to 0000000000000108_0000000000000001 (parent 0000000000000107_0000000000000001)
+[T 05:55:41 264] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:41 264] Executing the following tracer actions:
+[T 05:55:41 264] Tracer actions:
+[T 05:55:41 264] pre_invocations(0)
+[T 05:55:41 264] post_invocations(0)
+[T 05:55:41 264] trace_languages(1): [go]
+[T 05:55:41 264] Initializing tracer.
+[T 05:55:41 264] Initializing tags.
+[T 05:55:41 264] ID set to 0000000000000108_0000000000000002 (parent 0000000000000108_0000000000000001)
+[T 05:55:41 265] Initializing tracer.
+[T 05:55:41 265] Initializing tags.
+[T 05:55:41 265] ID set to 0000000000000109_0000000000000001 (parent 0000000000000107_0000000000000001)
+[T 05:55:41 265] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:41 265] Executing the following tracer actions:
+[T 05:55:41 265] Tracer actions:
+[T 05:55:41 265] pre_invocations(0)
+[T 05:55:41 265] post_invocations(0)
+[T 05:55:41 265] trace_languages(1): [go]
+[T 05:55:41 265] Initializing tracer.
+[T 05:55:41 265] Initializing tags.
+[T 05:55:41 265] ID set to 0000000000000109_0000000000000002 (parent 0000000000000109_0000000000000001)
+[T 05:55:41 266] Initializing tracer.
+[T 05:55:41 266] Initializing tags.
+[T 05:55:41 266] ID set to 000000000000010A_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:41 267] Initializing tracer.
+[T 05:55:41 267] Initializing tags.
+[T 05:55:41 267] ID set to 000000000000010B_0000000000000001 (parent 000000000000010A_0000000000000001)
+[T 05:55:41 267] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:41 267] Executing the following tracer actions:
+[T 05:55:41 267] Tracer actions:
+[T 05:55:41 267] pre_invocations(0)
+[T 05:55:41 267] post_invocations(0)
+[T 05:55:41 267] trace_languages(1): [go]
+[T 05:55:41 267] Initializing tracer.
+[T 05:55:41 267] Initializing tags.
+[T 05:55:41 267] ID set to 000000000000010B_0000000000000002 (parent 000000000000010B_0000000000000001)
+[T 05:55:41 268] Initializing tracer.
+[T 05:55:41 268] Initializing tags.
+[T 05:55:41 268] ID set to 000000000000010C_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:41 269] Initializing tracer.
+[T 05:55:41 269] Initializing tags.
+[T 05:55:41 269] ID set to 000000000000010D_0000000000000001 (parent 000000000000010C_0000000000000001)
+[T 05:55:41 269] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:41 269] Executing the following tracer actions:
+[T 05:55:41 269] Tracer actions:
+[T 05:55:41 269] pre_invocations(0)
+[T 05:55:41 269] post_invocations(0)
+[T 05:55:41 269] trace_languages(1): [go]
+[T 05:55:41 269] Initializing tracer.
+[T 05:55:41 269] Initializing tags.
+[T 05:55:41 269] ID set to 000000000000010D_0000000000000002 (parent 000000000000010D_0000000000000001)
+[T 05:55:41 270] Initializing tracer.
+[T 05:55:41 270] Initializing tags.
+[T 05:55:41 270] ID set to 000000000000010E_0000000000000001 (parent 000000000000010C_0000000000000001)
+[T 05:55:41 270] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:41 270] Executing the following tracer actions:
+[T 05:55:41 270] Tracer actions:
+[T 05:55:41 270] pre_invocations(0)
+[T 05:55:41 270] post_invocations(0)
+[T 05:55:41 270] trace_languages(1): [go]
+[T 05:55:41 270] Initializing tracer.
+[T 05:55:41 270] Initializing tags.
+[T 05:55:41 270] ID set to 000000000000010E_0000000000000002 (parent 000000000000010E_0000000000000001)
+[T 05:55:41 271] Initializing tracer.
+[T 05:55:41 271] Initializing tags.
+[T 05:55:41 271] ID set to 000000000000010F_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:41 272] Initializing tracer.
+[T 05:55:41 272] Initializing tags.
+[T 05:55:41 272] ID set to 0000000000000110_0000000000000001 (parent 000000000000010F_0000000000000001)
+[T 05:55:41 272] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:41 272] Executing the following tracer actions:
+[T 05:55:41 272] Tracer actions:
+[T 05:55:41 272] pre_invocations(0)
+[T 05:55:41 272] post_invocations(0)
+[T 05:55:41 272] trace_languages(1): [go]
+[T 05:55:41 272] Initializing tracer.
+[T 05:55:41 272] Initializing tags.
+[T 05:55:41 272] ID set to 0000000000000110_0000000000000002 (parent 0000000000000110_0000000000000001)
+[T 05:55:41 273] Initializing tracer.
+[T 05:55:41 273] Initializing tags.
+[T 05:55:41 273] ID set to 0000000000000111_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:41 274] Initializing tracer.
+[T 05:55:41 274] Initializing tags.
+[T 05:55:41 274] ID set to 0000000000000112_0000000000000001 (parent 0000000000000111_0000000000000001)
+[T 05:55:41 274] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:41 274] Executing the following tracer actions:
+[T 05:55:41 274] Tracer actions:
+[T 05:55:41 274] pre_invocations(0)
+[T 05:55:41 274] post_invocations(0)
+[T 05:55:41 274] trace_languages(1): [go]
+[T 05:55:41 274] Initializing tracer.
+[T 05:55:41 274] Initializing tags.
+[T 05:55:41 274] ID set to 0000000000000112_0000000000000002 (parent 0000000000000112_0000000000000001)
+[T 05:55:41 275] Initializing tracer.
+[T 05:55:41 275] Initializing tags.
+[T 05:55:41 275] ID set to 0000000000000113_0000000000000001 (parent 0000000000000111_0000000000000001)
+[T 05:55:41 275] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:41 275] Executing the following tracer actions:
+[T 05:55:41 275] Tracer actions:
+[T 05:55:41 275] pre_invocations(0)
+[T 05:55:41 275] post_invocations(0)
+[T 05:55:41 275] trace_languages(1): [go]
+[T 05:55:41 275] Initializing tracer.
+[T 05:55:41 275] Initializing tags.
+[T 05:55:41 275] ID set to 0000000000000113_0000000000000002 (parent 0000000000000113_0000000000000001)
+[T 05:55:41 276] Initializing tracer.
+[T 05:55:41 276] Initializing tags.
+[T 05:55:41 276] ID set to 0000000000000114_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:41 277] Initializing tracer.
+[T 05:55:41 277] Initializing tags.
+[T 05:55:41 277] ID set to 0000000000000115_0000000000000001 (parent 0000000000000114_0000000000000001)
+[T 05:55:41 277] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:41 277] Executing the following tracer actions:
+[T 05:55:41 277] Tracer actions:
+[T 05:55:41 277] pre_invocations(0)
+[T 05:55:41 277] post_invocations(0)
+[T 05:55:41 277] trace_languages(1): [go]
+[T 05:55:41 277] Initializing tracer.
+[T 05:55:41 277] Initializing tags.
+[T 05:55:41 277] ID set to 0000000000000115_0000000000000002 (parent 0000000000000115_0000000000000001)
+[T 05:55:41 278] Initializing tracer.
+[T 05:55:41 278] Initializing tags.
+[T 05:55:41 278] ID set to 0000000000000116_0000000000000001 (parent 0000000000000114_0000000000000001)
+[T 05:55:41 278] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:41 278] Executing the following tracer actions:
+[T 05:55:41 278] Tracer actions:
+[T 05:55:41 278] pre_invocations(0)
+[T 05:55:41 278] post_invocations(0)
+[T 05:55:41 278] trace_languages(1): [go]
+[T 05:55:41 278] Initializing tracer.
+[T 05:55:41 278] Initializing tags.
+[T 05:55:41 278] ID set to 0000000000000116_0000000000000002 (parent 0000000000000116_0000000000000001)
+[T 05:55:41 279] Initializing tracer.
+[T 05:55:41 279] Initializing tags.
+[T 05:55:41 279] ID set to 0000000000000117_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:41 280] Initializing tracer.
+[T 05:55:41 280] Initializing tags.
+[T 05:55:41 280] ID set to 0000000000000118_0000000000000001 (parent 0000000000000117_0000000000000001)
+[T 05:55:41 280] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:41 280] Executing the following tracer actions:
+[T 05:55:41 280] Tracer actions:
+[T 05:55:41 280] pre_invocations(0)
+[T 05:55:41 280] post_invocations(0)
+[T 05:55:41 280] trace_languages(1): [go]
+[T 05:55:41 280] Initializing tracer.
+[T 05:55:41 280] Initializing tags.
+[T 05:55:41 280] ID set to 0000000000000118_0000000000000002 (parent 0000000000000118_0000000000000001)
+[T 05:55:41 281] Initializing tracer.
+[T 05:55:41 281] Initializing tags.
+[T 05:55:41 281] ID set to 0000000000000119_0000000000000001 (parent 0000000000000117_0000000000000001)
+[T 05:55:41 281] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:41 281] Executing the following tracer actions:
+[T 05:55:41 281] Tracer actions:
+[T 05:55:41 281] pre_invocations(0)
+[T 05:55:41 281] post_invocations(0)
+[T 05:55:41 281] trace_languages(1): [go]
+[T 05:55:41 281] Initializing tracer.
+[T 05:55:41 281] Initializing tags.
+[T 05:55:41 281] ID set to 0000000000000119_0000000000000002 (parent 0000000000000119_0000000000000001)
+[T 05:55:41 282] Initializing tracer.
+[T 05:55:41 282] Initializing tags.
+[T 05:55:41 282] ID set to 000000000000011A_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:41 283] Initializing tracer.
+[T 05:55:41 283] Initializing tags.
+[T 05:55:41 283] ID set to 000000000000011B_0000000000000001 (parent 000000000000011A_0000000000000001)
+[T 05:55:41 283] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:41 283] Executing the following tracer actions:
+[T 05:55:41 283] Tracer actions:
+[T 05:55:41 283] pre_invocations(0)
+[T 05:55:41 283] post_invocations(0)
+[T 05:55:41 283] trace_languages(1): [go]
+[T 05:55:41 283] Initializing tracer.
+[T 05:55:41 283] Initializing tags.
+[T 05:55:41 283] ID set to 000000000000011B_0000000000000002 (parent 000000000000011B_0000000000000001)
+[T 05:55:41 284] Initializing tracer.
+[T 05:55:41 284] Initializing tags.
+[T 05:55:41 284] ID set to 000000000000011C_0000000000000001 (parent 000000000000011A_0000000000000001)
+[T 05:55:41 284] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:41 284] Executing the following tracer actions:
+[T 05:55:41 284] Tracer actions:
+[T 05:55:41 284] pre_invocations(0)
+[T 05:55:41 284] post_invocations(0)
+[T 05:55:41 284] trace_languages(1): [go]
+[T 05:55:41 284] Initializing tracer.
+[T 05:55:41 284] Initializing tags.
+[T 05:55:41 284] ID set to 000000000000011C_0000000000000002 (parent 000000000000011C_0000000000000001)
+[T 05:55:41 285] Initializing tracer.
+[T 05:55:41 285] Initializing tags.
+[T 05:55:41 285] ID set to 000000000000011D_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:41 286] Initializing tracer.
+[T 05:55:41 286] Initializing tags.
+[T 05:55:41 286] ID set to 000000000000011E_0000000000000001 (parent 000000000000011D_0000000000000001)
+[T 05:55:41 286] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:41 286] Executing the following tracer actions:
+[T 05:55:41 286] Tracer actions:
+[T 05:55:41 286] pre_invocations(0)
+[T 05:55:41 286] post_invocations(0)
+[T 05:55:41 286] trace_languages(1): [go]
+[T 05:55:41 286] Initializing tracer.
+[T 05:55:41 286] Initializing tags.
+[T 05:55:41 286] ID set to 000000000000011E_0000000000000002 (parent 000000000000011E_0000000000000001)
+[T 05:55:41 287] Initializing tracer.
+[T 05:55:41 287] Initializing tags.
+[T 05:55:41 287] ID set to 000000000000011F_0000000000000001 (parent 000000000000011D_0000000000000001)
+[T 05:55:41 287] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:41 287] Executing the following tracer actions:
+[T 05:55:41 287] Tracer actions:
+[T 05:55:41 287] pre_invocations(0)
+[T 05:55:41 287] post_invocations(0)
+[T 05:55:41 287] trace_languages(1): [go]
+[T 05:55:41 287] Initializing tracer.
+[T 05:55:41 287] Initializing tags.
+[T 05:55:41 287] ID set to 000000000000011F_0000000000000002 (parent 000000000000011F_0000000000000001)
+[T 05:55:41 288] Initializing tracer.
+[T 05:55:41 288] Initializing tags.
+[T 05:55:41 288] ID set to 0000000000000120_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:41 289] Initializing tracer.
+[T 05:55:41 289] Initializing tags.
+[T 05:55:41 289] ID set to 0000000000000121_0000000000000001 (parent 0000000000000120_0000000000000001)
+[T 05:55:41 289] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:41 289] Executing the following tracer actions:
+[T 05:55:41 289] Tracer actions:
+[T 05:55:41 289] pre_invocations(0)
+[T 05:55:41 289] post_invocations(0)
+[T 05:55:41 289] trace_languages(1): [go]
+[T 05:55:41 289] Initializing tracer.
+[T 05:55:41 289] Initializing tags.
+[T 05:55:41 289] ID set to 0000000000000121_0000000000000002 (parent 0000000000000121_0000000000000001)
+[T 05:55:41 290] Initializing tracer.
+[T 05:55:41 290] Initializing tags.
+[T 05:55:41 290] ID set to 0000000000000122_0000000000000001 (parent 0000000000000120_0000000000000001)
+[T 05:55:41 290] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:41 290] Executing the following tracer actions:
+[T 05:55:41 290] Tracer actions:
+[T 05:55:41 290] pre_invocations(0)
+[T 05:55:41 290] post_invocations(0)
+[T 05:55:41 290] trace_languages(1): [go]
+[T 05:55:41 290] Initializing tracer.
+[T 05:55:41 290] Initializing tags.
+[T 05:55:41 290] ID set to 0000000000000122_0000000000000002 (parent 0000000000000122_0000000000000001)
+[T 05:55:41 291] Initializing tracer.
+[T 05:55:41 291] Initializing tags.
+[T 05:55:41 291] ID set to 0000000000000123_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:41 292] Initializing tracer.
+[T 05:55:41 292] Initializing tags.
+[T 05:55:41 292] ID set to 0000000000000124_0000000000000001 (parent 0000000000000123_0000000000000001)
+[T 05:55:41 292] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:41 292] Executing the following tracer actions:
+[T 05:55:41 292] Tracer actions:
+[T 05:55:41 292] pre_invocations(0)
+[T 05:55:41 292] post_invocations(0)
+[T 05:55:41 292] trace_languages(1): [go]
+[T 05:55:41 292] Initializing tracer.
+[T 05:55:41 292] Initializing tags.
+[T 05:55:41 292] ID set to 0000000000000124_0000000000000002 (parent 0000000000000124_0000000000000001)
+[T 05:55:42 293] Initializing tracer.
+[T 05:55:42 293] Initializing tags.
+[T 05:55:42 293] ID set to 0000000000000125_0000000000000001 (parent 0000000000000123_0000000000000001)
+[T 05:55:42 293] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:42 293] Executing the following tracer actions:
+[T 05:55:42 293] Tracer actions:
+[T 05:55:42 293] pre_invocations(0)
+[T 05:55:42 293] post_invocations(0)
+[T 05:55:42 293] trace_languages(1): [go]
+[T 05:55:42 293] Initializing tracer.
+[T 05:55:42 293] Initializing tags.
+[T 05:55:42 293] ID set to 0000000000000125_0000000000000002 (parent 0000000000000125_0000000000000001)
+[T 05:55:42 294] Initializing tracer.
+[T 05:55:42 294] Initializing tags.
+[T 05:55:42 294] ID set to 0000000000000126_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:42 295] Initializing tracer.
+[T 05:55:42 295] Initializing tags.
+[T 05:55:42 295] ID set to 0000000000000127_0000000000000001 (parent 0000000000000126_0000000000000001)
+[T 05:55:42 295] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:42 295] Executing the following tracer actions:
+[T 05:55:42 295] Tracer actions:
+[T 05:55:42 295] pre_invocations(0)
+[T 05:55:42 295] post_invocations(0)
+[T 05:55:42 295] trace_languages(1): [go]
+[T 05:55:42 295] Initializing tracer.
+[T 05:55:42 295] Initializing tags.
+[T 05:55:42 295] ID set to 0000000000000127_0000000000000002 (parent 0000000000000127_0000000000000001)
+[T 05:55:42 296] Initializing tracer.
+[T 05:55:42 296] Initializing tags.
+[T 05:55:42 296] ID set to 0000000000000128_0000000000000001 (parent 0000000000000126_0000000000000001)
+[T 05:55:42 296] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:42 296] Executing the following tracer actions:
+[T 05:55:42 296] Tracer actions:
+[T 05:55:42 296] pre_invocations(0)
+[T 05:55:42 296] post_invocations(0)
+[T 05:55:42 296] trace_languages(1): [go]
+[T 05:55:42 296] Initializing tracer.
+[T 05:55:42 296] Initializing tags.
+[T 05:55:42 296] ID set to 0000000000000128_0000000000000002 (parent 0000000000000128_0000000000000001)
+[T 05:55:42 297] Initializing tracer.
+[T 05:55:42 297] Initializing tags.
+[T 05:55:42 297] ID set to 0000000000000129_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:42 298] Initializing tracer.
+[T 05:55:42 298] Initializing tags.
+[T 05:55:42 298] ID set to 000000000000012A_0000000000000001 (parent 0000000000000129_0000000000000001)
+[T 05:55:42 298] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/collect2 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/collect2) ====
+[T 05:55:42 298] Executing the following tracer actions:
+[T 05:55:42 298] Tracer actions:
+[T 05:55:42 298] pre_invocations(0)
+[T 05:55:42 298] post_invocations(0)
+[T 05:55:42 298] trace_languages(1): [go]
+[T 05:55:42 298] Initializing tracer.
+[T 05:55:42 298] Initializing tags.
+[T 05:55:42 298] ID set to 000000000000012A_0000000000000002 (parent 000000000000012A_0000000000000001)
+[T 05:55:42 299] Initializing tracer.
+[T 05:55:42 299] Initializing tags.
+[T 05:55:42 299] ID set to 000000000000012B_0000000000000001 (parent 000000000000012A_0000000000000002)
+[T 05:55:42 299] ==== Candidate to intercept: /usr/bin/ld (canonical: /usr/bin/x86_64-linux-gnu-ld.bfd) ====
+[T 05:55:42 299] Executing the following tracer actions:
+[T 05:55:42 299] Tracer actions:
+[T 05:55:42 299] pre_invocations(0)
+[T 05:55:42 299] post_invocations(0)
+[T 05:55:42 299] trace_languages(1): [go]
+[T 05:55:42 299] Initializing tracer.
+[T 05:55:42 299] Initializing tags.
+[T 05:55:42 299] ID set to 000000000000012B_0000000000000002 (parent 000000000000012B_0000000000000001)
+2026/12/25 05:55:42 Done running packages.Load.
+2026/12/25 05:55:42 Extracting universe scope.
+2026/12/25 05:55:42 Done extracting universe scope.
+2026/12/25 05:55:42 Running go list to resolve package and module directories.
+[T 05:55:42 348] Initializing tracer.
+[T 05:55:42 348] Initializing tags.
+[T 05:55:42 348] ID set to 000000000000015C_0000000000000001 (parent 0000000000000048_0000000000000002)
+2026/12/25 05:55:42 Done running go list deps: resolved 185 packages.
+2026/12/25 05:55:42 Done extracting types for package internal/goarch.
+2026/12/25 05:55:42 Done extracting types for package unsafe.
+2026/12/25 05:55:42 Done extracting types for package internal/abi.
+2026/12/25 05:55:42 Done extracting types for package internal/unsafeheader.
+2026/12/25 05:55:42 Done extracting types for package internal/cpu.
+2026/12/25 05:55:42 Done extracting types for package internal/bytealg.
+2026/12/25 05:55:42 Done extracting types for package internal/byteorder.
+2026/12/25 05:55:42 Done extracting types for package internal/chacha8rand.
+2026/12/25 05:55:42 Done extracting types for package internal/coverage/rtcov.
+2026/12/25 05:55:42 Done extracting types for package internal/godebugs.
+2026/12/25 05:55:42 Done extracting types for package internal/goexperiment.
+2026/12/25 05:55:42 Done extracting types for package internal/goos.
+2026/12/25 05:55:42 Done extracting types for package internal/profilerecord.
+2026/12/25 05:55:42 Done extracting types for package internal/runtime/atomic.
+2026/12/25 05:55:42 Done extracting types for package internal/runtime/math.
+2026/12/25 05:55:42 Done extracting types for package internal/runtime/strconv.
+2026/12/25 05:55:42 Done extracting types for package internal/runtime/syscall.
+2026/12/25 05:55:42 Done extracting types for package internal/runtime/cgroup.
+2026/12/25 05:55:42 Done extracting types for package internal/runtime/exithook.
+2026/12/25 05:55:42 Done extracting types for package internal/runtime/gc.
+2026/12/25 05:55:42 Done extracting types for package internal/asan.
+2026/12/25 05:55:42 Done extracting types for package internal/msan.
+2026/12/25 05:55:42 Done extracting types for package internal/race.
+2026/12/25 05:55:42 Done extracting types for package internal/runtime/sys.
+2026/12/25 05:55:42 Done extracting types for package internal/runtime/maps.
+2026/12/25 05:55:42 Done extracting types for package internal/stringslite.
+2026/12/25 05:55:42 Done extracting types for package internal/trace/tracev2.
+2026/12/25 05:55:42 Done extracting types for package runtime.
+2026/12/25 05:55:42 Done extracting types for package internal/reflectlite.
+2026/12/25 05:55:42 Done extracting types for package errors.
+2026/12/25 05:55:42 Done extracting types for package sync/atomic.
+2026/12/25 05:55:42 Done extracting types for package internal/sync.
+2026/12/25 05:55:42 Done extracting types for package internal/synctest.
+2026/12/25 05:55:42 Done extracting types for package sync.
+2026/12/25 05:55:42 Done extracting types for package internal/bisect.
+2026/12/25 05:55:42 Done extracting types for package internal/godebug.
+2026/12/25 05:55:42 Done extracting types for package math/bits.
+2026/12/25 05:55:42 Done extracting types for package internal/itoa.
+2026/12/25 05:55:42 Done extracting types for package internal/oserror.
+2026/12/25 05:55:42 Done extracting types for package cmp.
+2026/12/25 05:55:42 Done extracting types for package iter.
+2026/12/25 05:55:42 Done extracting types for package slices.
+2026/12/25 05:55:42 Done extracting types for package syscall.
+2026/12/25 05:55:42 Done extracting types for package time.
+2026/12/25 05:55:42 Done extracting types for package context.
+2026/12/25 05:55:42 Done extracting types for package io.
+2026/12/25 05:55:42 Done extracting types for package unicode.
+2026/12/25 05:55:42 Done extracting types for package unicode/utf8.
+2026/12/25 05:55:42 Done extracting types for package bytes.
+2026/12/25 05:55:42 Done extracting types for package encoding.
+2026/12/25 05:55:42 Done extracting types for package math.
+2026/12/25 05:55:42 Done extracting types for package strconv.
+2026/12/25 05:55:42 Done extracting types for package encoding/base64.
+2026/12/25 05:55:42 Done extracting types for package reflect.
+2026/12/25 05:55:42 Done extracting types for package internal/fmtsort.
+2026/12/25 05:55:42 Done extracting types for package path.
+2026/12/25 05:55:42 Done extracting types for package io/fs.
+2026/12/25 05:55:42 Done extracting types for package internal/filepathlite.
+2026/12/25 05:55:42 Done extracting types for package internal/syscall/unix.
+2026/12/25 05:55:42 Done extracting types for package internal/poll.
+2026/12/25 05:55:42 Done extracting types for package internal/syscall/execenv.
+2026/12/25 05:55:42 Done extracting types for package internal/testlog.
+2026/12/25 05:55:42 Done extracting types for package os.
+2026/12/25 05:55:42 Done extracting types for package fmt.
+2026/12/25 05:55:42 Done extracting types for package strings.
+2026/12/25 05:55:42 Done extracting types for package unicode/utf16.
+2026/12/25 05:55:42 Done extracting types for package encoding/json.
+2026/12/25 05:55:42 Done extracting types for package log/internal.
+2026/12/25 05:55:42 Done extracting types for package log.
+2026/12/25 05:55:42 Done extracting types for package bufio.
+2026/12/25 05:55:42 Done extracting types for package sort.
+2026/12/25 05:55:42 Done extracting types for package compress/flate.
+2026/12/25 05:55:42 Done extracting types for package encoding/binary.
+2026/12/25 05:55:42 Done extracting types for package hash.
+2026/12/25 05:55:42 Done extracting types for package hash/crc32.
+2026/12/25 05:55:42 Done extracting types for package compress/gzip.
+2026/12/25 05:55:42 Done extracting types for package container/list.
+2026/12/25 05:55:42 Done extracting types for package crypto.
+2026/12/25 05:55:42 Done extracting types for package crypto/internal/fips140deps/godebug.
+2026/12/25 05:55:42 Done extracting types for package crypto/internal/fips140.
+2026/12/25 05:55:42 Done extracting types for package crypto/internal/fips140/alias.
+2026/12/25 05:55:42 Done extracting types for package crypto/internal/fips140deps/byteorder.
+2026/12/25 05:55:42 Done extracting types for package crypto/internal/fips140deps/cpu.
+2026/12/25 05:55:42 Done extracting types for package crypto/internal/impl.
+2026/12/25 05:55:42 Done extracting types for package crypto/internal/fips140/sha256.
+2026/12/25 05:55:42 Done extracting types for package crypto/internal/fips140/subtle.
+2026/12/25 05:55:42 Done extracting types for package crypto/internal/fips140/sha3.
+2026/12/25 05:55:42 Done extracting types for package crypto/internal/fips140/sha512.
+2026/12/25 05:55:42 Done extracting types for package crypto/internal/fips140/hmac.
+2026/12/25 05:55:42 Done extracting types for package crypto/internal/fips140/check.
+2026/12/25 05:55:42 Done extracting types for package crypto/internal/fips140/aes.
+2026/12/25 05:55:42 Done extracting types for package crypto/internal/sysrand.
+2026/12/25 05:55:42 Done extracting types for package crypto/internal/entropy.
+2026/12/25 05:55:42 Done extracting types for package math/rand/v2.
+2026/12/25 05:55:42 Done extracting types for package crypto/internal/randutil.
+2026/12/25 05:55:42 Done extracting types for package crypto/internal/fips140/drbg.
+2026/12/25 05:55:42 Done extracting types for package crypto/internal/fips140/aes/gcm.
+2026/12/25 05:55:42 Done extracting types for package crypto/internal/fips140only.
+2026/12/25 05:55:42 Done extracting types for package crypto/subtle.
+2026/12/25 05:55:42 Done extracting types for package crypto/cipher.
+2026/12/25 05:55:42 Done extracting types for package crypto/internal/boring/sig.
+2026/12/25 05:55:42 Done extracting types for package crypto/internal/boring.
+2026/12/25 05:55:42 Done extracting types for package math/rand.
+2026/12/25 05:55:42 Done extracting types for package math/big.
+2026/12/25 05:55:42 Done extracting types for package crypto/rand.
+2026/12/25 05:55:42 Done extracting types for package crypto/aes.
+2026/12/25 05:55:42 Done extracting types for package crypto/des.
+2026/12/25 05:55:42 Done extracting types for package crypto/internal/fips140/nistec/fiat.
+2026/12/25 05:55:42 Done extracting types for package crypto/internal/fips140/nistec.
+2026/12/25 05:55:42 Done extracting types for package crypto/internal/fips140/ecdh.
+2026/12/25 05:55:42 Done extracting types for package crypto/internal/fips140/edwards25519/field.
+2026/12/25 05:55:42 Done extracting types for package crypto/ecdh.
+2026/12/25 05:55:42 Done extracting types for package crypto/elliptic.
+2026/12/25 05:55:42 Done extracting types for package crypto/internal/boring/bbig.
+2026/12/25 05:55:42 Done extracting types for package crypto/internal/fips140/bigmod.
+2026/12/25 05:55:42 Done extracting types for package crypto/internal/fips140/ecdsa.
+2026/12/25 05:55:42 Done extracting types for package weak.
+2026/12/25 05:55:42 Done extracting types for package crypto/internal/fips140cache.
+2026/12/25 05:55:42 Done extracting types for package crypto/sha3.
+2026/12/25 05:55:42 Done extracting types for package crypto/internal/fips140hash.
+2026/12/25 05:55:42 Done extracting types for package crypto/sha512.
+2026/12/25 05:55:42 Done extracting types for package internal/saferio.
+2026/12/25 05:55:42 Done extracting types for package encoding/asn1.
+2026/12/25 05:55:42 Done extracting types for package vendor/golang.org/x/crypto/cryptobyte/asn1.
+2026/12/25 05:55:42 Done extracting types for package vendor/golang.org/x/crypto/cryptobyte.
+2026/12/25 05:55:43 Done extracting types for package crypto/ecdsa.
+2026/12/25 05:55:43 Done extracting types for package crypto/internal/fips140/edwards25519.
+2026/12/25 05:55:43 Done extracting types for package crypto/internal/fips140/ed25519.
+2026/12/25 05:55:43 Done extracting types for package crypto/ed25519.
+2026/12/25 05:55:43 Done extracting types for package crypto/internal/fips140/hkdf.
+2026/12/25 05:55:43 Done extracting types for package crypto/hkdf.
+2026/12/25 05:55:43 Done extracting types for package crypto/hmac.
+2026/12/25 05:55:43 Done extracting types for package crypto/internal/fips140/mlkem.
+2026/12/25 05:55:43 Done extracting types for package crypto/internal/fips140/tls12.
+2026/12/25 05:55:43 Done extracting types for package crypto/internal/fips140/tls13.
+2026/12/25 05:55:43 Done extracting types for package vendor/golang.org/x/crypto/internal/alias.
+2026/12/25 05:55:43 Done extracting types for package vendor/golang.org/x/crypto/chacha20.
+2026/12/25 05:55:43 Done extracting types for package vendor/golang.org/x/crypto/internal/poly1305.
+2026/12/25 05:55:43 Done extracting types for package vendor/golang.org/x/sys/cpu.
+2026/12/25 05:55:43 Done extracting types for package vendor/golang.org/x/crypto/chacha20poly1305.
+2026/12/25 05:55:43 Done extracting types for package crypto/internal/hpke.
+2026/12/25 05:55:43 Done extracting types for package crypto/md5.
+2026/12/25 05:55:43 Done extracting types for package crypto/rc4.
+2026/12/25 05:55:43 Done extracting types for package crypto/internal/fips140/rsa.
+2026/12/25 05:55:43 Done extracting types for package crypto/rsa.
+2026/12/25 05:55:43 Done extracting types for package crypto/sha1.
+2026/12/25 05:55:43 Done extracting types for package crypto/sha256.
+2026/12/25 05:55:43 Done extracting types for package crypto/fips140.
+2026/12/25 05:55:43 Done extracting types for package crypto/tls/internal/fips140tls.
+2026/12/25 05:55:43 Done extracting types for package crypto/dsa.
+2026/12/25 05:55:43 Done extracting types for package encoding/hex.
+2026/12/25 05:55:43 Done extracting types for package crypto/x509/pkix.
+2026/12/25 05:55:43 Done extracting types for package encoding/pem.
+2026/12/25 05:55:43 Done extracting types for package maps.
+2026/12/25 05:55:43 Done extracting types for package vendor/golang.org/x/net/dns/dnsmessage.
+2026/12/25 05:55:43 Done extracting types for package internal/nettrace.
+2026/12/25 05:55:43 Done extracting types for package internal/singleflight.
+2026/12/25 05:55:43 Done extracting types for package unique.
+2026/12/25 05:55:43 Done extracting types for package net/netip.
+2026/12/25 05:55:43 Done extracting types for package runtime/cgo.
+2026/12/25 05:55:43 Done extracting types for package net.
+2026/12/25 05:55:43 Done extracting types for package net/url.
+2026/12/25 05:55:43 Done extracting types for package path/filepath.
+2026/12/25 05:55:43 Done extracting types for package crypto/x509.
+2026/12/25 05:55:43 Done extracting types for package crypto/tls.
+2026/12/25 05:55:43 Done extracting types for package vendor/golang.org/x/text/transform.
+2026/12/25 05:55:43 Done extracting types for package vendor/golang.org/x/text/unicode/bidi.
+2026/12/25 05:55:43 Done extracting types for package vendor/golang.org/x/text/secure/bidirule.
+2026/12/25 05:55:43 Done extracting types for package vendor/golang.org/x/text/unicode/norm.
+2026/12/25 05:55:43 Done extracting types for package vendor/golang.org/x/net/idna.
+2026/12/25 05:55:43 Done extracting types for package net/textproto.
+2026/12/25 05:55:43 Done extracting types for package vendor/golang.org/x/net/http/httpguts.
+2026/12/25 05:55:43 Done extracting types for package vendor/golang.org/x/net/http/httpproxy.
+2026/12/25 05:55:43 Done extracting types for package vendor/golang.org/x/net/http2/hpack.
+2026/12/25 05:55:43 Done extracting types for package mime.
+2026/12/25 05:55:43 Done extracting types for package mime/quotedprintable.
+2026/12/25 05:55:43 Done extracting types for package mime/multipart.
+2026/12/25 05:55:43 Done extracting types for package net/http/httptrace.
+2026/12/25 05:55:43 Done extracting types for package net/http/internal.
+2026/12/25 05:55:43 Done extracting types for package net/http/internal/ascii.
+2026/12/25 05:55:43 Done extracting types for package net/http/internal/httpcommon.
+2026/12/25 05:55:43 Done extracting types for package net/http.
+2026/12/25 05:55:43 Done extracting types for package os/exec.
+2026/12/25 05:55:43 Done extracting types for package os/signal.
+2026/12/25 05:55:43 Done extracting types for package command-line-arguments.
+2026/12/25 05:55:43 Done processing dependencies.
+2026/12/25 05:55:43 Starting to extract packages.
+2026/12/25 05:55:43 Skipping dependency package internal/goarch.
+2026/12/25 05:55:43 Skipping dependency package unsafe.
+2026/12/25 05:55:43 Skipping dependency package internal/abi.
+2026/12/25 05:55:43 Skipping dependency package internal/unsafeheader.
+2026/12/25 05:55:43 Skipping dependency package internal/cpu.
+2026/12/25 05:55:43 Skipping dependency package internal/bytealg.
+2026/12/25 05:55:43 Skipping dependency package internal/byteorder.
+2026/12/25 05:55:43 Skipping dependency package internal/chacha8rand.
+2026/12/25 05:55:43 Skipping dependency package internal/coverage/rtcov.
+2026/12/25 05:55:43 Skipping dependency package internal/godebugs.
+2026/12/25 05:55:43 Skipping dependency package internal/goexperiment.
+2026/12/25 05:55:43 Skipping dependency package internal/goos.
+2026/12/25 05:55:43 Skipping dependency package internal/profilerecord.
+2026/12/25 05:55:43 Skipping dependency package internal/runtime/atomic.
+2026/12/25 05:55:43 Skipping dependency package internal/runtime/math.
+2026/12/25 05:55:43 Skipping dependency package internal/runtime/strconv.
+2026/12/25 05:55:43 Skipping dependency package internal/runtime/syscall.
+2026/12/25 05:55:43 Skipping dependency package internal/runtime/cgroup.
+2026/12/25 05:55:43 Skipping dependency package internal/runtime/exithook.
+2026/12/25 05:55:43 Skipping dependency package internal/runtime/gc.
+2026/12/25 05:55:43 Skipping dependency package internal/asan.
+2026/12/25 05:55:43 Skipping dependency package internal/msan.
+2026/12/25 05:55:43 Skipping dependency package internal/race.
+2026/12/25 05:55:43 Skipping dependency package internal/runtime/sys.
+2026/12/25 05:55:43 Skipping dependency package internal/runtime/maps.
+2026/12/25 05:55:43 Skipping dependency package internal/stringslite.
+2026/12/25 05:55:43 Skipping dependency package internal/trace/tracev2.
+2026/12/25 05:55:43 Skipping dependency package runtime.
+2026/12/25 05:55:43 Skipping dependency package internal/reflectlite.
+2026/12/25 05:55:43 Skipping dependency package errors.
+2026/12/25 05:55:43 Skipping dependency package sync/atomic.
+2026/12/25 05:55:43 Skipping dependency package internal/sync.
+2026/12/25 05:55:43 Skipping dependency package internal/synctest.
+2026/12/25 05:55:43 Skipping dependency package sync.
+2026/12/25 05:55:43 Skipping dependency package internal/bisect.
+2026/12/25 05:55:43 Skipping dependency package internal/godebug.
+2026/12/25 05:55:43 Skipping dependency package math/bits.
+2026/12/25 05:55:43 Skipping dependency package internal/itoa.
+2026/12/25 05:55:43 Skipping dependency package internal/oserror.
+2026/12/25 05:55:43 Skipping dependency package cmp.
+2026/12/25 05:55:43 Skipping dependency package iter.
+2026/12/25 05:55:43 Skipping dependency package slices.
+2026/12/25 05:55:43 Skipping dependency package syscall.
+2026/12/25 05:55:43 Skipping dependency package time.
+2026/12/25 05:55:43 Skipping dependency package context.
+2026/12/25 05:55:43 Skipping dependency package io.
+2026/12/25 05:55:43 Skipping dependency package unicode.
+2026/12/25 05:55:43 Skipping dependency package unicode/utf8.
+2026/12/25 05:55:43 Skipping dependency package bytes.
+2026/12/25 05:55:43 Skipping dependency package encoding.
+2026/12/25 05:55:43 Skipping dependency package math.
+2026/12/25 05:55:43 Skipping dependency package strconv.
+2026/12/25 05:55:43 Skipping dependency package encoding/base64.
+2026/12/25 05:55:43 Skipping dependency package reflect.
+2026/12/25 05:55:43 Skipping dependency package internal/fmtsort.
+2026/12/25 05:55:43 Skipping dependency package path.
+2026/12/25 05:55:43 Skipping dependency package io/fs.
+2026/12/25 05:55:43 Skipping dependency package internal/filepathlite.
+2026/12/25 05:55:43 Skipping dependency package internal/syscall/unix.
+2026/12/25 05:55:43 Skipping dependency package internal/poll.
+2026/12/25 05:55:43 Skipping dependency package internal/syscall/execenv.
+2026/12/25 05:55:43 Skipping dependency package internal/testlog.
+2026/12/25 05:55:43 Skipping dependency package os.
+2026/12/25 05:55:43 Skipping dependency package fmt.
+2026/12/25 05:55:43 Skipping dependency package strings.
+2026/12/25 05:55:43 Skipping dependency package unicode/utf16.
+2026/12/25 05:55:43 Skipping dependency package encoding/json.
+2026/12/25 05:55:43 Skipping dependency package log/internal.
+2026/12/25 05:55:43 Skipping dependency package log.
+2026/12/25 05:55:43 Skipping dependency package bufio.
+2026/12/25 05:55:43 Skipping dependency package sort.
+2026/12/25 05:55:43 Skipping dependency package compress/flate.
+2026/12/25 05:55:43 Skipping dependency package encoding/binary.
+2026/12/25 05:55:43 Skipping dependency package hash.
+2026/12/25 05:55:43 Skipping dependency package hash/crc32.
+2026/12/25 05:55:43 Skipping dependency package compress/gzip.
+2026/12/25 05:55:43 Skipping dependency package container/list.
+2026/12/25 05:55:43 Skipping dependency package crypto.
+2026/12/25 05:55:43 Skipping dependency package crypto/internal/fips140deps/godebug.
+2026/12/25 05:55:43 Skipping dependency package crypto/internal/fips140.
+2026/12/25 05:55:43 Skipping dependency package crypto/internal/fips140/alias.
+2026/12/25 05:55:43 Skipping dependency package crypto/internal/fips140deps/byteorder.
+2026/12/25 05:55:43 Skipping dependency package crypto/internal/fips140deps/cpu.
+2026/12/25 05:55:43 Skipping dependency package crypto/internal/impl.
+2026/12/25 05:55:43 Skipping dependency package crypto/internal/fips140/sha256.
+2026/12/25 05:55:43 Skipping dependency package crypto/internal/fips140/subtle.
+2026/12/25 05:55:43 Skipping dependency package crypto/internal/fips140/sha3.
+2026/12/25 05:55:43 Skipping dependency package crypto/internal/fips140/sha512.
+2026/12/25 05:55:43 Skipping dependency package crypto/internal/fips140/hmac.
+2026/12/25 05:55:43 Skipping dependency package crypto/internal/fips140/check.
+2026/12/25 05:55:43 Skipping dependency package crypto/internal/fips140/aes.
+2026/12/25 05:55:43 Skipping dependency package crypto/internal/sysrand.
+2026/12/25 05:55:43 Skipping dependency package crypto/internal/entropy.
+2026/12/25 05:55:43 Skipping dependency package math/rand/v2.
+2026/12/25 05:55:43 Skipping dependency package crypto/internal/randutil.
+2026/12/25 05:55:43 Skipping dependency package crypto/internal/fips140/drbg.
+2026/12/25 05:55:43 Skipping dependency package crypto/internal/fips140/aes/gcm.
+2026/12/25 05:55:43 Skipping dependency package crypto/internal/fips140only.
+2026/12/25 05:55:43 Skipping dependency package crypto/subtle.
+2026/12/25 05:55:43 Skipping dependency package crypto/cipher.
+2026/12/25 05:55:43 Skipping dependency package crypto/internal/boring/sig.
+2026/12/25 05:55:43 Skipping dependency package crypto/internal/boring.
+2026/12/25 05:55:43 Skipping dependency package math/rand.
+2026/12/25 05:55:43 Skipping dependency package math/big.
+2026/12/25 05:55:43 Skipping dependency package crypto/rand.
+2026/12/25 05:55:43 Skipping dependency package crypto/aes.
+2026/12/25 05:55:43 Skipping dependency package crypto/des.
+2026/12/25 05:55:43 Skipping dependency package crypto/internal/fips140/nistec/fiat.
+2026/12/25 05:55:43 Skipping dependency package crypto/internal/fips140/nistec.
+2026/12/25 05:55:43 Skipping dependency package crypto/internal/fips140/ecdh.
+2026/12/25 05:55:43 Skipping dependency package crypto/internal/fips140/edwards25519/field.
+2026/12/25 05:55:43 Skipping dependency package crypto/ecdh.
+2026/12/25 05:55:43 Skipping dependency package crypto/elliptic.
+2026/12/25 05:55:43 Skipping dependency package crypto/internal/boring/bbig.
+2026/12/25 05:55:43 Skipping dependency package crypto/internal/fips140/bigmod.
+2026/12/25 05:55:43 Skipping dependency package crypto/internal/fips140/ecdsa.
+2026/12/25 05:55:43 Skipping dependency package weak.
+2026/12/25 05:55:43 Skipping dependency package crypto/internal/fips140cache.
+2026/12/25 05:55:43 Skipping dependency package crypto/sha3.
+2026/12/25 05:55:43 Skipping dependency package crypto/internal/fips140hash.
+2026/12/25 05:55:43 Skipping dependency package crypto/sha512.
+2026/12/25 05:55:43 Skipping dependency package internal/saferio.
+2026/12/25 05:55:43 Skipping dependency package encoding/asn1.
+2026/12/25 05:55:43 Skipping dependency package vendor/golang.org/x/crypto/cryptobyte/asn1.
+2026/12/25 05:55:43 Skipping dependency package vendor/golang.org/x/crypto/cryptobyte.
+2026/12/25 05:55:43 Skipping dependency package crypto/ecdsa.
+2026/12/25 05:55:43 Skipping dependency package crypto/internal/fips140/edwards25519.
+2026/12/25 05:55:43 Skipping dependency package crypto/internal/fips140/ed25519.
+2026/12/25 05:55:43 Skipping dependency package crypto/ed25519.
+2026/12/25 05:55:43 Skipping dependency package crypto/internal/fips140/hkdf.
+2026/12/25 05:55:43 Skipping dependency package crypto/hkdf.
+2026/12/25 05:55:43 Skipping dependency package crypto/hmac.
+2026/12/25 05:55:43 Skipping dependency package crypto/internal/fips140/mlkem.
+2026/12/25 05:55:43 Skipping dependency package crypto/internal/fips140/tls12.
+2026/12/25 05:55:43 Skipping dependency package crypto/internal/fips140/tls13.
+2026/12/25 05:55:43 Skipping dependency package vendor/golang.org/x/crypto/internal/alias.
+2026/12/25 05:55:43 Skipping dependency package vendor/golang.org/x/crypto/chacha20.
+2026/12/25 05:55:43 Skipping dependency package vendor/golang.org/x/crypto/internal/poly1305.
+2026/12/25 05:55:43 Skipping dependency package vendor/golang.org/x/sys/cpu.
+2026/12/25 05:55:43 Skipping dependency package vendor/golang.org/x/crypto/chacha20poly1305.
+2026/12/25 05:55:43 Skipping dependency package crypto/internal/hpke.
+2026/12/25 05:55:43 Skipping dependency package crypto/md5.
+2026/12/25 05:55:43 Skipping dependency package crypto/rc4.
+2026/12/25 05:55:43 Skipping dependency package crypto/internal/fips140/rsa.
+2026/12/25 05:55:43 Skipping dependency package crypto/rsa.
+2026/12/25 05:55:43 Skipping dependency package crypto/sha1.
+2026/12/25 05:55:43 Skipping dependency package crypto/sha256.
+2026/12/25 05:55:43 Skipping dependency package crypto/fips140.
+2026/12/25 05:55:43 Skipping dependency package crypto/tls/internal/fips140tls.
+2026/12/25 05:55:43 Skipping dependency package crypto/dsa.
+2026/12/25 05:55:43 Skipping dependency package encoding/hex.
+2026/12/25 05:55:43 Skipping dependency package crypto/x509/pkix.
+2026/12/25 05:55:43 Skipping dependency package encoding/pem.
+2026/12/25 05:55:43 Skipping dependency package maps.
+2026/12/25 05:55:43 Skipping dependency package vendor/golang.org/x/net/dns/dnsmessage.
+2026/12/25 05:55:43 Skipping dependency package internal/nettrace.
+2026/12/25 05:55:43 Skipping dependency package internal/singleflight.
+2026/12/25 05:55:43 Skipping dependency package unique.
+2026/12/25 05:55:43 Skipping dependency package net/netip.
+2026/12/25 05:55:43 Skipping dependency package runtime/cgo.
+2026/12/25 05:55:43 Skipping dependency package net.
+2026/12/25 05:55:43 Skipping dependency package net/url.
+2026/12/25 05:55:43 Skipping dependency package path/filepath.
+2026/12/25 05:55:43 Skipping dependency package crypto/x509.
+2026/12/25 05:55:43 Skipping dependency package crypto/tls.
+2026/12/25 05:55:43 Skipping dependency package vendor/golang.org/x/text/transform.
+2026/12/25 05:55:43 Skipping dependency package vendor/golang.org/x/text/unicode/bidi.
+2026/12/25 05:55:43 Skipping dependency package vendor/golang.org/x/text/secure/bidirule.
+2026/12/25 05:55:43 Skipping dependency package vendor/golang.org/x/text/unicode/norm.
+2026/12/25 05:55:43 Skipping dependency package vendor/golang.org/x/net/idna.
+2026/12/25 05:55:43 Skipping dependency package net/textproto.
+2026/12/25 05:55:43 Skipping dependency package vendor/golang.org/x/net/http/httpguts.
+2026/12/25 05:55:43 Skipping dependency package vendor/golang.org/x/net/http/httpproxy.
+2026/12/25 05:55:43 Skipping dependency package vendor/golang.org/x/net/http2/hpack.
+2026/12/25 05:55:43 Skipping dependency package mime.
+2026/12/25 05:55:43 Skipping dependency package mime/quotedprintable.
+2026/12/25 05:55:43 Skipping dependency package mime/multipart.
+2026/12/25 05:55:43 Skipping dependency package net/http/httptrace.
+2026/12/25 05:55:43 Skipping dependency package net/http/internal.
+2026/12/25 05:55:43 Skipping dependency package net/http/internal/ascii.
+2026/12/25 05:55:43 Skipping dependency package net/http/internal/httpcommon.
+2026/12/25 05:55:43 Skipping dependency package net/http.
+2026/12/25 05:55:43 Skipping dependency package os/exec.
+2026/12/25 05:55:43 Skipping dependency package os/signal.
+2026/12/25 05:55:43 Extracting /workspace/main.go
+2026/12/25 05:55:43 Done extracting /workspace/main.go (18ms)
+2026/12/25 05:55:43 Done extracting packages.
+[T 05:55:43 72] Extractor /opt/codeql/go/tools/linux64/go-extractor terminated with exit code 0.
+[T 05:55:44 986] Initializing tracer.
+[T 05:55:44 986] Initializing tags.
+[T 05:55:44 986] ID set to 00000000000003DA_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:44 1016] Initializing tracer.
+[T 05:55:44 1016] Initializing tags.
+[T 05:55:44 1016] ID set to 00000000000003F8_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:44 1030] Initializing tracer.
+[T 05:55:44 1030] Initializing tags.
+[T 05:55:44 1030] ID set to 0000000000000406_0000000000000001 (parent 00000000000003F8_0000000000000001)
+[T 05:55:44 1030] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:44 1030] Executing the following tracer actions:
+[T 05:55:44 1030] Tracer actions:
+[T 05:55:44 1030] pre_invocations(0)
+[T 05:55:44 1030] post_invocations(0)
+[T 05:55:44 1030] trace_languages(1): [go]
+[T 05:55:44 1030] Initializing tracer.
+[T 05:55:44 1030] Initializing tags.
+[T 05:55:44 1030] ID set to 0000000000000406_0000000000000002 (parent 0000000000000406_0000000000000001)
+[T 05:55:44 1045] Initializing tracer.
+[T 05:55:44 1045] Initializing tags.
+[T 05:55:44 1045] ID set to 0000000000000415_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:44 1049] Initializing tracer.
+[T 05:55:44 1049] Initializing tags.
+[T 05:55:44 1049] ID set to 0000000000000419_0000000000000001 (parent 0000000000000415_0000000000000001)
+[T 05:55:44 1049] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:44 1049] Executing the following tracer actions:
+[T 05:55:44 1049] Tracer actions:
+[T 05:55:44 1049] pre_invocations(0)
+[T 05:55:44 1049] post_invocations(0)
+[T 05:55:44 1049] trace_languages(1): [go]
+[T 05:55:44 1049] Initializing tracer.
+[T 05:55:44 1049] Initializing tags.
+[T 05:55:44 1049] ID set to 0000000000000419_0000000000000002 (parent 0000000000000419_0000000000000001)
+[T 05:55:44 1057] Initializing tracer.
+[T 05:55:44 1057] Initializing tags.
+[T 05:55:44 1057] ID set to 0000000000000421_0000000000000001 (parent 0000000000000415_0000000000000001)
+[T 05:55:44 1057] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:44 1057] Executing the following tracer actions:
+[T 05:55:44 1057] Tracer actions:
+[T 05:55:44 1057] pre_invocations(0)
+[T 05:55:44 1057] post_invocations(0)
+[T 05:55:44 1057] trace_languages(1): [go]
+[T 05:55:44 1057] Initializing tracer.
+[T 05:55:44 1057] Initializing tags.
+[T 05:55:44 1057] ID set to 0000000000000421_0000000000000002 (parent 0000000000000421_0000000000000001)
+[T 05:55:44 1060] Initializing tracer.
+[T 05:55:44 1060] Initializing tags.
+[T 05:55:44 1060] ID set to 0000000000000424_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:44 1063] Initializing tracer.
+[T 05:55:44 1063] Initializing tags.
+[T 05:55:44 1063] ID set to 0000000000000427_0000000000000001 (parent 0000000000000424_0000000000000001)
+[T 05:55:44 1063] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:44 1063] Executing the following tracer actions:
+[T 05:55:44 1063] Tracer actions:
+[T 05:55:44 1063] pre_invocations(0)
+[T 05:55:44 1063] post_invocations(0)
+[T 05:55:44 1063] trace_languages(1): [go]
+[T 05:55:44 1063] Initializing tracer.
+[T 05:55:44 1063] Initializing tags.
+[T 05:55:44 1063] ID set to 0000000000000427_0000000000000002 (parent 0000000000000427_0000000000000001)
+[T 05:55:44 1093] Initializing tracer.
+[T 05:55:44 1093] Initializing tags.
+[T 05:55:44 1093] ID set to 0000000000000445_0000000000000001 (parent 0000000000000424_0000000000000001)
+[T 05:55:44 1093] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:44 1093] Executing the following tracer actions:
+[T 05:55:44 1093] Tracer actions:
+[T 05:55:44 1093] pre_invocations(0)
+[T 05:55:44 1093] post_invocations(0)
+[T 05:55:44 1093] trace_languages(1): [go]
+[T 05:55:44 1093] Initializing tracer.
+[T 05:55:44 1093] Initializing tags.
+[T 05:55:44 1093] ID set to 0000000000000445_0000000000000002 (parent 0000000000000445_0000000000000001)
+[T 05:55:44 1100] Initializing tracer.
+[T 05:55:44 1100] Initializing tags.
+[T 05:55:44 1100] ID set to 000000000000044C_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:44 1106] Initializing tracer.
+[T 05:55:44 1106] Initializing tags.
+[T 05:55:44 1106] ID set to 0000000000000452_0000000000000001 (parent 000000000000044C_0000000000000001)
+[T 05:55:44 1106] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:44 1106] Executing the following tracer actions:
+[T 05:55:44 1106] Tracer actions:
+[T 05:55:44 1106] pre_invocations(0)
+[T 05:55:44 1106] post_invocations(0)
+[T 05:55:44 1106] trace_languages(1): [go]
+[T 05:55:44 1106] Initializing tracer.
+[T 05:55:44 1106] Initializing tags.
+[T 05:55:44 1106] ID set to 0000000000000452_0000000000000002 (parent 0000000000000452_0000000000000001)
+[T 05:55:44 1120] Initializing tracer.
+[T 05:55:44 1120] Initializing tags.
+[T 05:55:44 1120] ID set to 0000000000000460_0000000000000001 (parent 000000000000044C_0000000000000001)
+[T 05:55:44 1120] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:44 1120] Executing the following tracer actions:
+[T 05:55:44 1120] Tracer actions:
+[T 05:55:44 1120] pre_invocations(0)
+[T 05:55:44 1120] post_invocations(0)
+[T 05:55:44 1120] trace_languages(1): [go]
+[T 05:55:44 1120] Initializing tracer.
+[T 05:55:44 1120] Initializing tags.
+[T 05:55:44 1120] ID set to 0000000000000460_0000000000000002 (parent 0000000000000460_0000000000000001)
+[T 05:55:44 1143] Initializing tracer.
+[T 05:55:44 1143] Initializing tags.
+[T 05:55:44 1143] ID set to 0000000000000477_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:44 1144] Initializing tracer.
+[T 05:55:44 1144] Initializing tags.
+[T 05:55:44 1144] ID set to 0000000000000478_0000000000000001 (parent 0000000000000477_0000000000000001)
+[T 05:55:44 1144] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:44 1144] Executing the following tracer actions:
+[T 05:55:44 1144] Tracer actions:
+[T 05:55:44 1144] pre_invocations(0)
+[T 05:55:44 1144] post_invocations(0)
+[T 05:55:44 1144] trace_languages(1): [go]
+[T 05:55:44 1144] Initializing tracer.
+[T 05:55:44 1144] Initializing tags.
+[T 05:55:44 1144] ID set to 0000000000000478_0000000000000002 (parent 0000000000000478_0000000000000001)
+[T 05:55:45 1193] Initializing tracer.
+[T 05:55:45 1193] Initializing tags.
+[T 05:55:45 1193] ID set to 00000000000004A9_0000000000000001 (parent 0000000000000477_0000000000000001)
+[T 05:55:45 1193] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:45 1193] Executing the following tracer actions:
+[T 05:55:45 1193] Tracer actions:
+[T 05:55:45 1193] pre_invocations(0)
+[T 05:55:45 1193] post_invocations(0)
+[T 05:55:45 1193] trace_languages(1): [go]
+[T 05:55:45 1193] Initializing tracer.
+[T 05:55:45 1193] Initializing tags.
+[T 05:55:45 1193] ID set to 00000000000004A9_0000000000000002 (parent 00000000000004A9_0000000000000001)
+[T 05:55:45 1194] Initializing tracer.
+[T 05:55:45 1194] Initializing tags.
+[T 05:55:45 1194] ID set to 00000000000004AA_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:45 1195] Initializing tracer.
+[T 05:55:45 1195] Initializing tags.
+[T 05:55:45 1195] ID set to 00000000000004AB_0000000000000001 (parent 00000000000004AA_0000000000000001)
+[T 05:55:45 1195] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:45 1195] Executing the following tracer actions:
+[T 05:55:45 1195] Tracer actions:
+[T 05:55:45 1195] pre_invocations(0)
+[T 05:55:45 1195] post_invocations(0)
+[T 05:55:45 1195] trace_languages(1): [go]
+[T 05:55:45 1195] Initializing tracer.
+[T 05:55:45 1195] Initializing tags.
+[T 05:55:45 1195] ID set to 00000000000004AB_0000000000000002 (parent 00000000000004AB_0000000000000001)
+[T 05:55:45 1239] Initializing tracer.
+[T 05:55:45 1239] Initializing tags.
+[T 05:55:45 1239] ID set to 00000000000004D7_0000000000000001 (parent 00000000000004AA_0000000000000001)
+[T 05:55:45 1239] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:45 1239] Executing the following tracer actions:
+[T 05:55:45 1239] Tracer actions:
+[T 05:55:45 1239] pre_invocations(0)
+[T 05:55:45 1239] post_invocations(0)
+[T 05:55:45 1239] trace_languages(1): [go]
+[T 05:55:45 1239] Initializing tracer.
+[T 05:55:45 1239] Initializing tags.
+[T 05:55:45 1239] ID set to 00000000000004D7_0000000000000002 (parent 00000000000004D7_0000000000000001)
+[T 05:55:45 1245] Initializing tracer.
+[T 05:55:45 1245] Initializing tags.
+[T 05:55:45 1245] ID set to 00000000000004DD_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:45 1246] Initializing tracer.
+[T 05:55:45 1246] Initializing tags.
+[T 05:55:45 1246] ID set to 00000000000004DE_0000000000000001 (parent 00000000000004DD_0000000000000001)
+[T 05:55:45 1246] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:45 1246] Executing the following tracer actions:
+[T 05:55:45 1246] Tracer actions:
+[T 05:55:45 1246] pre_invocations(0)
+[T 05:55:45 1246] post_invocations(0)
+[T 05:55:45 1246] trace_languages(1): [go]
+[T 05:55:45 1246] Initializing tracer.
+[T 05:55:45 1246] Initializing tags.
+[T 05:55:45 1246] ID set to 00000000000004DE_0000000000000002 (parent 00000000000004DE_0000000000000001)
+[T 05:55:45 1271] Initializing tracer.
+[T 05:55:45 1271] Initializing tags.
+[T 05:55:45 1271] ID set to 00000000000004F7_0000000000000001 (parent 00000000000004DD_0000000000000001)
+[T 05:55:45 1271] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:45 1271] Executing the following tracer actions:
+[T 05:55:45 1271] Tracer actions:
+[T 05:55:45 1271] pre_invocations(0)
+[T 05:55:45 1271] post_invocations(0)
+[T 05:55:45 1271] trace_languages(1): [go]
+[T 05:55:45 1271] Initializing tracer.
+[T 05:55:45 1271] Initializing tags.
+[T 05:55:45 1271] ID set to 00000000000004F7_0000000000000002 (parent 00000000000004F7_0000000000000001)
+[T 05:55:45 1274] Initializing tracer.
+[T 05:55:45 1274] Initializing tags.
+[T 05:55:45 1274] ID set to 00000000000004FA_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:45 1281] Initializing tracer.
+[T 05:55:45 1281] Initializing tags.
+[T 05:55:45 1281] ID set to 0000000000000501_0000000000000001 (parent 00000000000004FA_0000000000000001)
+[T 05:55:45 1281] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:45 1281] Executing the following tracer actions:
+[T 05:55:45 1281] Tracer actions:
+[T 05:55:45 1281] pre_invocations(0)
+[T 05:55:45 1281] post_invocations(0)
+[T 05:55:45 1281] trace_languages(1): [go]
+[T 05:55:45 1281] Initializing tracer.
+[T 05:55:45 1281] Initializing tags.
+[T 05:55:45 1281] ID set to 0000000000000501_0000000000000002 (parent 0000000000000501_0000000000000001)
+[T 05:55:45 1373] Initializing tracer.
+[T 05:55:45 1373] Initializing tags.
+[T 05:55:45 1373] ID set to 000000000000055D_0000000000000001 (parent 00000000000004FA_0000000000000001)
+[T 05:55:45 1373] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:45 1373] Executing the following tracer actions:
+[T 05:55:45 1373] Tracer actions:
+[T 05:55:45 1373] pre_invocations(0)
+[T 05:55:45 1373] post_invocations(0)
+[T 05:55:45 1373] trace_languages(1): [go]
+[T 05:55:45 1373] Initializing tracer.
+[T 05:55:45 1373] Initializing tags.
+[T 05:55:45 1373] ID set to 000000000000055D_0000000000000002 (parent 000000000000055D_0000000000000001)
+[T 05:55:45 1379] Initializing tracer.
+[T 05:55:45 1379] Initializing tags.
+[T 05:55:45 1379] ID set to 0000000000000563_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:45 1380] Initializing tracer.
+[T 05:55:45 1380] Initializing tags.
+[T 05:55:45 1380] ID set to 0000000000000564_0000000000000001 (parent 0000000000000563_0000000000000001)
+[T 05:55:45 1380] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:45 1380] Executing the following tracer actions:
+[T 05:55:45 1380] Tracer actions:
+[T 05:55:45 1380] pre_invocations(0)
+[T 05:55:45 1380] post_invocations(0)
+[T 05:55:45 1380] trace_languages(1): [go]
+[T 05:55:45 1380] Initializing tracer.
+[T 05:55:45 1380] Initializing tags.
+[T 05:55:45 1380] ID set to 0000000000000564_0000000000000002 (parent 0000000000000564_0000000000000001)
+[T 05:55:45 1394] Initializing tracer.
+[T 05:55:45 1394] Initializing tags.
+[T 05:55:45 1394] ID set to 0000000000000572_0000000000000001 (parent 0000000000000563_0000000000000001)
+[T 05:55:45 1394] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:45 1394] Executing the following tracer actions:
+[T 05:55:45 1394] Tracer actions:
+[T 05:55:45 1394] pre_invocations(0)
+[T 05:55:45 1394] post_invocations(0)
+[T 05:55:45 1394] trace_languages(1): [go]
+[T 05:55:45 1394] Initializing tracer.
+[T 05:55:45 1394] Initializing tags.
+[T 05:55:45 1394] ID set to 0000000000000572_0000000000000002 (parent 0000000000000572_0000000000000001)
+[T 05:55:45 1395] Initializing tracer.
+[T 05:55:45 1395] Initializing tags.
+[T 05:55:45 1395] ID set to 0000000000000573_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:45 1405] Initializing tracer.
+[T 05:55:45 1405] Initializing tags.
+[T 05:55:45 1405] ID set to 000000000000057D_0000000000000001 (parent 0000000000000573_0000000000000001)
+[T 05:55:45 1405] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:45 1405] Executing the following tracer actions:
+[T 05:55:45 1405] Tracer actions:
+[T 05:55:45 1405] pre_invocations(0)
+[T 05:55:45 1405] post_invocations(0)
+[T 05:55:45 1405] trace_languages(1): [go]
+[T 05:55:45 1405] Initializing tracer.
+[T 05:55:45 1405] Initializing tags.
+[T 05:55:45 1405] ID set to 000000000000057D_0000000000000002 (parent 000000000000057D_0000000000000001)
+[T 05:55:45 1423] Initializing tracer.
+[T 05:55:45 1423] Initializing tags.
+[T 05:55:45 1423] ID set to 000000000000058F_0000000000000001 (parent 0000000000000573_0000000000000001)
+[T 05:55:45 1423] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:45 1423] Executing the following tracer actions:
+[T 05:55:45 1423] Tracer actions:
+[T 05:55:45 1423] pre_invocations(0)
+[T 05:55:45 1423] post_invocations(0)
+[T 05:55:45 1423] trace_languages(1): [go]
+[T 05:55:45 1423] Initializing tracer.
+[T 05:55:45 1423] Initializing tags.
+[T 05:55:45 1423] ID set to 000000000000058F_0000000000000002 (parent 000000000000058F_0000000000000001)
+[T 05:55:45 1424] Initializing tracer.
+[T 05:55:45 1424] Initializing tags.
+[T 05:55:45 1424] ID set to 0000000000000590_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:45 1425] Initializing tracer.
+[T 05:55:45 1425] Initializing tags.
+[T 05:55:45 1425] ID set to 0000000000000591_0000000000000001 (parent 0000000000000590_0000000000000001)
+[T 05:55:45 1425] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:45 1425] Executing the following tracer actions:
+[T 05:55:45 1425] Tracer actions:
+[T 05:55:45 1425] pre_invocations(0)
+[T 05:55:45 1425] post_invocations(0)
+[T 05:55:45 1425] trace_languages(1): [go]
+[T 05:55:45 1425] Initializing tracer.
+[T 05:55:45 1425] Initializing tags.
+[T 05:55:45 1425] ID set to 0000000000000591_0000000000000002 (parent 0000000000000591_0000000000000001)
+[T 05:55:45 1428] Initializing tracer.
+[T 05:55:45 1428] Initializing tags.
+[T 05:55:45 1428] ID set to 0000000000000594_0000000000000001 (parent 0000000000000590_0000000000000001)
+[T 05:55:45 1428] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:45 1428] Executing the following tracer actions:
+[T 05:55:45 1428] Tracer actions:
+[T 05:55:45 1428] pre_invocations(0)
+[T 05:55:45 1428] post_invocations(0)
+[T 05:55:45 1428] trace_languages(1): [go]
+[T 05:55:45 1428] Initializing tracer.
+[T 05:55:45 1428] Initializing tags.
+[T 05:55:45 1428] ID set to 0000000000000594_0000000000000002 (parent 0000000000000594_0000000000000001)
+[T 05:55:45 1429] Initializing tracer.
+[T 05:55:45 1429] Initializing tags.
+[T 05:55:45 1429] ID set to 0000000000000595_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:45 1430] Initializing tracer.
+[T 05:55:45 1430] Initializing tags.
+[T 05:55:45 1430] ID set to 0000000000000596_0000000000000001 (parent 0000000000000595_0000000000000001)
+[T 05:55:45 1430] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:45 1430] Executing the following tracer actions:
+[T 05:55:45 1430] Tracer actions:
+[T 05:55:45 1430] pre_invocations(0)
+[T 05:55:45 1430] post_invocations(0)
+[T 05:55:45 1430] trace_languages(1): [go]
+[T 05:55:45 1430] Initializing tracer.
+[T 05:55:45 1430] Initializing tags.
+[T 05:55:45 1430] ID set to 0000000000000596_0000000000000002 (parent 0000000000000596_0000000000000001)
+[T 05:55:45 1437] Initializing tracer.
+[T 05:55:45 1437] Initializing tags.
+[T 05:55:45 1437] ID set to 000000000000059D_0000000000000001 (parent 0000000000000595_0000000000000001)
+[T 05:55:45 1437] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:45 1437] Executing the following tracer actions:
+[T 05:55:45 1437] Tracer actions:
+[T 05:55:45 1437] pre_invocations(0)
+[T 05:55:45 1437] post_invocations(0)
+[T 05:55:45 1437] trace_languages(1): [go]
+[T 05:55:45 1437] Initializing tracer.
+[T 05:55:45 1437] Initializing tags.
+[T 05:55:45 1437] ID set to 000000000000059D_0000000000000002 (parent 000000000000059D_0000000000000001)
+[T 05:55:45 1438] Initializing tracer.
+[T 05:55:45 1438] Initializing tags.
+[T 05:55:45 1438] ID set to 000000000000059E_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:45 1439] Initializing tracer.
+[T 05:55:45 1439] Initializing tags.
+[T 05:55:45 1439] ID set to 000000000000059F_0000000000000001 (parent 000000000000059E_0000000000000001)
+[T 05:55:45 1439] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:45 1439] Executing the following tracer actions:
+[T 05:55:45 1439] Tracer actions:
+[T 05:55:45 1439] pre_invocations(0)
+[T 05:55:45 1439] post_invocations(0)
+[T 05:55:45 1439] trace_languages(1): [go]
+[T 05:55:45 1439] Initializing tracer.
+[T 05:55:45 1439] Initializing tags.
+[T 05:55:45 1439] ID set to 000000000000059F_0000000000000002 (parent 000000000000059F_0000000000000001)
+[T 05:55:45 1441] Initializing tracer.
+[T 05:55:45 1441] Initializing tags.
+[T 05:55:45 1441] ID set to 00000000000005A1_0000000000000001 (parent 000000000000059E_0000000000000001)
+[T 05:55:45 1441] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:45 1441] Executing the following tracer actions:
+[T 05:55:45 1441] Tracer actions:
+[T 05:55:45 1441] pre_invocations(0)
+[T 05:55:45 1441] post_invocations(0)
+[T 05:55:45 1441] trace_languages(1): [go]
+[T 05:55:45 1441] Initializing tracer.
+[T 05:55:45 1441] Initializing tags.
+[T 05:55:45 1441] ID set to 00000000000005A1_0000000000000002 (parent 00000000000005A1_0000000000000001)
+[T 05:55:45 1457] Initializing tracer.
+[T 05:55:45 1457] Initializing tags.
+[T 05:55:45 1457] ID set to 00000000000005B1_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:45 1458] Initializing tracer.
+[T 05:55:45 1458] Initializing tags.
+[T 05:55:45 1458] ID set to 00000000000005B2_0000000000000001 (parent 00000000000005B1_0000000000000001)
+[T 05:55:45 1458] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:45 1458] Executing the following tracer actions:
+[T 05:55:45 1458] Tracer actions:
+[T 05:55:45 1458] pre_invocations(0)
+[T 05:55:45 1458] post_invocations(0)
+[T 05:55:45 1458] trace_languages(1): [go]
+[T 05:55:45 1458] Initializing tracer.
+[T 05:55:45 1458] Initializing tags.
+[T 05:55:45 1458] ID set to 00000000000005B2_0000000000000002 (parent 00000000000005B2_0000000000000001)
+[T 05:55:45 1480] Initializing tracer.
+[T 05:55:45 1480] Initializing tags.
+[T 05:55:45 1480] ID set to 00000000000005C8_0000000000000001 (parent 00000000000005B1_0000000000000001)
+[T 05:55:45 1480] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:45 1480] Executing the following tracer actions:
+[T 05:55:45 1480] Tracer actions:
+[T 05:55:45 1480] pre_invocations(0)
+[T 05:55:45 1480] post_invocations(0)
+[T 05:55:45 1480] trace_languages(1): [go]
+[T 05:55:45 1480] Initializing tracer.
+[T 05:55:45 1480] Initializing tags.
+[T 05:55:45 1480] ID set to 00000000000005C8_0000000000000002 (parent 00000000000005C8_0000000000000001)
+[T 05:55:45 1482] Initializing tracer.
+[T 05:55:45 1482] Initializing tags.
+[T 05:55:45 1482] ID set to 00000000000005CA_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:45 1483] Initializing tracer.
+[T 05:55:45 1483] Initializing tags.
+[T 05:55:45 1483] ID set to 00000000000005CB_0000000000000001 (parent 00000000000005CA_0000000000000001)
+[T 05:55:45 1483] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:45 1483] Executing the following tracer actions:
+[T 05:55:45 1483] Tracer actions:
+[T 05:55:45 1483] pre_invocations(0)
+[T 05:55:45 1483] post_invocations(0)
+[T 05:55:45 1483] trace_languages(1): [go]
+[T 05:55:45 1483] Initializing tracer.
+[T 05:55:45 1483] Initializing tags.
+[T 05:55:45 1483] ID set to 00000000000005CB_0000000000000002 (parent 00000000000005CB_0000000000000001)
+[T 05:55:45 1488] Initializing tracer.
+[T 05:55:45 1488] Initializing tags.
+[T 05:55:45 1488] ID set to 00000000000005D0_0000000000000001 (parent 00000000000005CA_0000000000000001)
+[T 05:55:45 1488] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:45 1488] Executing the following tracer actions:
+[T 05:55:45 1488] Tracer actions:
+[T 05:55:45 1488] pre_invocations(0)
+[T 05:55:45 1488] post_invocations(0)
+[T 05:55:45 1488] trace_languages(1): [go]
+[T 05:55:45 1488] Initializing tracer.
+[T 05:55:45 1488] Initializing tags.
+[T 05:55:45 1488] ID set to 00000000000005D0_0000000000000002 (parent 00000000000005D0_0000000000000001)
+[T 05:55:45 1489] Initializing tracer.
+[T 05:55:45 1489] Initializing tags.
+[T 05:55:45 1489] ID set to 00000000000005D1_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:45 1490] Initializing tracer.
+[T 05:55:45 1490] Initializing tags.
+[T 05:55:45 1490] ID set to 00000000000005D2_0000000000000001 (parent 00000000000005D1_0000000000000001)
+[T 05:55:45 1490] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:45 1490] Executing the following tracer actions:
+[T 05:55:45 1490] Tracer actions:
+[T 05:55:45 1490] pre_invocations(0)
+[T 05:55:45 1490] post_invocations(0)
+[T 05:55:45 1490] trace_languages(1): [go]
+[T 05:55:45 1490] Initializing tracer.
+[T 05:55:45 1490] Initializing tags.
+[T 05:55:45 1490] ID set to 00000000000005D2_0000000000000002 (parent 00000000000005D2_0000000000000001)
+[T 05:55:45 1496] Initializing tracer.
+[T 05:55:45 1496] Initializing tags.
+[T 05:55:45 1496] ID set to 00000000000005D8_0000000000000001 (parent 00000000000005D1_0000000000000001)
+[T 05:55:45 1496] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:45 1496] Executing the following tracer actions:
+[T 05:55:45 1496] Tracer actions:
+[T 05:55:45 1496] pre_invocations(0)
+[T 05:55:45 1496] post_invocations(0)
+[T 05:55:45 1496] trace_languages(1): [go]
+[T 05:55:45 1496] Initializing tracer.
+[T 05:55:45 1496] Initializing tags.
+[T 05:55:45 1496] ID set to 00000000000005D8_0000000000000002 (parent 00000000000005D8_0000000000000001)
+[T 05:55:45 1497] Initializing tracer.
+[T 05:55:45 1497] Initializing tags.
+[T 05:55:45 1497] ID set to 00000000000005D9_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:45 1498] Initializing tracer.
+[T 05:55:45 1498] Initializing tags.
+[T 05:55:45 1498] ID set to 00000000000005DA_0000000000000001 (parent 00000000000005D9_0000000000000001)
+[T 05:55:45 1498] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/collect2 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/collect2) ====
+[T 05:55:45 1498] Executing the following tracer actions:
+[T 05:55:45 1498] Tracer actions:
+[T 05:55:45 1498] pre_invocations(0)
+[T 05:55:45 1498] post_invocations(0)
+[T 05:55:45 1498] trace_languages(1): [go]
+[T 05:55:45 1498] Initializing tracer.
+[T 05:55:45 1498] Initializing tags.
+[T 05:55:45 1498] ID set to 00000000000005DA_0000000000000002 (parent 00000000000005DA_0000000000000001)
+[T 05:55:45 1509] Initializing tracer.
+[T 05:55:45 1509] Initializing tags.
+[T 05:55:45 1509] ID set to 00000000000005E5_0000000000000001 (parent 00000000000005DA_0000000000000002)
+[T 05:55:45 1509] ==== Candidate to intercept: /usr/bin/ld (canonical: /usr/bin/x86_64-linux-gnu-ld.bfd) ====
+[T 05:55:45 1509] Executing the following tracer actions:
+[T 05:55:45 1509] Tracer actions:
+[T 05:55:45 1509] pre_invocations(0)
+[T 05:55:45 1509] post_invocations(0)
+[T 05:55:45 1509] trace_languages(1): [go]
+[T 05:55:45 1509] Initializing tracer.
+[T 05:55:45 1509] Initializing tags.
+[T 05:55:45 1509] ID set to 00000000000005E5_0000000000000002 (parent 00000000000005E5_0000000000000001)
+[T 05:55:45 1612] Initializing tracer.
+[T 05:55:45 1612] Initializing tags.
+[T 05:55:45 1617] Initializing tracer.
+[T 05:55:45 1617] Initializing tags.
+[T 05:55:45 1612] ID set to 000000000000064C_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:45 1618] Initializing tracer.
+[T 05:55:45 1618] Initializing tags.
+[T 05:55:45 1617] ID set to 0000000000000651_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:45 1618] ID set to 0000000000000652_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:45 1626] Initializing tracer.
+[T 05:55:45 1626] Initializing tags.
+[T 05:55:45 1627] Initializing tracer.
+[T 05:55:45 1627] Initializing tags.
+[T 05:55:45 1628] Initializing tracer.
+[T 05:55:45 1628] Initializing tags.
+[T 05:55:45 1626] ID set to 000000000000065A_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:45 1627] ID set to 000000000000065B_0000000000000001 (parent 000000000000064C_0000000000000001)
+[T 05:55:45 1627] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:45 1628] ID set to 000000000000065C_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:45 1627] Executing the following tracer actions:
+[T 05:55:45 1627] Tracer actions:
+[T 05:55:45 1627] pre_invocations(0)
+[T 05:55:45 1627] post_invocations(0)
+[T 05:55:45 1627] trace_languages(1): [go]
+[T 05:55:45 1629] Initializing tracer.
+[T 05:55:45 1629] Initializing tags.
+[T 05:55:45 1629] ID set to 000000000000065D_0000000000000001 (parent 0000000000000651_0000000000000001)
+[T 05:55:45 1629] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:45 1632] Initializing tracer.
+[T 05:55:45 1632] Initializing tags.
+[T 05:55:45 1630] Initializing tracer.
+[T 05:55:45 1630] Initializing tags.
+[T 05:55:45 1632] ID set to 0000000000000660_0000000000000001 (parent 000000000000065A_0000000000000001)
+[T 05:55:45 1632] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:45 1629] Executing the following tracer actions:
+[T 05:55:45 1629] Tracer actions:
+[T 05:55:45 1629] pre_invocations(0)
+[T 05:55:45 1629] post_invocations(0)
+[T 05:55:45 1629] trace_languages(1): [go]
+[T 05:55:45 1632] Executing the following tracer actions:
+[T 05:55:45 1632] Tracer actions:
+[T 05:55:45 1632] pre_invocations(0)
+[T 05:55:45 1632] post_invocations(0)
+[T 05:55:45 1632] trace_languages(1): [go]
+[T 05:55:45 1634] Initializing tracer.
+[T 05:55:45 1634] Initializing tags.
+[T 05:55:45 1634] ID set to 0000000000000662_0000000000000001 (parent 000000000000065C_0000000000000001)
+[T 05:55:45 1634] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:45 1634] Executing the following tracer actions:
+[T 05:55:45 1634] Tracer actions:
+[T 05:55:45 1634] pre_invocations(0)
+[T 05:55:45 1634] post_invocations(0)
+[T 05:55:45 1634] trace_languages(1): [go]
+[T 05:55:45 1629] Initializing tracer.
+[T 05:55:45 1629] Initializing tags.
+[T 05:55:45 1629] ID set to 000000000000065D_0000000000000002 (parent 000000000000065D_0000000000000001)
+[T 05:55:45 1632] Initializing tracer.
+[T 05:55:45 1632] Initializing tags.
+[T 05:55:45 1632] ID set to 0000000000000660_0000000000000002 (parent 0000000000000660_0000000000000001)
+[T 05:55:45 1634] Initializing tracer.
+[T 05:55:45 1634] Initializing tags.
+[T 05:55:45 1634] ID set to 0000000000000662_0000000000000002 (parent 0000000000000662_0000000000000001)
+[T 05:55:45 1630] ID set to 000000000000065E_0000000000000001 (parent 0000000000000652_0000000000000001)
+[T 05:55:45 1630] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:45 1630] Executing the following tracer actions:
+[T 05:55:45 1630] Tracer actions:
+[T 05:55:45 1630] pre_invocations(0)
+[T 05:55:45 1630] post_invocations(0)
+[T 05:55:45 1630] trace_languages(1): [go]
+[T 05:55:45 1630] Initializing tracer.
+[T 05:55:45 1630] Initializing tags.
+[T 05:55:45 1627] Initializing tracer.
+[T 05:55:45 1627] Initializing tags.
+[T 05:55:45 1630] ID set to 000000000000065E_0000000000000002 (parent 000000000000065E_0000000000000001)
+[T 05:55:45 1627] ID set to 000000000000065B_0000000000000002 (parent 000000000000065B_0000000000000001)
+[T 05:55:45 1658] Initializing tracer.
+[T 05:55:45 1658] Initializing tags.
+[T 05:55:45 1658] ID set to 000000000000067A_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:45 1659] Initializing tracer.
+[T 05:55:45 1659] Initializing tags.
+[T 05:55:45 1659] ID set to 000000000000067B_0000000000000001 (parent 000000000000067A_0000000000000001)
+[T 05:55:45 1659] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:45 1659] Executing the following tracer actions:
+[T 05:55:45 1659] Tracer actions:
+[T 05:55:45 1659] pre_invocations(0)
+[T 05:55:45 1659] post_invocations(0)
+[T 05:55:45 1659] trace_languages(1): [go]
+[T 05:55:45 1659] Initializing tracer.
+[T 05:55:45 1659] Initializing tags.
+[T 05:55:45 1659] ID set to 000000000000067B_0000000000000002 (parent 000000000000067B_0000000000000001)
+[T 05:55:45 1706] Initializing tracer.
+[T 05:55:45 1706] Initializing tags.
+[T 05:55:45 1706] ID set to 00000000000006AA_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:45 1707] Initializing tracer.
+[T 05:55:45 1707] Initializing tags.
+[T 05:55:45 1707] ID set to 00000000000006AB_0000000000000001 (parent 00000000000006AA_0000000000000001)
+[T 05:55:45 1707] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:45 1707] Executing the following tracer actions:
+[T 05:55:45 1707] Tracer actions:
+[T 05:55:45 1707] pre_invocations(0)
+[T 05:55:45 1707] post_invocations(0)
+[T 05:55:45 1707] trace_languages(1): [go]
+[T 05:55:45 1707] Initializing tracer.
+[T 05:55:45 1707] Initializing tags.
+[T 05:55:45 1707] ID set to 00000000000006AB_0000000000000002 (parent 00000000000006AB_0000000000000001)
+[T 05:55:45 1735] Initializing tracer.
+[T 05:55:45 1735] Initializing tags.
+[T 05:55:45 1735] ID set to 00000000000006C7_0000000000000001 (parent 00000000000006AA_0000000000000001)
+[T 05:55:45 1735] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:45 1735] Executing the following tracer actions:
+[T 05:55:45 1735] Tracer actions:
+[T 05:55:45 1735] pre_invocations(0)
+[T 05:55:45 1735] post_invocations(0)
+[T 05:55:45 1735] trace_languages(1): [go]
+[T 05:55:45 1735] Initializing tracer.
+[T 05:55:45 1735] Initializing tags.
+[T 05:55:45 1735] ID set to 00000000000006C7_0000000000000002 (parent 00000000000006C7_0000000000000001)
+[T 05:55:45 1738] Initializing tracer.
+[T 05:55:45 1738] Initializing tags.
+[T 05:55:45 1738] ID set to 00000000000006CA_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:45 1740] Initializing tracer.
+[T 05:55:45 1740] Initializing tags.
+[T 05:55:45 1740] ID set to 00000000000006CC_0000000000000001 (parent 00000000000006CA_0000000000000001)
+[T 05:55:45 1740] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:45 1740] Executing the following tracer actions:
+[T 05:55:45 1740] Tracer actions:
+[T 05:55:45 1740] pre_invocations(0)
+[T 05:55:45 1740] post_invocations(0)
+[T 05:55:45 1740] trace_languages(1): [go]
+[T 05:55:45 1740] Initializing tracer.
+[T 05:55:45 1740] Initializing tags.
+[T 05:55:45 1740] ID set to 00000000000006CC_0000000000000002 (parent 00000000000006CC_0000000000000001)
+[T 05:55:45 1746] Initializing tracer.
+[T 05:55:45 1746] Initializing tags.
+[T 05:55:45 1746] ID set to 00000000000006D2_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:45 1748] Initializing tracer.
+[T 05:55:45 1748] Initializing tags.
+[T 05:55:45 1748] ID set to 00000000000006D4_0000000000000001 (parent 00000000000006D2_0000000000000001)
+[T 05:55:45 1748] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:45 1748] Executing the following tracer actions:
+[T 05:55:45 1748] Tracer actions:
+[T 05:55:45 1748] pre_invocations(0)
+[T 05:55:45 1748] post_invocations(0)
+[T 05:55:45 1748] trace_languages(1): [go]
+[T 05:55:45 1748] Initializing tracer.
+[T 05:55:45 1748] Initializing tags.
+[T 05:55:45 1748] ID set to 00000000000006D4_0000000000000002 (parent 00000000000006D4_0000000000000001)
+[T 05:55:45 1765] Initializing tracer.
+[T 05:55:45 1765] Initializing tags.
+[T 05:55:45 1765] ID set to 00000000000006E5_0000000000000001 (parent 00000000000006D2_0000000000000001)
+[T 05:55:45 1765] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:45 1765] Executing the following tracer actions:
+[T 05:55:45 1765] Tracer actions:
+[T 05:55:45 1765] pre_invocations(0)
+[T 05:55:45 1765] post_invocations(0)
+[T 05:55:45 1765] trace_languages(1): [go]
+[T 05:55:45 1765] Initializing tracer.
+[T 05:55:45 1765] Initializing tags.
+[T 05:55:45 1765] ID set to 00000000000006E5_0000000000000002 (parent 00000000000006E5_0000000000000001)
+[T 05:55:45 1766] Initializing tracer.
+[T 05:55:45 1766] Initializing tags.
+[T 05:55:45 1766] ID set to 00000000000006E6_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:45 1767] Initializing tracer.
+[T 05:55:45 1767] Initializing tags.
+[T 05:55:45 1767] ID set to 00000000000006E7_0000000000000001 (parent 00000000000006E6_0000000000000001)
+[T 05:55:45 1767] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:45 1767] Executing the following tracer actions:
+[T 05:55:45 1767] Tracer actions:
+[T 05:55:45 1767] pre_invocations(0)
+[T 05:55:45 1767] post_invocations(0)
+[T 05:55:45 1767] trace_languages(1): [go]
+[T 05:55:45 1767] Initializing tracer.
+[T 05:55:45 1767] Initializing tags.
+[T 05:55:45 1767] ID set to 00000000000006E7_0000000000000002 (parent 00000000000006E7_0000000000000001)
+[T 05:55:45 1770] Initializing tracer.
+[T 05:55:45 1770] Initializing tags.
+[T 05:55:45 1770] ID set to 00000000000006EA_0000000000000001 (parent 00000000000006E6_0000000000000001)
+[T 05:55:45 1770] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:45 1770] Executing the following tracer actions:
+[T 05:55:45 1770] Tracer actions:
+[T 05:55:45 1770] pre_invocations(0)
+[T 05:55:45 1770] post_invocations(0)
+[T 05:55:45 1770] trace_languages(1): [go]
+[T 05:55:45 1770] Initializing tracer.
+[T 05:55:45 1770] Initializing tags.
+[T 05:55:45 1770] ID set to 00000000000006EA_0000000000000002 (parent 00000000000006EA_0000000000000001)
+[T 05:55:45 1771] Initializing tracer.
+[T 05:55:45 1771] Initializing tags.
+[T 05:55:45 1771] ID set to 00000000000006EB_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:45 1772] Initializing tracer.
+[T 05:55:45 1772] Initializing tags.
+[T 05:55:45 1772] ID set to 00000000000006EC_0000000000000001 (parent 00000000000006EB_0000000000000001)
+[T 05:55:45 1772] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:45 1772] Executing the following tracer actions:
+[T 05:55:45 1772] Tracer actions:
+[T 05:55:45 1772] pre_invocations(0)
+[T 05:55:45 1772] post_invocations(0)
+[T 05:55:45 1772] trace_languages(1): [go]
+[T 05:55:45 1772] Initializing tracer.
+[T 05:55:45 1772] Initializing tags.
+[T 05:55:45 1772] ID set to 00000000000006EC_0000000000000002 (parent 00000000000006EC_0000000000000001)
+[T 05:55:45 1829] Initializing tracer.
+[T 05:55:45 1829] Initializing tags.
+[T 05:55:45 1829] ID set to 0000000000000725_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:45 1830] Initializing tracer.
+[T 05:55:45 1830] Initializing tags.
+[T 05:55:45 1830] ID set to 0000000000000726_0000000000000001 (parent 0000000000000725_0000000000000001)
+[T 05:55:45 1830] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:45 1830] Executing the following tracer actions:
+[T 05:55:45 1830] Tracer actions:
+[T 05:55:45 1830] pre_invocations(0)
+[T 05:55:45 1830] post_invocations(0)
+[T 05:55:45 1830] trace_languages(1): [go]
+[T 05:55:45 1830] Initializing tracer.
+[T 05:55:45 1830] Initializing tags.
+[T 05:55:45 1830] ID set to 0000000000000726_0000000000000002 (parent 0000000000000726_0000000000000001)
+[T 05:55:45 1856] Initializing tracer.
+[T 05:55:45 1856] Initializing tags.
+[T 05:55:45 1856] ID set to 0000000000000740_0000000000000001 (parent 0000000000000725_0000000000000001)
+[T 05:55:45 1856] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:45 1856] Executing the following tracer actions:
+[T 05:55:45 1856] Tracer actions:
+[T 05:55:45 1856] pre_invocations(0)
+[T 05:55:45 1856] post_invocations(0)
+[T 05:55:45 1856] trace_languages(1): [go]
+[T 05:55:45 1856] Initializing tracer.
+[T 05:55:45 1856] Initializing tags.
+[T 05:55:45 1856] ID set to 0000000000000740_0000000000000002 (parent 0000000000000740_0000000000000001)
+[T 05:55:45 1867] Initializing tracer.
+[T 05:55:45 1867] Initializing tags.
+[T 05:55:45 1867] ID set to 000000000000074B_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:46 1872] Initializing tracer.
+[T 05:55:46 1872] Initializing tags.
+[T 05:55:46 1872] ID set to 0000000000000750_0000000000000001 (parent 000000000000074B_0000000000000001)
+[T 05:55:46 1872] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:46 1872] Executing the following tracer actions:
+[T 05:55:46 1872] Tracer actions:
+[T 05:55:46 1872] pre_invocations(0)
+[T 05:55:46 1872] post_invocations(0)
+[T 05:55:46 1872] trace_languages(1): [go]
+[T 05:55:46 1872] Initializing tracer.
+[T 05:55:46 1872] Initializing tags.
+[T 05:55:46 1872] ID set to 0000000000000750_0000000000000002 (parent 0000000000000750_0000000000000001)
+[T 05:55:46 1933] Initializing tracer.
+[T 05:55:46 1933] Initializing tags.
+[T 05:55:46 1933] ID set to 000000000000078D_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:46 1934] Initializing tracer.
+[T 05:55:46 1934] Initializing tags.
+[T 05:55:46 1934] ID set to 000000000000078E_0000000000000001 (parent 000000000000078D_0000000000000001)
+[T 05:55:46 1934] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:46 1934] Executing the following tracer actions:
+[T 05:55:46 1934] Tracer actions:
+[T 05:55:46 1934] pre_invocations(0)
+[T 05:55:46 1934] post_invocations(0)
+[T 05:55:46 1934] trace_languages(1): [go]
+[T 05:55:46 1934] Initializing tracer.
+[T 05:55:46 1934] Initializing tags.
+[T 05:55:46 1934] ID set to 000000000000078E_0000000000000002 (parent 000000000000078E_0000000000000001)
+[T 05:55:46 1946] Initializing tracer.
+[T 05:55:46 1946] Initializing tags.
+[T 05:55:46 1946] ID set to 000000000000079A_0000000000000001 (parent 000000000000078D_0000000000000001)
+[T 05:55:46 1946] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:46 1946] Executing the following tracer actions:
+[T 05:55:46 1946] Tracer actions:
+[T 05:55:46 1946] pre_invocations(0)
+[T 05:55:46 1946] post_invocations(0)
+[T 05:55:46 1946] trace_languages(1): [go]
+[T 05:55:46 1946] Initializing tracer.
+[T 05:55:46 1946] Initializing tags.
+[T 05:55:46 1946] ID set to 000000000000079A_0000000000000002 (parent 000000000000079A_0000000000000001)
+[T 05:55:46 1949] Initializing tracer.
+[T 05:55:46 1949] Initializing tags.
+[T 05:55:46 1949] ID set to 000000000000079D_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:46 1950] Initializing tracer.
+[T 05:55:46 1950] Initializing tags.
+[T 05:55:46 1950] ID set to 000000000000079E_0000000000000001 (parent 000000000000079D_0000000000000001)
+[T 05:55:46 1950] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:46 1950] Executing the following tracer actions:
+[T 05:55:46 1950] Tracer actions:
+[T 05:55:46 1950] pre_invocations(0)
+[T 05:55:46 1950] post_invocations(0)
+[T 05:55:46 1950] trace_languages(1): [go]
+[T 05:55:46 1950] Initializing tracer.
+[T 05:55:46 1950] Initializing tags.
+[T 05:55:46 1950] ID set to 000000000000079E_0000000000000002 (parent 000000000000079E_0000000000000001)
+[T 05:55:46 1966] Initializing tracer.
+[T 05:55:46 1966] Initializing tags.
+[T 05:55:46 1966] ID set to 00000000000007AE_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:46 1968] Initializing tracer.
+[T 05:55:46 1968] Initializing tags.
+[T 05:55:46 1968] ID set to 00000000000007B0_0000000000000001 (parent 00000000000007AE_0000000000000001)
+[T 05:55:46 1968] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:46 1968] Executing the following tracer actions:
+[T 05:55:46 1968] Tracer actions:
+[T 05:55:46 1968] pre_invocations(0)
+[T 05:55:46 1968] post_invocations(0)
+[T 05:55:46 1968] trace_languages(1): [go]
+[T 05:55:46 1968] Initializing tracer.
+[T 05:55:46 1968] Initializing tags.
+[T 05:55:46 1968] ID set to 00000000000007B0_0000000000000002 (parent 00000000000007B0_0000000000000001)
+[T 05:55:46 1974] Initializing tracer.
+[T 05:55:46 1974] Initializing tags.
+[T 05:55:46 1974] ID set to 00000000000007B6_0000000000000001 (parent 00000000000007AE_0000000000000001)
+[T 05:55:46 1974] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:46 1974] Executing the following tracer actions:
+[T 05:55:46 1974] Tracer actions:
+[T 05:55:46 1974] pre_invocations(0)
+[T 05:55:46 1974] post_invocations(0)
+[T 05:55:46 1974] trace_languages(1): [go]
+[T 05:55:46 1974] Initializing tracer.
+[T 05:55:46 1974] Initializing tags.
+[T 05:55:46 1974] ID set to 00000000000007B6_0000000000000002 (parent 00000000000007B6_0000000000000001)
+[T 05:55:46 1975] Initializing tracer.
+[T 05:55:46 1975] Initializing tags.
+[T 05:55:46 1975] ID set to 00000000000007B7_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:46 1976] Initializing tracer.
+[T 05:55:46 1976] Initializing tags.
+[T 05:55:46 1976] ID set to 00000000000007B8_0000000000000001 (parent 00000000000007B7_0000000000000001)
+[T 05:55:46 1976] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:46 1976] Executing the following tracer actions:
+[T 05:55:46 1976] Tracer actions:
+[T 05:55:46 1976] pre_invocations(0)
+[T 05:55:46 1976] post_invocations(0)
+[T 05:55:46 1976] trace_languages(1): [go]
+[T 05:55:46 1976] Initializing tracer.
+[T 05:55:46 1976] Initializing tags.
+[T 05:55:46 1976] ID set to 00000000000007B8_0000000000000002 (parent 00000000000007B8_0000000000000001)
+[T 05:55:46 1978] Initializing tracer.
+[T 05:55:46 1978] Initializing tags.
+[T 05:55:46 1978] ID set to 00000000000007BA_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:46 1979] Initializing tracer.
+[T 05:55:46 1979] Initializing tags.
+[T 05:55:46 1979] ID set to 00000000000007BB_0000000000000001 (parent 00000000000007BA_0000000000000001)
+[T 05:55:46 1979] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:46 1979] Executing the following tracer actions:
+[T 05:55:46 1979] Tracer actions:
+[T 05:55:46 1979] pre_invocations(0)
+[T 05:55:46 1979] post_invocations(0)
+[T 05:55:46 1979] trace_languages(1): [go]
+[T 05:55:46 1979] Initializing tracer.
+[T 05:55:46 1979] Initializing tags.
+[T 05:55:46 1979] ID set to 00000000000007BB_0000000000000002 (parent 00000000000007BB_0000000000000001)
+[T 05:55:46 2013] Initializing tracer.
+[T 05:55:46 2013] Initializing tags.
+[T 05:55:46 2013] ID set to 00000000000007DD_0000000000000001 (parent 00000000000007BA_0000000000000001)
+[T 05:55:46 2013] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:46 2013] Executing the following tracer actions:
+[T 05:55:46 2013] Tracer actions:
+[T 05:55:46 2013] pre_invocations(0)
+[T 05:55:46 2013] post_invocations(0)
+[T 05:55:46 2013] trace_languages(1): [go]
+[T 05:55:46 2013] Initializing tracer.
+[T 05:55:46 2013] Initializing tags.
+[T 05:55:46 2013] ID set to 00000000000007DD_0000000000000002 (parent 00000000000007DD_0000000000000001)
+[T 05:55:46 2030] Initializing tracer.
+[T 05:55:46 2030] Initializing tags.
+[T 05:55:46 2030] ID set to 00000000000007EE_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:46 2031] Initializing tracer.
+[T 05:55:46 2031] Initializing tags.
+[T 05:55:46 2031] ID set to 00000000000007EF_0000000000000001 (parent 00000000000007EE_0000000000000001)
+[T 05:55:46 2031] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:46 2031] Executing the following tracer actions:
+[T 05:55:46 2031] Tracer actions:
+[T 05:55:46 2031] pre_invocations(0)
+[T 05:55:46 2031] post_invocations(0)
+[T 05:55:46 2031] trace_languages(1): [go]
+[T 05:55:46 2031] Initializing tracer.
+[T 05:55:46 2031] Initializing tags.
+[T 05:55:46 2031] ID set to 00000000000007EF_0000000000000002 (parent 00000000000007EF_0000000000000001)
+[T 05:55:46 2037] Initializing tracer.
+[T 05:55:46 2037] Initializing tags.
+[T 05:55:46 2037] ID set to 00000000000007F5_0000000000000001 (parent 00000000000007EE_0000000000000001)
+[T 05:55:46 2037] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:46 2037] Executing the following tracer actions:
+[T 05:55:46 2037] Tracer actions:
+[T 05:55:46 2037] pre_invocations(0)
+[T 05:55:46 2037] post_invocations(0)
+[T 05:55:46 2037] trace_languages(1): [go]
+[T 05:55:46 2037] Initializing tracer.
+[T 05:55:46 2037] Initializing tags.
+[T 05:55:46 2037] ID set to 00000000000007F5_0000000000000002 (parent 00000000000007F5_0000000000000001)
+[T 05:55:46 2038] Initializing tracer.
+[T 05:55:46 2038] Initializing tags.
+[T 05:55:46 2038] ID set to 00000000000007F6_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:46 2039] Initializing tracer.
+[T 05:55:46 2039] Initializing tags.
+[T 05:55:46 2039] ID set to 00000000000007F7_0000000000000001 (parent 00000000000007F6_0000000000000001)
+[T 05:55:46 2039] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:46 2039] Executing the following tracer actions:
+[T 05:55:46 2039] Tracer actions:
+[T 05:55:46 2039] pre_invocations(0)
+[T 05:55:46 2039] post_invocations(0)
+[T 05:55:46 2039] trace_languages(1): [go]
+[T 05:55:46 2039] Initializing tracer.
+[T 05:55:46 2039] Initializing tags.
+[T 05:55:46 2039] ID set to 00000000000007F7_0000000000000002 (parent 00000000000007F7_0000000000000001)
+[T 05:55:46 2044] Initializing tracer.
+[T 05:55:46 2044] Initializing tags.
+[T 05:55:46 2044] ID set to 00000000000007FC_0000000000000001 (parent 00000000000007F6_0000000000000001)
+[T 05:55:46 2044] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:46 2044] Executing the following tracer actions:
+[T 05:55:46 2044] Tracer actions:
+[T 05:55:46 2044] pre_invocations(0)
+[T 05:55:46 2044] post_invocations(0)
+[T 05:55:46 2044] trace_languages(1): [go]
+[T 05:55:46 2044] Initializing tracer.
+[T 05:55:46 2044] Initializing tags.
+[T 05:55:46 2044] ID set to 00000000000007FC_0000000000000002 (parent 00000000000007FC_0000000000000001)
+[T 05:55:46 2046] Initializing tracer.
+[T 05:55:46 2046] Initializing tags.
+[T 05:55:46 2046] ID set to 00000000000007FE_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:46 2047] Initializing tracer.
+[T 05:55:46 2047] Initializing tags.
+[T 05:55:46 2047] ID set to 00000000000007FF_0000000000000001 (parent 00000000000007FE_0000000000000001)
+[T 05:55:46 2047] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:46 2047] Executing the following tracer actions:
+[T 05:55:46 2047] Tracer actions:
+[T 05:55:46 2047] pre_invocations(0)
+[T 05:55:46 2047] post_invocations(0)
+[T 05:55:46 2047] trace_languages(1): [go]
+[T 05:55:46 2047] Initializing tracer.
+[T 05:55:46 2047] Initializing tags.
+[T 05:55:46 2047] ID set to 00000000000007FF_0000000000000002 (parent 00000000000007FF_0000000000000001)
+[T 05:55:46 2048] Initializing tracer.
+[T 05:55:46 2048] Initializing tags.
+[T 05:55:46 2048] ID set to 0000000000000800_0000000000000001 (parent 00000000000007FE_0000000000000001)
+[T 05:55:46 2048] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:46 2048] Executing the following tracer actions:
+[T 05:55:46 2048] Tracer actions:
+[T 05:55:46 2048] pre_invocations(0)
+[T 05:55:46 2048] post_invocations(0)
+[T 05:55:46 2048] trace_languages(1): [go]
+[T 05:55:46 2048] Initializing tracer.
+[T 05:55:46 2048] Initializing tags.
+[T 05:55:46 2048] ID set to 0000000000000800_0000000000000002 (parent 0000000000000800_0000000000000001)
+[T 05:55:46 2049] Initializing tracer.
+[T 05:55:46 2049] Initializing tags.
+[T 05:55:46 2049] ID set to 0000000000000801_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:46 2050] Initializing tracer.
+[T 05:55:46 2050] Initializing tags.
+[T 05:55:46 2050] ID set to 0000000000000802_0000000000000001 (parent 0000000000000801_0000000000000001)
+[T 05:55:46 2050] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:46 2050] Executing the following tracer actions:
+[T 05:55:46 2050] Tracer actions:
+[T 05:55:46 2050] pre_invocations(0)
+[T 05:55:46 2050] post_invocations(0)
+[T 05:55:46 2050] trace_languages(1): [go]
+[T 05:55:46 2050] Initializing tracer.
+[T 05:55:46 2050] Initializing tags.
+[T 05:55:46 2050] ID set to 0000000000000802_0000000000000002 (parent 0000000000000802_0000000000000001)
+[T 05:55:46 2063] Initializing tracer.
+[T 05:55:46 2063] Initializing tags.
+[T 05:55:46 2063] ID set to 000000000000080F_0000000000000001 (parent 0000000000000801_0000000000000001)
+[T 05:55:46 2063] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:46 2063] Executing the following tracer actions:
+[T 05:55:46 2063] Tracer actions:
+[T 05:55:46 2063] pre_invocations(0)
+[T 05:55:46 2063] post_invocations(0)
+[T 05:55:46 2063] trace_languages(1): [go]
+[T 05:55:46 2063] Initializing tracer.
+[T 05:55:46 2063] Initializing tags.
+[T 05:55:46 2063] ID set to 000000000000080F_0000000000000002 (parent 000000000000080F_0000000000000001)
+[T 05:55:46 2064] Initializing tracer.
+[T 05:55:46 2064] Initializing tags.
+[T 05:55:46 2064] ID set to 0000000000000810_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:46 2065] Initializing tracer.
+[T 05:55:46 2065] Initializing tags.
+[T 05:55:46 2065] ID set to 0000000000000811_0000000000000001 (parent 0000000000000810_0000000000000001)
+[T 05:55:46 2065] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:46 2065] Executing the following tracer actions:
+[T 05:55:46 2065] Tracer actions:
+[T 05:55:46 2065] pre_invocations(0)
+[T 05:55:46 2065] post_invocations(0)
+[T 05:55:46 2065] trace_languages(1): [go]
+[T 05:55:46 2065] Initializing tracer.
+[T 05:55:46 2065] Initializing tags.
+[T 05:55:46 2065] ID set to 0000000000000811_0000000000000002 (parent 0000000000000811_0000000000000001)
+[T 05:55:46 2068] Initializing tracer.
+[T 05:55:46 2068] Initializing tags.
+[T 05:55:46 2068] ID set to 0000000000000814_0000000000000001 (parent 0000000000000810_0000000000000001)
+[T 05:55:46 2068] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:46 2068] Executing the following tracer actions:
+[T 05:55:46 2068] Tracer actions:
+[T 05:55:46 2068] pre_invocations(0)
+[T 05:55:46 2068] post_invocations(0)
+[T 05:55:46 2068] trace_languages(1): [go]
+[T 05:55:46 2068] Initializing tracer.
+[T 05:55:46 2068] Initializing tags.
+[T 05:55:46 2068] ID set to 0000000000000814_0000000000000002 (parent 0000000000000814_0000000000000001)
+[T 05:55:46 2069] Initializing tracer.
+[T 05:55:46 2069] Initializing tags.
+[T 05:55:46 2069] ID set to 0000000000000815_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:46 2070] Initializing tracer.
+[T 05:55:46 2070] Initializing tags.
+[T 05:55:46 2070] ID set to 0000000000000816_0000000000000001 (parent 0000000000000815_0000000000000001)
+[T 05:55:46 2070] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:46 2070] Executing the following tracer actions:
+[T 05:55:46 2070] Tracer actions:
+[T 05:55:46 2070] pre_invocations(0)
+[T 05:55:46 2070] post_invocations(0)
+[T 05:55:46 2070] trace_languages(1): [go]
+[T 05:55:46 2070] Initializing tracer.
+[T 05:55:46 2070] Initializing tags.
+[T 05:55:46 2070] ID set to 0000000000000816_0000000000000002 (parent 0000000000000816_0000000000000001)
+[T 05:55:46 2076] Initializing tracer.
+[T 05:55:46 2076] Initializing tags.
+[T 05:55:46 2076] ID set to 000000000000081C_0000000000000001 (parent 0000000000000815_0000000000000001)
+[T 05:55:46 2076] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:46 2076] Executing the following tracer actions:
+[T 05:55:46 2076] Tracer actions:
+[T 05:55:46 2076] pre_invocations(0)
+[T 05:55:46 2076] post_invocations(0)
+[T 05:55:46 2076] trace_languages(1): [go]
+[T 05:55:46 2076] Initializing tracer.
+[T 05:55:46 2076] Initializing tags.
+[T 05:55:46 2076] ID set to 000000000000081C_0000000000000002 (parent 000000000000081C_0000000000000001)
+[T 05:55:46 2077] Initializing tracer.
+[T 05:55:46 2077] Initializing tags.
+[T 05:55:46 2077] ID set to 000000000000081D_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:46 2078] Initializing tracer.
+[T 05:55:46 2078] Initializing tags.
+[T 05:55:46 2078] ID set to 000000000000081E_0000000000000001 (parent 000000000000081D_0000000000000001)
+[T 05:55:46 2078] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/cc1 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/cc1) ====
+[T 05:55:46 2078] Executing the following tracer actions:
+[T 05:55:46 2078] Tracer actions:
+[T 05:55:46 2078] pre_invocations(0)
+[T 05:55:46 2078] post_invocations(0)
+[T 05:55:46 2078] trace_languages(1): [go]
+[T 05:55:46 2078] Initializing tracer.
+[T 05:55:46 2078] Initializing tags.
+[T 05:55:46 2078] ID set to 000000000000081E_0000000000000002 (parent 000000000000081E_0000000000000001)
+[T 05:55:46 2079] Initializing tracer.
+[T 05:55:46 2079] Initializing tags.
+[T 05:55:46 2079] ID set to 000000000000081F_0000000000000001 (parent 000000000000081D_0000000000000001)
+[T 05:55:46 2079] ==== Candidate to intercept: /usr/bin/as (canonical: /usr/bin/x86_64-linux-gnu-as) ====
+[T 05:55:46 2079] Executing the following tracer actions:
+[T 05:55:46 2079] Tracer actions:
+[T 05:55:46 2079] pre_invocations(0)
+[T 05:55:46 2079] post_invocations(0)
+[T 05:55:46 2079] trace_languages(1): [go]
+[T 05:55:46 2079] Initializing tracer.
+[T 05:55:46 2079] Initializing tags.
+[T 05:55:46 2079] ID set to 000000000000081F_0000000000000002 (parent 000000000000081F_0000000000000001)
+[T 05:55:46 2080] Initializing tracer.
+[T 05:55:46 2080] Initializing tags.
+[T 05:55:46 2080] ID set to 0000000000000820_0000000000000001 (parent 0000000000000048_0000000000000002)
+[T 05:55:46 2081] Initializing tracer.
+[T 05:55:46 2081] Initializing tags.
+[T 05:55:46 2081] ID set to 0000000000000821_0000000000000001 (parent 0000000000000820_0000000000000001)
+[T 05:55:46 2081] ==== Candidate to intercept: /usr/lib/gcc/x86_64-linux-gnu/12/collect2 (canonical: /usr/lib/gcc/x86_64-linux-gnu/12/collect2) ====
+[T 05:55:46 2081] Executing the following tracer actions:
+[T 05:55:46 2081] Tracer actions:
+[T 05:55:46 2081] pre_invocations(0)
+[T 05:55:46 2081] post_invocations(0)
+[T 05:55:46 2081] trace_languages(1): [go]
+[T 05:55:46 2081] Initializing tracer.
+[T 05:55:46 2081] Initializing tags.
+[T 05:55:46 2081] ID set to 0000000000000821_0000000000000002 (parent 0000000000000821_0000000000000001)
+[T 05:55:46 2082] Initializing tracer.
+[T 05:55:46 2082] Initializing tags.
+[T 05:55:46 2082] ID set to 0000000000000822_0000000000000001 (parent 0000000000000821_0000000000000002)
+[T 05:55:46 2082] ==== Candidate to intercept: /usr/bin/ld (canonical: /usr/bin/x86_64-linux-gnu-ld.bfd) ====
+[T 05:55:46 2082] Executing the following tracer actions:
+[T 05:55:46 2082] Tracer actions:
+[T 05:55:46 2082] pre_invocations(0)
+[T 05:55:46 2082] post_invocations(0)
+[T 05:55:46 2082] trace_languages(1): [go]
+[T 05:55:46 2082] Initializing tracer.
+[T 05:55:46 2082] Initializing tags.
+[T 05:55:46 2082] ID set to 0000000000000822_0000000000000002 (parent 0000000000000822_0000000000000001)

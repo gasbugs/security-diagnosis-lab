@@ -1,0 +1,32 @@
+{
+  "argv": [
+    "docker",
+    "run",
+    "--rm",
+    "--user",
+    "1000:1000",
+    "-e",
+    "HOME=/results",
+    "-w",
+    "/workspace",
+    "-e",
+    "GO111MODULE=off",
+    "-e",
+    "GOCACHE=/results/go-cache",
+    "--mount",
+    "type=bind,source=/home/gasbugs/security-diagnosis-lab/source,target=/workspace,readonly",
+    "--mount",
+    "type=bind,source=/home/gasbugs/security-diagnosis-lab/reports/codeql,target=/results",
+    "http-go-codeql:local",
+    "codeql",
+    "database",
+    "create",
+    "/results/db",
+    "--language=go",
+    "--source-root=/workspace",
+    "--command=go build -a -o /results/http-go main.go"
+  ],
+  "started_at": "2026-12-25T05:55:38.571371+00:00",
+  "ended_at": "2026-12-25T05:55:50.884106+00:00",
+  "exit_code": 0
+}

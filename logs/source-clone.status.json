@@ -1,0 +1,11 @@
+{
+  "argv": [
+    "git",
+    "clone",
+    "https://github.com/gasbugs/http-go",
+    "/home/gasbugs/security-diagnosis-lab/source"
+  ],
+  "started_at": "2026-12-25T05:52:44.592670+00:00",
+  "ended_at": "2026-12-25T05:52:45.476502+00:00",
+  "exit_code": 0
+}

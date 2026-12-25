@@ -1,0 +1,13 @@
+---
+sourceLocationPrefix: /workspace
+baselineLinesOfCode: 90
+unicodeNewlines: false
+columnKind: utf8
+primaryLanguage: go
+creationMetadata:
+  sha: 63c4e90f432c04e79b5927ae4afc1ffc35fed197
+  cliVersion: 2.27.7
+  creationTime: 2026-12-25T05:55:39.981757918Z
+overlayBaseDatabase: false
+overlayDatabase: false
+finalised: true

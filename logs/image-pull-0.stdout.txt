@@ -1,0 +1,4 @@
+0.77.0: Pulling from aquasec/trivy
+Digest: sha256:6c905f47039ccead7e05e9c452b9a880e02d5a410d7eb6b70fa71fd9f7f54a36
+Status: Image is up to date for aquasec/trivy:0.77.0
+docker.io/aquasec/trivy:0.77.0

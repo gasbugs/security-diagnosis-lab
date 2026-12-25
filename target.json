@@ -1,0 +1,13 @@
+{
+  "repository": "https://github.com/gasbugs/http-go",
+  "branch": "detached HEAD",
+  "commit": "63c4e90f432c04e79b5927ae4afc1ffc35fed197",
+  "go_sources": [
+    "main.go"
+  ],
+  "loopback_url": "http://127.0.0.1:8080",
+  "source_sha256": {
+    "main.go": "76b8ae011071d8568536d94ff58e467bf90d33cf492de5c07e5886001251aab1",
+    "Dockerfile": "d97a4047de3afad4b7f4054e22ff8b0234037a642d84a3683ef3ee99ac38b1fd"
+  }
+}

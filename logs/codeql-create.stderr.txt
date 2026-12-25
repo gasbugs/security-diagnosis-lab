@@ -1,0 +1,14 @@
+Initializing database at /results/db.
+Running build command: [go, build, -a, -o, /results/http-go, main.go]
+Running command in /workspace: [go, build, -a, -o, /results/http-go, main.go]
+Finalizing database at /results/db.
+Running pre-finalize script /opt/codeql/go/tools/pre-finalize.sh in /workspace.
+Running command in /workspace: [/opt/codeql/go/tools/pre-finalize.sh]
+Pre-finalize script /opt/codeql/go/tools/pre-finalize.sh completed in 622 ms.
+Running TRAP import for CodeQL database at /results/db...
+Importing TRAP files
+Merging relations
+Finished writing database (relations: 389.72 KiB; string pool: 2.41 MiB).
+TRAP import complete (963ms).
+Finished zipping source archive (1.79 KiB).
+Successfully created database at /results/db.

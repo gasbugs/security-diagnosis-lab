@@ -1,0 +1,10 @@
+{
+  "argv": [
+    "docker",
+    "pull",
+    "projectdiscovery/nuclei:latest"
+  ],
+  "started_at": "2026-12-25T05:53:01.582927+00:00",
+  "ended_at": "2026-12-25T05:53:02.840627+00:00",
+  "exit_code": 0
+}

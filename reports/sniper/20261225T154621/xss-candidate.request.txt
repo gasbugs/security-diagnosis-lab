@@ -1,0 +1,4 @@
+GET /lab/hello?name=%3Cscript%3Edocument.documentElement.setAttribute('data-sniper-marker'%2C'SNIPER_XSS_MARKER')%3C%2Fscript%3E HTTP/1.1
+Host: 127.0.0.1:8080
+Connection: close
+

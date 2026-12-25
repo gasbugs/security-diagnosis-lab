@@ -1,0 +1,12 @@
+{
+  "argv": [
+    "docker",
+    "inspect",
+    "http-go-spotter-20261225T145244",
+    "--format",
+    "{{json .HostConfig.NetworkMode}} {{json .HostConfig.PortBindings}}"
+  ],
+  "started_at": "2026-12-25T05:56:03.034796+00:00",
+  "ended_at": "2026-12-25T05:56:03.047080+00:00",
+  "exit_code": 0
+}
