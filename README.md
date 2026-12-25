@@ -1,6 +1,6 @@
 # 보안 진단 역할·공통 기준 파일
 
-파일명의 접두어는 담당 역할을 나타냅니다. `spotter-`는 관측수, `sniper-`는 저격수, `verifier-`는 검증관, `disclosure-`는 공시관입니다. `shared-`는 특정 역할이 아닌 공통 기준·범위입니다.
+파일명의 접두어는 담당 역할을 나타냅니다. `spotter-`는 관측수, `sniper-`는 저격수, `verifier-`는 검증관, `disclosure-`는 공시관입니다. `common-`는 특정 역할이 아닌 공통 기준·범위입니다.
 
 ## 역할 지침
 
@@ -19,9 +19,9 @@
 
 | 파일 | 참조 역할 | 용도 |
 | --- | --- | --- |
-| [shared-document-criteria.md](shared-document-criteria.md) | 문서를 작성·검토하는 모든 역할 | 원본 일치·근거 추적·추정 구분·누락 표시 |
-| [shared-security-gates.md](shared-security-gates.md) | 저격수·검증관·공시관, 관측수는 전달 기준으로 참고 | 8개 게이트의 판정 기준 |
-| [shared-scan-scope.md](shared-scan-scope.md) | 범위를 적용받는 모든 역할 | 허용 자료·행위·금지 행위·승인 상태 |
+| [common-document-criteria.md](common-document-criteria.md) | 문서를 작성·검토하는 모든 역할 | 원본 일치·근거 추적·추정 구분·누락 표시 |
+| [common-security-gates.md](common-security-gates.md) | 저격수·검증관·공시관, 관측수는 전달 기준으로 참고 | 8개 게이트의 판정 기준 |
+| [common-scan-scope.md](common-scan-scope.md) | 범위를 적용받는 모든 역할 | 허용 자료·행위·금지 행위·승인 상태 |
 
 ## 결과 파일의 이름과 인계
 
@@ -37,7 +37,7 @@
 
 같은 대화에서 역할만 바꾼 결과는 독립 검토가 아닙니다. 수정은 해당 문서의 작성 역할이 하고 재검토는 검증관이 합니다. 관측수 수정이 저격수 판단의 근거를 바꾸면 저격수 결과부터 갱신합니다.
 
-`inspection-notes.md`와 `hat-case.md`는 교육용 합성 자료이며, `no-persona-input.md`는 역할을 지정하지 않은 비교 입력입니다. 역할 지침이나 실제 실행 증거와 구분합니다.
+`common-inspection-notes.md`와 `common-hat-case.md`는 교육용 합성 자료이며, `no-persona-input.md`는 역할을 지정하지 않은 비교 입력입니다. 역할 지침이나 실제 실행 증거와 구분합니다.
 
 ## 기존 파일에서 전환하기
 
