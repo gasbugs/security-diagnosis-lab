@@ -1,0 +1,11 @@
+{
+  "existing_files_checked": 1627,
+  "missing_existing_files": [],
+  "changed_existing_files": [
+    "disclosure-role.md",
+    "sniper-role.md",
+    "verifier-independent-role.md"
+  ],
+  "existing_evidence_and_reports_unchanged": true,
+  "old_role_files_backed_up": true
+}

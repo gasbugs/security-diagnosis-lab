@@ -1,0 +1,44 @@
+[
+  {
+    "role": "관측수",
+    "agent_id": "/root/spotter_rerun",
+    "state": "completed_and_interrupt_called",
+    "output": "role-results/report-spotter-evidence-result-0.0.3.md",
+    "source": "Notion orchestrator; native sub-agent; isolated task context"
+  },
+  {
+    "role": "저격수",
+    "agent_id": "/root/sniper_rerun",
+    "state": "completed_and_interrupt_called",
+    "input": "role-results/report-spotter-evidence-result-0.0.3.md",
+    "output": "role-results/report-sniper-hat-result-0.0.3.md"
+  },
+  {
+    "role": "검증관",
+    "round": 1,
+    "agent_id": "/root/verifier_rerun_1",
+    "state": "completed_and_interrupt_called",
+    "inputs": [
+      "role-results/report-spotter-evidence-result-0.0.3.md",
+      "role-results/report-sniper-hat-result-0.0.3.md",
+      "role-results/report-verifier-review-0.0.2.md"
+    ],
+    "output": "role-results/report-verifier-independent-review-0.0.3.md",
+    "score": 100,
+    "document_verdict": "통과",
+    "major_errors": false,
+    "unresolved_mandatory_changes": false,
+    "rejection": false
+  },
+  {
+    "role": "공시관",
+    "agent_id": "/root/disclosure_rerun",
+    "state": "completed_and_interrupt_called",
+    "inputs": [
+      "role-results/report-verifier-independent-review-0.0.3.md",
+      "role-results/report-spotter-evidence-result-0.0.3.md",
+      "role-results/report-sniper-hat-result-0.0.3.md"
+    ],
+    "output": "role-results/report-disclosure-final-0.0.2.md"
+  }
+]

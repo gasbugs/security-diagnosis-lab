@@ -1,0 +1,48 @@
+{
+  "run_id": "20261226T091848",
+  "baseline_commit": "46dfb882f4f9198174bf601407a6b8461581566a",
+  "branch": "실습3-종료-후",
+  "start_inputs": [
+    "role-results/report-spotter-handoff-0.0.2.md",
+    "role-results/report-sniper-review-0.0.2.md",
+    "role-results/report-verifier-review-0.0.2.md"
+  ],
+  "roles": {
+    "sniper-role.md": {
+      "url": "https://raw.githubusercontent.com/gasbugs/security-diagnosis-lab/327ce5d99f27bfdb0f754d52041a62c50326bef6/sniper-role.md",
+      "sha256": "f628911eb06dfef30d87fd8152f0aa4cc2362c4c8e786b725719779a123ecf35"
+    },
+    "disclosure-role.md": {
+      "url": "https://raw.githubusercontent.com/gasbugs/security-diagnosis-lab/98b4aecc1cbbea144db459be9bb230d92d0319f6/disclosure-role.md",
+      "sha256": "0087fb15be9fd62f9fa3b793cc4350e1629beeea5b776180b311f2479c487f14"
+    },
+    "verifier-independent-role.md": {
+      "url": "https://raw.githubusercontent.com/gasbugs/security-diagnosis-lab/327ce5d99f27bfdb0f754d52041a62c50326bef6/verifier-independent-role.md",
+      "sha256": "3ad19c18a900d651edfc3200efb81c889db6e0843c9635932d9a027767269a19"
+    },
+    "spotter-handoff-role.md": {
+      "source": "existing project file, retained",
+      "sha256": "c1b1b47ad4deca182199142edede78594f7c807ad34f142a386f189f5d64694f"
+    },
+    "common-document-criteria.md": {
+      "source": "existing project file, retained",
+      "sha256": "06a1ef16d9e804e0139e2514716303fabfb1270a6b9281436df72bb9ee724506"
+    },
+    "common-security-gates.md": {
+      "source": "existing project file, retained",
+      "sha256": "6fbc1a31ef5bb9e41a0958b6d4d2cef7bf56554bc9aa35a8894cf94d315a5fde"
+    },
+    "common-scan-scope.md": {
+      "source": "existing project file, retained",
+      "sha256": "36d42d8bf05f32606801374208c756284a4f807bf96217c5fddf9a8e9694ede4"
+    }
+  },
+  "scope": "existing evidence and new versioned reports only; no new reproduction, scans, external research or transmission",
+  "notion": "https://app.notion.com/p/435b4138eb88800c915edf35d0819887",
+  "outputs": {
+    "spotter": "role-results/report-spotter-evidence-result-0.0.3.md",
+    "sniper": "role-results/report-sniper-hat-result-0.0.3.md",
+    "verifier": "role-results/report-verifier-independent-review-0.0.3.md",
+    "disclosure": "role-results/report-disclosure-final-0.0.2.md"
+  }
+}

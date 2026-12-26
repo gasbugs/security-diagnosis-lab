@@ -1,0 +1,39 @@
+{
+  "selected_reports": {
+    "spotter": {
+      "path": "role-results/report-spotter-evidence-result-0.0.3.md",
+      "sha256": "7c8b902f4bc9e1f53776c04083748d8cfeb79a7830714583b540cdfd075a5fce"
+    },
+    "sniper": {
+      "path": "role-results/report-sniper-hat-result-0.0.3.md",
+      "sha256": "024dfb79b410a449b477582cfe86a580d9061537c3ef970ada2706804552b288"
+    },
+    "verifier": {
+      "path": "role-results/report-verifier-independent-review-0.0.3.md",
+      "sha256": "51c606d04097a66b017446d6daa96453662e4c4b5da35bf32f49ae0e54815f0c"
+    },
+    "disclosure": {
+      "path": "role-results/report-disclosure-final-0.0.2.md",
+      "sha256": "1cb768cde5e44def7ed89b8c1c07f6f3a405056af54d29b17ea39839660d1095"
+    }
+  },
+  "actual_sequence": [
+    "관측수",
+    "저격수",
+    "검증관",
+    "공시관"
+  ],
+  "independent_review_rounds": 1,
+  "review_score": 100,
+  "document_verdict": "통과",
+  "major_factual_errors": false,
+  "unresolved_mandatory_changes": false,
+  "rejection_occurred": false,
+  "sniper_amendment_rounds": 0,
+  "disclosure_started_after_verified_review": true,
+  "existing_evidence_and_exercise2_preserved": true,
+  "new_reproduction": false,
+  "new_scans": false,
+  "external_submission": false,
+  "publication_approval": "사용자 최종 확인 대기; 교육 보고서 저장과 보안 제보 승인을 구분"
+}
