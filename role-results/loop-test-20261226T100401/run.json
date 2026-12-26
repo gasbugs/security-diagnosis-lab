@@ -1,0 +1,14 @@
+{
+  "purpose": "single loop routing test",
+  "inputs": [
+    "role-results/report-disclosure-final-0.0.2.md",
+    "role-results/report-verifier-independent-review-0.0.3.md"
+  ],
+  "max_sniper_dispatches": 1,
+  "stop": "after actual sniper receipt, before remediation/reproduction/review",
+  "new_authorization_for_dynamic_tests": false,
+  "outputs": [
+    "role-results/report-loop-handoff-0.0.1.md",
+    "role-results/report-sniper-loop-received-0.0.1.md"
+  ]
+}

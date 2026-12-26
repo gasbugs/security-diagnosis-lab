@@ -1,0 +1,18 @@
+{
+  "test_goal": "보류 항목을 저격수에게 1회 회송하고 수신 확인 후 중단",
+  "result": "목적 충족",
+  "state": "저격수 접수 완료 → 테스트 종료",
+  "routing_calls": 1,
+  "sniper_calls": 1,
+  "technical_remediation_calls": 0,
+  "verifier_calls": 0,
+  "disclosure_calls": 0,
+  "new_reproduction": false,
+  "existing_A_hold_retained": true,
+  "existing_files_checked": 1641,
+  "changed_existing_files": [],
+  "raw_receipt": "role-results/report-sniper-loop-received-0.0.1.md",
+  "cleaned_receipt": "role-results/report-sniper-loop-received-0.0.2.md",
+  "cleaning": "원문 보존·끝 EOF 제거 사본; 새 응답 아님",
+  "end_user_instruction": "결과가 적절하면 실습4-종료-후 브랜치 저장"
+}
